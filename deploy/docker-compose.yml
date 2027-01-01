@@ -11,14 +11,14 @@ services:
       - "24454:24454/udp"
     environment:
       EULA: "${EULA:-FALSE}"
-      PACK_VERSION: "${PACK_VERSION:-1.2.0}"
+      PACK_VERSION: "${PACK_VERSION:-1.2.1}"
       MEMORY_MIN: "${MEMORY_MIN:-4G}"
       MEMORY_MAX: "${MEMORY_MAX:-8G}"
       ONLINE_MODE: "${ONLINE_MODE:-true}"
       VIEW_DISTANCE: "${VIEW_DISTANCE:-10}"
       SIMULATION_DISTANCE: "${SIMULATION_DISTANCE:-8}"
       MAX_PLAYERS: "${MAX_PLAYERS:-10}"
-      MOTD: "${MOTD:-Aetherial Realms v1.2.0 | MC 1.21.1 NeoForge}"
+      MOTD: "${MOTD:-Aetherial Realms v1.2.1 | MC 1.21.1 NeoForge}"
       VOICE_HOST: "${VOICE_HOST:-}"
       VOICE_PORT: "${VOICE_PORT:-24454}"
     volumes:

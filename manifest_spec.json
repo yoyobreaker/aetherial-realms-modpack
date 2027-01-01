@@ -1,8 +1,8 @@
 {
   "name": "Aetherial Realms",
   "slug": "AetherialRealms",
-  "version": "1.2.0",
-  "summary": "MC 1.21.1 NeoForge 多人冒險 RPG × 魔法 × 輕量機械整合包（內建 8 章 Odyssey Quests 任務書、Essential Mod 免架服連線、語音與光影）",
+  "version": "1.2.1",
+  "summary": "MC 1.21.1 NeoForge 多人冒險 RPG × 魔法 × 輕量機械整合包（內建 8 章 Odyssey Quests、Essential Mod、免 OP /tpa & /home、語音與光影）",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.269",
   "java_version": "21",
@@ -41,7 +41,8 @@
         { "slug": "chat-heads", "release_only": true, "client_only": true, "note": "聊天欄顯示玩家頭像" },
         { "slug": "odyssey-quests", "version_number": "2.0.3", "note": "Odyssey Quests (Heracles) 樹狀任務書，內建 8 章繁體中文任務與隊友 64 格同步按鈕" },
         { "slug": "ping-wheel", "note": "滑鼠中鍵 3D 標記敵人、寶箱與集合位置（多人探險神物）" },
-        { "slug": "netherportalfix", "release_only": true, "note": "修正多人來回地獄傳送門出口錯亂問題" }
+        { "slug": "netherportalfix", "release_only": true, "note": "修正多人來回地獄傳送門出口錯亂問題" },
+        { "slug": "swthb-ziy", "version_number": "1.3", "release_only": true, "note": "免 OP 傳送指令：/tpa（可點接受/拒絕）、/sethome、/home、/homes（預設上限 5 個家、支援繁體中文與倒數防作弊）" }
       ]
     },
     {

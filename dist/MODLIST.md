@@ -1,10 +1,10 @@
-# Aetherial Realms v1.2.0 模組清單
+# Aetherial Realms v1.2.1 模組清單
 
 - **Minecraft**：`1.21.1`
 - **NeoForge**：`21.1.269`
-- **精選核心模組**：84 個
+- **精選核心模組**：85 個
 - **自動解析相依前置模組**：25 個
-- **模組總數（含前置）**：**109 個**
+- **模組總數（含前置）**：**110 個**
 - **內建光影包**：2 組（預設關閉，遊戲內按 `K` 鍵切換）
 
 ## 效能優化與光影（15）
@@ -27,7 +27,7 @@
 | [Chunky](https://modrinth.com/mod/chunky) | `1.4.23` | 雙端 | 區塊預生成工具（開服強烈推薦） |
 | [spark](https://modrinth.com/mod/spark) | `1.10.124-neoforge` | 雙端 | FPS / TPS 效能分析診斷工具 |
 
-## 多人連線與合作（10）
+## 多人連線與合作（11）
 
 | 模組 | 版本 | 端點 | 說明 |
 | :--- | :--- | :---: | :--- |
@@ -41,6 +41,7 @@
 | [Odyssey Quests](https://modrinth.com/mod/odyssey-quests) | `2.0.3` | 雙端 | Odyssey Quests (Heracles) 樹狀任務書，內建 8 章繁體中文任務與隊友 64 格同步按鈕 |
 | [Ping Wheel](https://modrinth.com/mod/ping-wheel) | `1.13.1` | 雙端 | 滑鼠中鍵 3D 標記敵人、寶箱與集合位置（多人探險神物） |
 | [NetherPortalFix](https://modrinth.com/mod/netherportalfix) | `21.1.1+neoforge-1.21.1` | 雙端 | 修正多人來回地獄傳送門出口錯亂問題 |
+| [Simple-Warp-Tpa-Home-Back](https://modrinth.com/mod/swthb-ziy) | `1.3` | 雙端 | 免 OP 傳送指令：/tpa（可點接受/拒絕）、/sethome、/home、/homes（預設上限 5 個家、支援繁體中文與倒數防作弊） |
 
 ## 世界探索與地牢結構（10）
 

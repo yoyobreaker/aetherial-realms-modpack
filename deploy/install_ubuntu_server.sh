@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Aetherial Realms v1.2.0 — Ubuntu 22.04 / 24.04 一鍵部署腳本
+# Aetherial Realms v1.2.1 — Ubuntu 22.04 / 24.04 一鍵部署腳本
 # 支援 x86_64 與 Oracle Cloud Always Free Ampere ARM64 (4 OCPU / 24GB RAM)
 
-PACK_VERSION="${PACK_VERSION:-1.2.0}"
+PACK_VERSION="${PACK_VERSION:-1.2.1}"
 INSTALL_DIR="${INSTALL_DIR:-/opt/aetherial-realms}"
 SERVICE_NAME="aetherial-realms"
 SERVER_USER="${SERVER_USER:-minecraft}"

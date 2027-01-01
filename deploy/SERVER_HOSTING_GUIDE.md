@@ -1,6 +1,7 @@
-# Aetherial Realms v1.2.0 — 伺服器架設與免架服連線全攻略
+# Aetherial Realms v1.2.1 — 伺服器架設與免架服連線全攻略
 
 這份指南幫台灣玩家整理 **4 種最實際可行的多人遊玩與架設方案**，從「零成本免架服」到「永久免費 24 小時雲端獨立伺服器」都有現成工具可以用。
+（`v1.2.1` 已內建免 OP 傳送指令 `/tpa`、`/sethome`、`/home`、`/homes`，房主與獨立服皆可直接用！）
 
 ## 方案比較總覽
 
@@ -15,9 +16,9 @@
 
 ## 方案 1：Essential Mod — 完全免架伺服器（最推薦新手）
 
-**`v1.2.0` 整合包已直接內建 Essential Mod `1.5.3`（並移除 `e4mc` 避免衝突）！**
+**`v1.2.1` 整合包已直接內建 Essential Mod `1.5.3`（並移除 `e4mc` 避免衝突）！**
 
-1. 你和朋友都匯入 `AetherialRealms-1.2.0-mc1.21.1-neoforge.mrpack`。
+1. 你和朋友都匯入 `AetherialRealms-1.2.1-mc1.21.1-neoforge.mrpack`。
 2. 進遊戲後在主畫面右上角互相加 **Essential 好友**（使用正版 Microsoft 帳號登入即可）。
 3. 房主進入單人世界 → 按 `ESC` → 點擊 **「Invite（邀請）」** 選擇朋友，對方按接受就會直接進來！
 4. 完全不需要租主機、不需要懂 IP、不需要設定路由器。
@@ -77,7 +78,7 @@ curl -fsSL https://raw.githubusercontent.com/yoyobreaker/aetherial-realms-modpac
 ```
 腳本會自動完成：
 - 安裝 Java 21、tmux、cron
-- 下載 `ServerPack-Tools.zip`、安裝 NeoForge `21.1.269` 與全部 **87 個伺服端模組＋134 個任務書**
+- 下載 `ServerPack-Tools.zip`、安裝 NeoForge `21.1.269` 與全部 **88 個伺服端模組＋134 個任務書**
 - 依據主機記憶體自動調整 JVM（24GB RAM 會自動設 `-Xms6G -Xmx12G`）
 - 自動放行 Ubuntu 本機 `ufw` 與 Oracle Cloud 預設阻擋的 `iptables` 規則
 - 設定 `systemd` 開機自動啟動、重啟保護與**每天凌晨 05:00 自動備份世界（保留 7 份）**
@@ -92,7 +93,7 @@ curl -fsSL https://raw.githubusercontent.com/yoyobreaker/aetherial-realms-modpac
 ## 方案 4：Exaroton（不想碰指令、按遊玩時數計費）
 
 1. 到 https://exaroton.com 建立新伺服器，選擇 **Software → NeoForge `1.21.1`（`21.1.269`）**。
-2. 透過電腦先解壓縮 `AetherialRealms-1.2.0-ServerPack-Tools.zip` 並執行一次下載腳本取得完整 `mods/` 資料夾。
+2. 透過電腦先解壓縮 `AetherialRealms-1.2.1-ServerPack-Tools.zip` 並執行一次下載腳本取得完整 `mods/` 資料夾。
 3. 將 `mods/` 內的 **87 個伺服端 `.jar`** 與 `config/heracles/` **134 個任務檔**上傳至 Exaroton 的 Files 頁面即可啟動（建議配置 6～8 GB RAM，沒人上線會自動關機停止扣點）。
 
 ---

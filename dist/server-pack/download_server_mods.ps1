@@ -1,4 +1,4 @@
-﻿# Aetherial Realms v1.2.0 - Windows PowerShell Dedicated Server Setup Script
+﻿# Aetherial Realms v1.2.1 - Windows PowerShell Dedicated Server Setup Script
 $ErrorActionPreference = "Stop"
 $NeoForgeVersion = "21.1.269"
 $InstallerJar = "neoforge-$NeoForgeVersion-installer.jar"
@@ -34,6 +34,7 @@ $Mods = @(
     @{ Url = "https://cdn.modrinth.com/data/lo90fZoB/versions/DYaRmc9w/heracles-neoforge-1.21.1-2.0.3.jar"; File = "heracles-neoforge-1.21.1-2.0.3.jar"; Sha512 = "169520d794a26ed2b6cde03bcb50de0c20bb5a3464ae5c3ac36ca789edea65e26ec1e923cbfffaad9ebe4657a85ae876a3297d882b4376da3b42d212d32aff6d" },
     @{ Url = "https://cdn.modrinth.com/data/QQXAdCzh/versions/8rKASRVH/Ping-Wheel-1.13.1-neoforge-1.21.1.jar"; File = "Ping-Wheel-1.13.1-neoforge-1.21.1.jar"; Sha512 = "79a819fdb532ce9a8a256431a6deec8d61737fd08dfea16847b78dd17d5775165848e3d08dbd26fa45e07ec0f92e42a858ca85ecca2bebc2c2314a20db0f461d" },
     @{ Url = "https://cdn.modrinth.com/data/nPZr02ET/versions/O09BGtgh/netherportalfix-neoforge-1.21.1-21.1.1.jar"; File = "netherportalfix-neoforge-1.21.1-21.1.1.jar"; Sha512 = "be26c53b4e7aa9dc27b05fe4cafdd120a3d1356410b35d25381d473bd9a7aa19ce6cec1bb982fda842f2a663d15dec5d12248b50141f9479a5e9ec33ed2ab3f7" },
+    @{ Url = "https://cdn.modrinth.com/data/4Ywm3d1c/versions/ieURGaWl/simple-warp-tpa-home-back-neoforge-1.3-1.21.1.jar"; File = "simple-warp-tpa-home-back-neoforge-1.3-1.21.1.jar"; Sha512 = "b6ea315d129437c91ca535a7303f257ac33625328a2cc30290d67015673d8dfe4efdfcf35d0043f67ddef9d4657a70f49294ea2ad737a44d97e7c7515dcb9492" },
     @{ Url = "https://cdn.modrinth.com/data/8oi3bsk5/versions/IY93YaEe/Terralith_1.21.1_v2.6.2_Neoforge.jar"; File = "Terralith_1.21.1_v2.6.2_Neoforge.jar"; Sha512 = "35298f1682567f63dc16658b04cee5498b30819f1c05f9712b4480d7f5eb17059db3b13ab14f81a05fe257149d11ced2cce2030d3727c1747edd8657c53e2a85" },
     @{ Url = "https://cdn.modrinth.com/data/LPjGiSO4/versions/3fv8O3xX/Nullscape_1.21.x_v1.2.14.jar"; File = "Nullscape_1.21.x_v1.2.14.jar"; Sha512 = "b35a9dfdc7180ca851aea378ee4687e18b3aae717c16870a7762afc67dc0c77598fb2c4a62cb12d6ed0eacf7c9166520e0a3e7dce20da09817065d27e62c8b44" },
     @{ Url = "https://cdn.modrinth.com/data/tpehi7ww/versions/BYUUUeZA/dungeons-and-taverns-v4.4.4.jar"; File = "dungeons-and-taverns-v4.4.4.jar"; Sha512 = "83069dc336bcc212059f753923373d9522aa5953bf4b4fe2a8cfa666b4e28d2d017daa66c4b35e315c3be8d1ad60c2872879dd47cc1f47665ebbfd102da76976" },

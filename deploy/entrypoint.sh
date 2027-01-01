@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PACK_VERSION="${PACK_VERSION:-1.2.0}"
+PACK_VERSION="${PACK_VERSION:-1.2.1}"
 SERVER_PACK_URL="${SERVER_PACK_URL:-https://github.com/yoyobreaker/aetherial-realms-modpack/raw/refs/tags/v${PACK_VERSION}/dist/AetherialRealms-${PACK_VERSION}-ServerPack-Tools.zip}"
 MEMORY_MIN="${MEMORY_MIN:-4G}"
 MEMORY_MAX="${MEMORY_MAX:-8G}"
