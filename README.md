@@ -18,10 +18,10 @@
 
 ## 下載位置
 
-前往 **[Releases v1.0.0](https://github.com/yoyobreaker/aetherial-realms-modpack/releases/tag/v1.0.0)** 直接下載：
+前往 **[Releases v1.0.0](https://github.com/yoyobreaker/aetherial-realms-modpack/releases/tag/v1.0.0)** 或點擊下方連結直接下載：
 
-- **客戶端整合包**：`AetherialRealms-1.0.0-mc1.21.1-neoforge.mrpack`（亦位於 [`dist/`](dist/AetherialRealms-1.0.0-mc1.21.1-neoforge.mrpack)）
-- **獨立伺服器工具包**：`AetherialRealms-1.0.0-ServerPack-Tools.zip`（亦位於 [`dist/`](dist/AetherialRealms-1.0.0-ServerPack-Tools.zip)）
+- **客戶端整合包（Modrinth / Prism `.mrpack`）**：[AetherialRealms-1.0.0-mc1.21.1-neoforge.mrpack](https://github.com/yoyobreaker/aetherial-realms-modpack/raw/refs/tags/v1.0.0/dist/AetherialRealms-1.0.0-mc1.21.1-neoforge.mrpack)（約 17 KB）
+- **獨立伺服器工具包（Server Pack `.zip`）**：[AetherialRealms-1.0.0-ServerPack-Tools.zip](https://github.com/yoyobreaker/aetherial-realms-modpack/raw/refs/tags/v1.0.0/dist/AetherialRealms-1.0.0-ServerPack-Tools.zip)（約 41 KB）
 
 ## 客戶端安裝教學
 
