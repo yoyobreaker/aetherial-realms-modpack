@@ -1,6 +1,6 @@
-# Aetherial Realms v1.1.0
+# Aetherial Realms v1.2.0
 
-**Minecraft `1.21.1` + NeoForge `21.1.269`** 多人冒險整合包，專注於 **冒險 RPG × 史詩 Boss × 魔法 × 輕量機械 × 多人合作**，**不含建築／裝飾雜物模組**，並內建 **8 大章節・134 個繁體中文 Odyssey Quests（Heracles）任務書**、語音、光影與滿滿的便利性優化。
+**Minecraft `1.21.1` + NeoForge `21.1.269`** 多人冒險整合包，專注於 **冒險 RPG × 史詩 Boss × 魔法 × 輕量機械 × 多人合作**，**不含建築／裝飾雜物模組**，內建 **8 大章節・134 個繁體中文 Odyssey Quests（Heracles）任務書**、**Essential Mod 免架服好友連線**、語音、光影與 **Docker／Oracle Cloud 一鍵架服套件**。
 
 ## 整合包重點
 
@@ -10,21 +10,52 @@
 | **模組載入器** | NeoForge `21.1.269` |
 | **Java 需求** | Java `21`（64-bit） |
 | **模組總數** | **109 個客戶端／87 個伺服端**（84 個精選核心＋25 個自動解析前置庫） |
+| **免架服連線** | **Essential Mod `1.5.3`**（已取代 `e4mc` 避免衝突，好友名單一鍵邀請進世界） |
 | **內建任務書** | **Odyssey Quests (Heracles `2.0.3`)**：8 大章節、**134 個繁體中文任務**（58 個關鍵／Boss 任務附 **64 格隊友同步按鈕**） |
 | **內建光影包** | 2 組（`Complementary Reimagined r5.10.1`、`Complementary Unbound r5.10.1`，預設關閉，按 `K` 切換） |
 | **建議記憶體** | `6 GB ~ 8 GB` |
-| **驗證狀態** | 134/134 任務通過 Codec／白名單／標籤／拓撲驗證（0 錯誤、0 警告）；真實 NeoForge `21.1.269` 獨立伺服器開機實測通過（`Done (44.784s)!`，6 維度正常載入與存檔關閉） |
+| **驗證狀態** | 134/134 任務通過 Codec／白名單／標籤／拓撲驗證（0 錯誤、0 警告）；真實 Docker 容器＋NeoForge `21.1.269` 開服實測通過（`Done (28.766s)!`、UDP `24454` 語音啟動、`SIGTERM` 8.5s 優雅停止） |
 
 - 完整分類模組清單：[dist/MODLIST.md](dist/MODLIST.md)
+- 4 大架設／免架服完整攻略：[deploy/SERVER_HOSTING_GUIDE.md](deploy/SERVER_HOSTING_GUIDE.md)
 
-## 下載位置（v1.1.0 最新版）
+## 下載位置（v1.2.0 最新版）
 
-前往 **[Releases v1.1.0](https://github.com/yoyobreaker/aetherial-realms-modpack/releases/tag/v1.1.0)** 或點擊下方連結直接下載：
+前往 **[Releases v1.2.0](https://github.com/yoyobreaker/aetherial-realms-modpack/releases/tag/v1.2.0)** 或點擊下方連結直接下載：
 
-- **客戶端整合包（Modrinth / Prism `.mrpack`）**：[AetherialRealms-1.1.0-mc1.21.1-neoforge.mrpack](https://github.com/yoyobreaker/aetherial-realms-modpack/raw/refs/tags/v1.1.0/dist/AetherialRealms-1.1.0-mc1.21.1-neoforge.mrpack)（189,771 bytes，已內建完整 134 任務）
-- **獨立伺服器工具包（Server Pack `.zip`）**：[AetherialRealms-1.1.0-ServerPack-Tools.zip](https://github.com/yoyobreaker/aetherial-realms-modpack/raw/refs/tags/v1.1.0/dist/AetherialRealms-1.1.0-ServerPack-Tools.zip)（213,958 bytes，已內建 `config/heracles/` 任務書）
+- **客戶端整合包（Modrinth / Prism `.mrpack`）**：[AetherialRealms-1.2.0-mc1.21.1-neoforge.mrpack](https://github.com/yoyobreaker/aetherial-realms-modpack/raw/refs/tags/v1.2.0/dist/AetherialRealms-1.2.0-mc1.21.1-neoforge.mrpack)（189,828 bytes，已內建 Essential Mod `1.5.3` 與 134 任務）
+- **獨立伺服器工具包（Server Pack `.zip`）**：[AetherialRealms-1.2.0-ServerPack-Tools.zip](https://github.com/yoyobreaker/aetherial-realms-modpack/raw/refs/tags/v1.2.0/dist/AetherialRealms-1.2.0-ServerPack-Tools.zip)（214,186 bytes，已內建 `config/heracles/` 任務書）
 
-> 舊版 `v1.0.0` 仍保留在 [Releases v1.0.0](https://github.com/yoyobreaker/aetherial-realms-modpack/releases/tag/v1.0.0)。
+> 舊版保留於 [Releases v1.1.0](https://github.com/yoyobreaker/aetherial-realms-modpack/releases/tag/v1.1.0) 與 [Releases v1.0.0](https://github.com/yoyobreaker/aetherial-realms-modpack/releases/tag/v1.0.0)。
+
+## 客戶端安裝教學
+
+### Modrinth App（推薦）
+1. 開啟 **Modrinth App**，點選左側 **「＋（Create new instance）」**。
+2. 選擇 **「From file」**，匯入 `AetherialRealms-1.2.0-mc1.21.1-neoforge.mrpack`。
+3. 等待啟動器自動自 Modrinth 官方 CDN 下載全部 109 個模組與 2 組光影。
+4. 在實例設定中將 **Memory allocated** 調整為 **`6144 MB` ~ `8192 MB`** 即可啟動。
+
+### Prism Launcher
+1. 開啟 **Prism Launcher** → **「新增實例（Add Instance）」** → 左側 **「匯入（Import）」**。
+2. 選擇 `.mrpack` 檔案並確認匯入（啟動時會自動安裝 NeoForge `21.1.269` 與下載模組）。
+3. 確認使用 Java 21 並分配 **`6144 ~ 8192 MB`** 記憶體。
+
+## 多人連線與架設方式（4 種方案）
+
+完整步驟與 `playit.gg`／`Oracle Cloud` 教學請參閱 **[deploy/SERVER_HOSTING_GUIDE.md](deploy/SERVER_HOSTING_GUIDE.md)**：
+
+1. **Essential Mod（已內建・免架服）**：房主進單人世界 → `ESC` → **「Invite（邀請）」** → 選擇好友即可一鍵進來。
+2. **自家電腦 Docker Compose + `playit.gg`（免費免開埠）**：
+   ```bash
+   cd deploy && cp .env.example .env   # 將 EULA=FALSE 改為 TRUE
+   docker compose up -d --build        # 外網隧道加上 --profile playit
+   ```
+3. **Oracle Cloud Always Free（永久免費 24H・4核/24G ARM64）**：開好 Ubuntu 24.04 VM 並放行 `TCP 25565` / `UDP 24454` 後一行指令架完：
+   ```bash
+   curl -fsSL https://raw.githubusercontent.com/yoyobreaker/aetherial-realms-modpack/main/deploy/install_ubuntu_server.sh | sudo bash
+   ```
+4. **Exaroton（免指令按時數計費）**：選 NeoForge `1.21.1 (21.1.269)`，上傳 `mods/` 與 `config/heracles/`。
 
 ## 內建任務書（8 大章節・134 個任務）
 
@@ -40,57 +71,7 @@
 | **8** | 終局榮耀：世界征服者 | 8 | 跨章節里程碑整合、收集與團隊大團結紀念、終極榮耀禮盒 |
 
 - **獎勵設計**：全任務採 `collection: "AUTOMATIC"`（不吃掉你的裝備與工具），提供輕量但有感的材料、經驗等級與 **129 組 `heracles:selectable` 自選補給禮包**。
-- **多人同步方式**：共 **58 個關鍵／Boss／維度／里程碑任務** 附有 **「同步附近隊友進度 (64格)」** 按鈕，點一下就會執行 `heracles complete <ID> @a[distance=..64]`，讓在場朋友同步解鎖並**各自領取自己那一份完整獎勵**；跨距離或晚加入的朋友可由管理員輸入 `/heracles complete <任務ID> <玩家名>`。
-
-## v1.1.0 新增便利性與多人模組
-
-- **任務系統**：`Odyssey Quests (Heracles 2.0.3)`、`Resourceful Lib`
-- **多人便利**：`Ping Wheel`（中鍵 3D 標記）、`NetherPortalFix`（修正地獄門出口錯亂）
-- **冒險與裝備體驗**：`Overflowing Bars`（多層血甲條）、`XP Tome`（經驗存儲書 `xpbook:xp_tome`）、`Easy Anvils`、`Easy Magic`、`Visual Workbench`、`Trading Post`、`ShulkerBoxTooltip`、`Inventory Essentials`、`Inventory Profiles Next`（一鍵整理背包／箱子）、`Spyglass Improvements`（按 `Z` 望遠縮放）、`Just Enough Professions`、`BetterF3`
-
-## 客戶端安裝教學
-
-### Modrinth App（推薦）
-1. 開啟 **Modrinth App**，點選左側 **「＋（Create new instance）」**。
-2. 選擇 **「From file」**，匯入 `AetherialRealms-1.1.0-mc1.21.1-neoforge.mrpack`。
-3. 等待啟動器自動自 Modrinth 官方 CDN 下載全部 109 個模組與 2 組光影。
-4. 在實例設定中將 **Memory allocated** 調整為 **`6144 MB` ~ `8192 MB`** 即可啟動。
-
-### Prism Launcher
-1. 開啟 **Prism Launcher** → **「新增實例（Add Instance）」** → 左側 **「匯入（Import）」**。
-2. 選擇 `.mrpack` 檔案並確認匯入（啟動時會自動安裝 NeoForge `21.1.269` 與下載模組）。
-3. 確認使用 Java 21 並分配 **`6144 ~ 8192 MB`** 記憶體。
-
-## 多人連線指南
-
-### 方案 A：房主直接開世界（內建 `e4mc`）
-1. 所有人都匯入同一份 `.mrpack`。
-2. 房主進入單人世界 → 按 `ESC` → **「對區網開放（Open to LAN）」**。
-3. 複製聊天室自動跳出的 `.e4mc.link` 公網網址給朋友，朋友至 **「多人遊戲 → 直接連線」** 貼上即可加入。
-
-### 方案 B：獨立伺服器（`ServerPack-Tools.zip`）
-已自動剔除純客戶端模組，只留下乾淨的 **87 個伺服端模組**，並已內建 `config/heracles/` 完整 134 任務書。
-
-- **Linux / macOS**：解壓縮 `AetherialRealms-1.1.0-ServerPack-Tools.zip` 到空資料夾後執行：
-  ```bash
-  chmod +x download_server_mods.sh
-  ./download_server_mods.sh
-  echo "eula=true" > eula.txt
-  ./start_server.sh
-  ```
-- **Windows（PowerShell）**：解壓縮後執行：
-  ```powershell
-  Set-ExecutionPolicy -Scope Process Bypass
-  .\download_server_mods.ps1
-  ```
-  執行一次 `start_server.bat` 產生 `eula.txt`，改成 `eula=true` 後再執行一次即可開服。
-
-- **連接埠**：遊戲主埠 `25565 / TCP`；**Simple Voice Chat 距離語音埠 `24454 / UDP`**。
-- **建議預先生成區塊（Chunky）**：
-  ```text
-  chunky radius 2500
-  chunky start
-  ```
+- **彈性多人同步**：**58 個關鍵／Boss／維度／里程碑任務** 附 **「同步附近隊友進度 (64格)」** 按鈕，點一下讓在場朋友同步解鎖並**各自領取一份完整獎勵**；跨距離補發指令為 `/heracles complete <任務ID> <玩家名>`。
 
 ## 常用快捷鍵
 
@@ -107,8 +88,6 @@
 | `蹲下砍樹` | 快速砍倒整棵樹 | FallingTree |
 
 ## 自行重新驗證與建置
-
-本倉庫保留完整模組規格、任務原始檔、生成器與驗證腳本（安裝 Python 3，無需額外套件）：
 
 ```bash
 python3 quests_build/extract_registries.py   # 掃描本地 .cache/ 抽取真實白名單

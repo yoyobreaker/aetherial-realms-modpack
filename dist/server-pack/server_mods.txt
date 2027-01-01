@@ -1,4 +1,4 @@
-# Aetherial Realms v1.1.0 - Dedicated Server Mods (1.21.1 / NeoForge 21.1.269)
+# Aetherial Realms v1.2.0 - Dedicated Server Mods (1.21.1 / NeoForge 21.1.269)
 # Total server-side mods: 87
 
 [MOD] lithium-neoforge-0.15.4+mc1.21.1.jar | Lithium (mc1.21.1-0.15.4-neoforge) | https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar

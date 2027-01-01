@@ -1,10 +1,10 @@
-# Aetherial Realms v1.1.0 — 獨立伺服器架設說明
+# Aetherial Realms v1.2.0 — 獨立伺服器架設說明
 
 - **Minecraft 版本**：`1.21.1`
 - **模組載入器**：NeoForge `21.1.269`
 - **Java 需求**：Java `21`（64-bit）
 - **建議記憶體**：`6 GB ~ 8 GB`（4 人以上冒險建議 `8 GB`）
-- **已自動剔除純客戶端模組**（Sodium、Iris、光影包、e4mc、聊天頭像等），伺服端共 **87 個模組**。
+- **已自動剔除純客戶端模組**（Sodium、Iris、光影包、Essential Mod、聊天頭像等），伺服端共 **87 個模組**。
 
 ## 快速架設步驟
 
@@ -26,6 +26,9 @@ echo "eula=true" > eula.txt
 2. 執行一次 `start_server.bat` 產生 `eula.txt`，打開改成 `eula=true`。
 3. 再次執行 `start_server.bat` 即可開服。
 
+### 進階一鍵架服（Docker Compose / Oracle Cloud 免費雲端）
+請參閱倉庫內 [`deploy/SERVER_HOSTING_GUIDE.md`](https://github.com/yoyobreaker/aetherial-realms-modpack/blob/main/deploy/SERVER_HOSTING_GUIDE.md)，支援自家電腦 + `playit.gg` 免開埠（含 UDP 語音）以及 Oracle Cloud Always Free 24H 免費主機。
+
 ## 多人連線與連接埠設定
 - **遊戲主埠**：`25565 / TCP`
 - **Simple Voice Chat 語音埠**：`24454 / UDP`（若未開放 UDP 24454，遊戲仍可正常連線，僅距離語音無法使用）
@@ -45,4 +48,4 @@ chunky start
 - 跨距離補發或晚加入的朋友，可由管理員輸入：`/heracles complete <任務ID> <玩家名>`（按 Tab 可自動補全任務 ID）。
 
 ## 不想自己架伺服器？
-本整合包客戶端已內建 **e4mc**：房主只要直接開單人世界 → 按 `ESC` → **「對區網開放」**，聊天室就會自動跳出一組公網網址，複製給朋友貼進「多人遊戲 → 直接連線」即可一起玩！
+本整合包客戶端已內建 **Essential Mod**：房主只要直接進入單人世界 → 按 `ESC` → 點擊 **「Invite（邀請）」** 即可透過好友名單一鍵邀請朋友加入你的世界（無須架伺服器或設定路由器）！

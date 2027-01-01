@@ -1,8 +1,8 @@
 {
   "name": "Aetherial Realms",
   "slug": "AetherialRealms",
-  "version": "1.1.0",
-  "summary": "MC 1.21.1 NeoForge 多人冒險 RPG × 魔法 × 輕量機械整合包（內建 8 章 Odyssey Quests 任務書、語音、光影與便利優化）",
+  "version": "1.2.0",
+  "summary": "MC 1.21.1 NeoForge 多人冒險 RPG × 魔法 × 輕量機械整合包（內建 8 章 Odyssey Quests 任務書、Essential Mod 免架服連線、語音與光影）",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.269",
   "java_version": "21",
@@ -32,7 +32,7 @@
       "id": "multiplayer",
       "name": "多人連線與合作",
       "mods": [
-        { "slug": "e4mc", "release_only": true, "client_only": true, "note": "房主開單人世界（區網）即可產生公網網址給朋友連線" },
+        { "slug": "essential", "version_number": "1.5.3", "release_only": true, "client_only": true, "note": "Essential Mod：好友名單、免架服一鍵邀請進世界（與 Simple Voice Chat 相容）" },
         { "slug": "simple-voice-chat", "release_only": true, "note": "遊戲內距離語音聊天（按 V 設定，獨立伺服器需開 UDP 24454）" },
         { "slug": "lootr", "release_only": true, "note": "戰利品箱每人獨立一份，多人探險不搶寶" },
         { "slug": "open-parties-and-claims", "note": "組隊、隊友位置顯示與領地保護" },

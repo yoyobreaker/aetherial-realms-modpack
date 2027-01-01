@@ -1,0 +1,36 @@
+services:
+  minecraft:
+    build: .
+    container_name: aetherial-realms
+    restart: unless-stopped
+    stdin_open: true
+    tty: true
+    stop_grace_period: 90s
+    ports:
+      - "25565:25565/tcp"
+      - "24454:24454/udp"
+    environment:
+      EULA: "${EULA:-FALSE}"
+      PACK_VERSION: "${PACK_VERSION:-1.2.0}"
+      MEMORY_MIN: "${MEMORY_MIN:-4G}"
+      MEMORY_MAX: "${MEMORY_MAX:-8G}"
+      ONLINE_MODE: "${ONLINE_MODE:-true}"
+      VIEW_DISTANCE: "${VIEW_DISTANCE:-10}"
+      SIMULATION_DISTANCE: "${SIMULATION_DISTANCE:-8}"
+      MAX_PLAYERS: "${MAX_PLAYERS:-10}"
+      MOTD: "${MOTD:-Aetherial Realms v1.2.0 | MC 1.21.1 NeoForge}"
+      VOICE_HOST: "${VOICE_HOST:-}"
+      VOICE_PORT: "${VOICE_PORT:-24454}"
+    volumes:
+      - ./data:/data
+
+  # 選配：自家電腦無公網 IP / 不想開路由器連接埠時使用 playit.gg
+  # 啟動方式：docker compose --profile playit up -d
+  playit:
+    profiles: ["playit"]
+    image: ghcr.io/playit-cloud/playit-agent:0.15
+    container_name: aetherial-realms-playit
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      SECRET_KEY: "${PLAYIT_SECRET_KEY:-}"

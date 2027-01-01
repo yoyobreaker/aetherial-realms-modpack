@@ -1,4 +1,4 @@
-﻿# Aetherial Realms v1.1.0 - Windows PowerShell Dedicated Server Setup Script
+﻿# Aetherial Realms v1.2.0 - Windows PowerShell Dedicated Server Setup Script
 $ErrorActionPreference = "Stop"
 $NeoForgeVersion = "21.1.269"
 $InstallerJar = "neoforge-$NeoForgeVersion-installer.jar"

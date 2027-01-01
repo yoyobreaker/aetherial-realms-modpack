@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Aetherial Realms v1.1.0 - Linux/macOS Dedicated Server Setup Script
+# Aetherial Realms v1.2.0 - Linux/macOS Dedicated Server Setup Script
 NEOFORGE_VERSION="21.1.269"
 INSTALLER_JAR="neoforge-${NEOFORGE_VERSION}-installer.jar"
 INSTALLER_URL="https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.269/neoforge-21.1.269-installer.jar"

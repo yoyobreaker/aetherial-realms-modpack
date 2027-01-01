@@ -1,4 +1,4 @@
-# Aetherial Realms v1.1.0 模組清單
+# Aetherial Realms v1.2.0 模組清單
 
 - **Minecraft**：`1.21.1`
 - **NeoForge**：`21.1.269`
@@ -31,7 +31,7 @@
 
 | 模組 | 版本 | 端點 | 說明 |
 | :--- | :--- | :---: | :--- |
-| [e4mc](https://modrinth.com/mod/e4mc) | `6.2.3-neoforge` | 僅客戶端 | 房主開單人世界（區網）即可產生公網網址給朋友連線 |
+| [Essential Mod](https://modrinth.com/mod/essential) | `1.5.3` | 僅客戶端 | Essential Mod：好友名單、免架服一鍵邀請進世界（與 Simple Voice Chat 相容） |
 | [Simple Voice Chat](https://modrinth.com/mod/simple-voice-chat) | `neoforge-1.21.1-2.6.22` | 雙端 | 遊戲內距離語音聊天（按 V 設定，獨立伺服器需開 UDP 24454） |
 | [Lootr](https://modrinth.com/mod/lootr) | `1.21.1-1.11.38.128` | 雙端 | 戰利品箱每人獨立一份，多人探險不搶寶 |
 | [Open Parties and Claims](https://modrinth.com/mod/open-parties-and-claims) | `neoforge-1.21.1-0.34.1` | 雙端 | 組隊、隊友位置顯示與領地保護 |
