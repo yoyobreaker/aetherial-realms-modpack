@@ -1,0 +1,75 @@
+{
+  "dependencies": [],
+  "tasks": {
+    "check_read": {
+      "type": "heracles:check",
+      "title": "閱讀歡迎指南並勾選完成",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "heracles:quest_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 2
+    },
+    "bread": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bread",
+        "count": 8
+      }
+    },
+    "torch": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:torch",
+        "count": 16
+      }
+    }
+  },
+  "display": {
+    "title": "歡迎來到 Aetherial Realms！",
+    "subtitle": "翻開任務日誌，展開八大篇章的奇幻冒險。",
+    "description": [
+      "歡迎加入 Aetherial Realms v1.1.0 冒險整合包！",
+      "",
+      "本任務書共分為 8 個篇章，從啟程、農夫料理、武裝飾品、雙軌魔法（Iron's Spells × Ars Nouveau）、機械與智慧倉儲，一路延伸到史詩 Boss 討伐、異界維度與終局榮耀。",
+      "",
+      "新手小提示：",
+      "• 所有物品任務皆採「自動偵測（不消耗道具）」，請安心持有裝備與材料。",
+      "• 開啟背包右側的 JEI 可查詢合成配方（游標移到物品上按 R 查合成、按 U 查用途）。",
+      "• 畫面頂端的 Jade 提示列會即時顯示準星指向的方塊與生物資訊。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "heracles:quest_book",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+    "groups": {
+      "1. 啟程與多人同樂": {
+        "position": [
+          -192,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "dependencies": [
+    "ch7aethersurvival"
+  ],
+  "tasks": {
+    "zanite": {
+      "type": "heracles:item",
+      "title": "收集紫晶寶石 ×6",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aether:zanite_gemstone",
+          "count": 1
+        }
+      },
+      "item": "aether:zanite_gemstone",
+      "amount": 6,
+      "collection": "AUTOMATIC"
+    },
+    "altar": {
+      "type": "heracles:item",
+      "title": "製作天境祭壇 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aether:altar",
+          "count": 1
+        }
+      },
+      "item": "aether:altar",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "gravitite": {
+      "type": "heracles:item",
+      "title": "獲得附魔重力礦石 ×4",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aether:enchanted_gravitite",
+          "count": 1
+        }
+      },
+      "item": "aether:enchanted_gravitite",
+      "amount": 4,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 6
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "天境鍛造補給包",
+      "amount": 1,
+      "rewards": {
+        "gravitite": {
+          "type": "heracles:item",
+          "item": {
+            "id": "aether:enchanted_gravitite",
+            "count": 2
+          }
+        },
+        "zanite_block": {
+          "type": "heracles:item",
+          "item": {
+            "id": "aether:zanite_block",
+            "count": 1
+          }
+        },
+        "life_shard": {
+          "type": "heracles:item",
+          "item": {
+            "id": "aether:life_shard",
+            "count": 1
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "紫晶與重力武裝",
+    "subtitle": "建造天境祭壇，將重力礦石附魔昇華。",
+    "description": [
+      "紫晶寶石 (Zanite Gemstone) 打造的工具與護甲具有「耐久度越低、效率／防禦越高」的特殊性質。",
+      "",
+      "將開採到的重力礦石放入天境祭壇 (Altar)，投入神珀碎片即可煉成「附魔重力礦石 (Enchanted Gravitite)」，用來鍛造能把敵人擊飛至半空中的頂級重力裝備！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aether:enchanted_gravitite",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "7. 異界維度遠征": {
+        "position": [
+          0,
+          -104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "dependencies": [
+    "ch4arsstart"
+  ],
+  "tasks": {
+    "novice_book": {
+      "type": "heracles:item",
+      "title": "製作入門魔法書 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:novice_spell_book",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:novice_spell_book",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "初級魔藝資源包",
+      "amount": 1,
+      "rewards": {
+        "opt_amethyst": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:amethyst_shard",
+            "count": 12
+          }
+        },
+        "opt_lapis": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:lapis_lazuli",
+            "count": 16
+          }
+        },
+        "opt_dowsing": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:dowsing_rod",
+            "count": 1
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "入門魔法書",
+    "subtitle": {
+      "text": "合成你的第一本魔藝法術書，體驗自訂法術。"
+    },
+    "description": [
+      "合成入門魔法書（Novice Spell Book）後，預設已解鎖「投射」、「觸碰」、「自身」、「挖掘」、「傷害」等基礎符文。",
+      "",
+      "手持魔法書按 C（或預設鍵位）開啟法術編輯介面，就能立刻做出遠距離採礦或自療小魔法！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ars_nouveau:novice_spell_book",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          -160,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

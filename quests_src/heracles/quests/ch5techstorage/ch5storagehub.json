@@ -1,0 +1,130 @@
+{
+  "dependencies": [
+    "ch5tomscraft"
+  ],
+  "tasks": {
+    "wireless": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "toms_storage:wireless_terminal",
+          "count": 1
+        }
+      },
+      "item": "toms_storage:wireless_terminal",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "無線終端"
+    },
+    "adv_wireless": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "toms_storage:adv_wireless_terminal",
+          "count": 1
+        }
+      },
+      "item": "toms_storage:adv_wireless_terminal",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "進階無線終端"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 8
+    },
+    "bonus": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:golden_apple",
+        "count": 4
+      },
+      "title": "金蘋果 ×4"
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "倉儲里程碑寶藏",
+      "amount": 1,
+      "rewards": {
+        "opt_netherite": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 1
+          },
+          "title": "獄髓錠 ×1"
+        },
+        "opt_diablk": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond_block",
+            "count": 1
+          },
+          "title": "鑽石方塊 ×1"
+        },
+        "opt_exp": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 24
+          },
+          "title": "經驗瓶 ×24"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch5storagehub @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "智慧倉儲中樞：無線終端",
+    "subtitle": {
+      "text": "隨時隨地連線基地總倉，多人共享資源網！"
+    },
+    "description": [
+      "製作無線終端（Wireless Terminal），並在鍛造台搭配獄髓升級鍛造模板與獄髓錠升級為進階無線終端（Advanced Wireless Terminal）。",
+      "",
+      "一般無線終端可延伸靠近終端時的操作距離；對著儲存／合成終端蹲下右鍵即可綁定進階無線終端。於終端 8 格內建造烽火台可解鎖全維度甚至跨維度存取——別忘了用 Open Parties & Claims 強制載入基地區塊！",
+      "",
+      "完成此里程碑將自動同步給附近 64 格內的隊友！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "toms_storage:adv_wireless_terminal",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          288,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

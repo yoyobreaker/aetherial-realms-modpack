@@ -1,0 +1,108 @@
+{
+  "dependencies": [
+    "ch6aquamirae"
+  ],
+  "tasks": {
+    "kill": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗利維坦 (The Leviathan)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "cataclysm:abyss_eye",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "cataclysm:the_leviathan"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 11
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "深淵凱旋補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond_block",
+            "count": 1
+          },
+          "title": "鑽石方塊 ×1"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 1
+          },
+          "title": "獄髓錠 ×1"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:enchanted_golden_apple",
+            "count": 1
+          },
+          "title": "附魔金蘋果 ×1"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6leviathan @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "災變：深淵利維坦",
+    "subtitle": "潛入沉沒之城，挑戰跨維度深海巨龍。",
+    "description": [
+      "【定位方式】：使用【深淵之眼（Eye of Abyss）】尋找深海中的【沉沒之城（Sunken City）】。",
+      "【召喚方式】：備妥【深淵祭品（Abyssal Sacrifice）】獻祭於【深淵祭壇（Altar of Abyss）】。",
+      "",
+      "【戰鬥重點】：",
+      "• 強烈建議配戴水下呼吸（呼吸管／海靈核心／打撈者潛裝）與深海漫遊附魔，利維坦的深淵光束與黑洞撕裂極具破壞力！",
+      "• 掉落重點：【潮汐利爪（Tidal Claws）】與【深淵之卵】等珍寶。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "cataclysm:tidal_claws",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          128,
+          104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

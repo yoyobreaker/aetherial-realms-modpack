@@ -1,0 +1,108 @@
+{
+  "dependencies": [
+    "ch5casing"
+  ],
+  "tasks": {
+    "press": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:mechanical_press",
+          "count": 1
+        }
+      },
+      "item": "create:mechanical_press",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "機械衝壓機"
+    },
+    "sheets": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:iron_sheet",
+          "count": 1
+        }
+      },
+      "item": "create:iron_sheet",
+      "amount": 8,
+      "collection": "AUTOMATIC",
+      "title": "壓製鐵板 ×8"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "板材補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_depot": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:depot",
+            "count": 2
+          },
+          "title": "置物台 ×2"
+        },
+        "opt_csheet": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:copper_sheet",
+            "count": 12
+          },
+          "title": "銅板 ×12"
+        },
+        "opt_gsheet": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:golden_sheet",
+            "count": 8
+          },
+          "title": "金板 ×8"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "衝壓成形：金屬板材",
+    "subtitle": {
+      "text": "鏗！把錠類壓成所有進階機械必需的金屬板。"
+    },
+    "description": [
+      "組裝機械衝壓機，將它放置在置物台（Depot）或輸送帶上方並空出一格空氣。",
+      "",
+      "通入動能後把鐵錠放上置物台，即可壓製成鐵板；銅錠、金錠與黃銅錠同樣能藉此加工為板材！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:mechanical_press",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/gears.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          -160,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

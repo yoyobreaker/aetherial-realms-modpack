@@ -1,0 +1,67 @@
+{
+  "dependencies": [
+    "ch1voiceping"
+  ],
+  "tasks": {
+    "check_opac": {
+      "type": "heracles:check",
+      "title": "熟悉 OPAC 組隊與領地保護介面",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:shield",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 2
+    },
+    "emerald": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:emerald",
+        "count": 4
+      }
+    }
+  },
+  "display": {
+    "title": "隊伍與領地保護",
+    "subtitle": "建立團隊、圈下基地，告別誤爆與惡意破壞。",
+    "description": [
+      "使用 Open Parties and Claims（OPAC）管理多人基地：",
+      "",
+      "• 輸入指令 /opac 或按下預設 UI 熱鍵（' 鍵，可於設定確認）即可建立隊伍並邀請好友。",
+      "• 在地圖上點擊即可認領區塊（Claim），保護基地箱子與建築免受苦力怕爆炸、火勢蔓延或其他玩家誤拆。",
+      "• 記得在隊伍設定中勾選允許隊友互動箱子與開關門，合作建設才會順暢喔！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:shield",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "1. 啟程與多人同樂": {
+        "position": [
+          0,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

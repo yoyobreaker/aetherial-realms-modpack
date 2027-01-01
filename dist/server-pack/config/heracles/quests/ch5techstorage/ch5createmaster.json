@@ -1,0 +1,147 @@
+{
+  "dependencies": [
+    "ch5jetpack"
+  ],
+  "tasks": {
+    "grindstone": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create_enchantment_industry:mechanical_grindstone",
+          "count": 1
+        }
+      },
+      "item": "create_enchantment_industry:mechanical_grindstone",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "機械砂輪"
+    },
+    "enchanter": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create_enchantment_industry:blaze_enchanter",
+          "count": 1
+        }
+      },
+      "item": "create_enchantment_industry:blaze_enchanter",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "烈焰附魔師"
+    },
+    "printer": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create_enchantment_industry:printer",
+          "count": 1
+        }
+      },
+      "item": "create_enchantment_industry:printer",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "印刷機"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 10
+    },
+    "exp_bottles": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:experience_bottle",
+        "count": 24
+      },
+      "title": "經驗瓶 ×24"
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "附魔宗師典藏禮包",
+      "amount": 1,
+      "rewards": {
+        "opt_superxp": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create_enchantment_industry:super_experience_nugget",
+            "count": 8
+          },
+          "title": "超級經驗顆粒 ×8"
+        },
+        "opt_netherite": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 2
+          },
+          "title": "獄髓錠 ×2"
+        },
+        "opt_diablk": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond_block",
+            "count": 1
+          },
+          "title": "鑽石方塊 ×1"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch5createmaster @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "附魔工業大師：烈焰附魔與複製",
+    "subtitle": {
+      "text": "回收液態經驗、烈焰強化、無限複製附魔書！"
+    },
+    "description": [
+      "精通機械動力：附魔工業（CEI 2.4.2）核心設備：",
+      "• 機械砂輪（Mechanical Grindstone）：安山合金×8＋傳動桿，研磨拋光並剝離附魔回收液態經驗。",
+      "• 烈焰附魔師（Blaze Enchanter）：於鍛造台以烈焰升級鍛造模板＋烈焰燃燒室＋附魔台升級，供應液態經驗即可進行強化與模板附魔。",
+      "• 印刷機（Printer）：黃銅板＋注液器＋鐵方塊，消耗液態經驗輕鬆複製附魔書、成書與旗幟圖案！",
+      "",
+      "進階玩法：再於鍛造台搭配鐵砧升級出烈焰鍛造師（Blaze Forger）無懲罰融合裝備、製作經驗艙口（Experience Hatch）存取儲罐，並將超級經驗方塊壓製成超級附魔模板（Super Enchanting Template），突破附魔等級上限！",
+      "",
+      "完成此里程碑將自動同步給附近 64 格內的隊友！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create_enchantment_industry:blaze_enchanter",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          416,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

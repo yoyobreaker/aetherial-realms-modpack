@@ -1,0 +1,118 @@
+{
+  "dependencies": [
+    "ch6monstrosity",
+    "ch6ignis",
+    "ch6ancientremnant",
+    "ch6harbinger",
+    "ch6enderguardian",
+    "ch6leviathan",
+    "ch6maledictus",
+    "ch6scylla"
+  ],
+  "tasks": {
+    "conquest_check": {
+      "type": "heracles:check",
+      "title": "宣誓達成八大災變征服，領取傳奇榮耀！",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "cataclysm:ignitium_block",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 15
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "災變征服者至尊禮包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 3
+          },
+          "title": "獄髓錠 ×3"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:enchanted_golden_apple",
+            "count": 2
+          },
+          "title": "附魔金蘋果 ×2"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 32
+          },
+          "title": "附魔之瓶 ×32"
+        }
+      }
+    },
+    "feast": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:honey_glazed_ham",
+        "count": 4
+      },
+      "title": "蜜汁火腿 ×4"
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6cataclysmconquest @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "災變征服者",
+    "subtitle": "八大災變盡數俯首，你們的傳奇已響徹整片大陸！",
+    "description": [
+      "不可思議的壯舉！你與隊友已攜手討伐 L_Ender's Cataclysm 全數八位史詩 Boss：",
+      "獄髓巨獸、焰魔、遠古遺骸、先驅者、終界守衛者、利維坦、咒翼靈骸與風暴女皇斯庫拉！",
+      "",
+      "• 透過團隊 64 格同步機制，所有並肩作戰的夥伴皆可共同見證這份榮耀，免去搶尾刀的遺憾。",
+      "• 此為第六章最終里程碑，亦是第八章【世界征服者】的核心條件之一！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "cataclysm:ignitium_block",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          256,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

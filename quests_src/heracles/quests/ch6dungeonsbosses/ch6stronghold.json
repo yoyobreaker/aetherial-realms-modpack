@@ -1,0 +1,102 @@
+{
+  "dependencies": [
+    "ch6dungeoncrawl"
+  ],
+  "tasks": {
+    "sh": {
+      "type": "heracles:structure",
+      "title": "發現一座強化終界要塞",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:ender_eye",
+          "count": 1
+        }
+      },
+      "structures": "betterstrongholds:stronghold"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "要塞遠征補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:ender_eye",
+            "count": 4
+          },
+          "title": "終界之眼 ×4"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 4
+          },
+          "title": "鑽石 ×4"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "waystones:warp_scroll",
+            "count": 2
+          },
+          "title": "傳送捲軸 ×2"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6stronghold @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "遠古要塞之門",
+    "subtitle": "投擲終界之眼，尋訪宏偉的強化終界要塞。",
+    "description": [
+      "YUNG's Better Strongholds 將通往終界的要塞全面升級成迷宮般的地下堡壘，包含圖書館、軍械庫、監獄、儲藏室與莊嚴的傳送門大廳。",
+      "",
+      "探索時記得做好路標記號，也可以攜帶 Waystone 傳送石，方便日後與隊友隨時集結前往終界！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:ender_eye",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          -192,
+          -156
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

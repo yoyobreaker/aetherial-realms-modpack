@@ -1,0 +1,81 @@
+{
+  "dependencies": [
+    "ch1opac"
+  ],
+  "tasks": {
+    "check_lootr": {
+      "type": "heracles:check",
+      "title": "瞭解 Lootr 獨立戰利品機制",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "lootr:lootr_chest",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 2
+    },
+    "loot_pack": {
+      "type": "heracles:selectable",
+      "title": "尋寶啟動自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_gold": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:gold_ingot",
+            "count": 6
+          }
+        },
+        "opt_iron": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 8
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "人人有份的戰利品箱",
+    "subtitle": "認識 Lootr 獨立戰利品，隊友再也不用搶箱子。",
+    "description": [
+      "探索地牢、沉船或村莊時，你會看到發著金光的 Lootr 戰利品箱（lootr:lootr_chest）！",
+      "",
+      "• 每位玩家打開同一個 Lootr 容器時，都會獨立生成專屬戰利品，不會被先跑進去探險的隊友搜刮一空。",
+      "• 箱子外觀顏色代表狀態：金色＝你還沒開過；一般深色＝你已經領取過了。",
+      "• 相同機制也適用於戰利品木桶、界伏盒、儲物箱礦車與飾紋陶罐。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "lootr:lootr_chest",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
+    "groups": {
+      "1. 啟程與多人同樂": {
+        "position": [
+          64,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

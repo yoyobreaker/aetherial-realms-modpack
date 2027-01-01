@@ -1,0 +1,108 @@
+{
+  "dependencies": [
+    "ch6stronghold"
+  ],
+  "tasks": {
+    "kill": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗焰魔 (Ignis)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "cataclysm:flame_eye",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "cataclysm:ignis"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 10
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "烈焰凱旋補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 1
+          },
+          "title": "獄髓錠 ×1"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "cataclysm:ignitium_ingot",
+            "count": 1
+          },
+          "title": "焰魔錠 ×1"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:enchanted_golden_apple",
+            "count": 1
+          },
+          "title": "附魔金蘋果 ×1"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6ignis @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "災變：焚世焰魔",
+    "subtitle": "點燃烈焰祭壇，於地獄競技場直面不滅烈炎。",
+    "description": [
+      "【定位方式】：使用【燃燒之眼（Eye of Flame）】尋找地獄中的【烈焰競技場（Burning Arena）】。",
+      "【召喚方式】：先擊敗競技場上的燃燼盾魂取得【燃燒灰燼（Burning Ashes）】，再對【烈焰祭壇（Altar of Fire）】使用即可喚醒焰魔！",
+      "",
+      "【戰鬥重點】：",
+      "• 焰魔揮舞灼熱巨刃【炎葬】，命中會為自身回復血量，務必抓準翻滾與盾擋時機。",
+      "• 掉落重點：【焰魔錠（Ignitium Ingot）】與鍛造模板，可打造焰魔盔甲與炎葬！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "cataclysm:the_incinerator",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          128,
+          -156
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

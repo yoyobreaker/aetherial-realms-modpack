@@ -1,0 +1,105 @@
+{
+  "dependencies": [
+    "ch2cuttingboard"
+  ],
+  "tasks": {
+    "stove": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:stove",
+          "count": 1
+        }
+      },
+      "item": "farmersdelight:stove",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有爐灶 ×1"
+    },
+    "pot": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:cooking_pot",
+          "count": 1
+        }
+      },
+      "item": "farmersdelight:cooking_pot",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有烹飪鍋 ×1"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "kitchen_pack": {
+      "type": "heracles:selectable",
+      "title": "廚房擴充自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_bowls": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:bowl",
+            "count": 16
+          }
+        },
+        "opt_cabinet": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:oak_cabinet",
+            "count": 2
+          }
+        },
+        "opt_coal": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:coal",
+            "count": 16
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "爐灶與烹飪鍋",
+    "subtitle": "架起冒著熱氣的大鍋，開啟星級家常料理之路。",
+    "description": [
+      "廚房的靈魂組合就是爐灶與烹飪鍋！",
+      "",
+      "• 把烹飪鍋（farmersdelight:cooking_pot）放在點燃的爐灶（farmersdelight:stove）或營火正上方即可加熱。",
+      "• 烹飪鍋能熬煮各種湯品、燉菜、拌飯與番茄醬，還能先放入容器槽的碗來自動裝盤。",
+      "• 爐灶頂面本身也能直接煎烤最多 6 份食材，完全不耗額外燃料喔！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:cooking_pot",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hearts.png",
+    "groups": {
+      "2. 探索準備與農夫料理": {
+        "position": [
+          -64,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "dependencies": [
+    "ch4ironsinkbasic"
+  ],
+  "tasks": {
+    "epic_ink": {
+      "type": "heracles:item",
+      "title": "取得史詩墨水 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:epic_ink",
+          "count": 1
+        }
+      },
+      "item": "irons_spellbooks:epic_ink",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "legendary_ink": {
+      "type": "heracles:item",
+      "title": "取得傳說墨水 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:legendary_ink",
+          "count": 1
+        }
+      },
+      "item": "irons_spellbooks:legendary_ink",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "傳說調墨自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_epic_ink": {
+          "type": "heracles:item",
+          "item": {
+            "id": "irons_spellbooks:epic_ink",
+            "count": 2
+          }
+        },
+        "opt_gold": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:gold_ingot",
+            "count": 12
+          }
+        },
+        "opt_amethyst": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:amethyst_shard",
+            "count": 16
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "高階墨水：史詩與傳說",
+    "subtitle": {
+      "text": "掌握最高品質的奧術墨水，解鎖毀滅級法術。"
+    },
+    "description": [
+      "史詩墨水與傳說墨水是撰寫高階法術捲軸與強化捲軸等級的關鍵資源。",
+      "",
+      "除了挑戰地下墓穴、高塔與試煉密室寶箱外，也可以在煉金鍋中提煉升級，並保留下來用於主力輸出法術！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "irons_spellbooks:legendary_ink",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          -32,
+          -104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

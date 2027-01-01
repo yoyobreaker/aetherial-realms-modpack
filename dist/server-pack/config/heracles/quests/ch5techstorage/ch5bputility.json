@@ -1,0 +1,125 @@
+{
+  "dependencies": [
+    "ch5bpcollect"
+  ],
+  "tasks": {
+    "crafting": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:crafting_upgrade",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedbackpacks:crafting_upgrade",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "合成升級"
+    },
+    "smelting": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:smelting_upgrade",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedbackpacks:smelting_upgrade",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "熔煉升級"
+    },
+    "stack1": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:stack_upgrade_tier_1",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedbackpacks:stack_upgrade_tier_1",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "堆疊升級 T1"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "工坊強化補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_ironblk": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:iron_block",
+            "count": 2
+          },
+          "title": "鐵方塊 ×2"
+        },
+        "opt_gold": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:gold_ingot",
+            "count": 12
+          },
+          "title": "金錠 ×12"
+        },
+        "opt_exp": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 12
+          },
+          "title": "經驗瓶 ×12"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "行動工坊：合成、熔煉與堆疊",
+    "subtitle": {
+      "text": "把工作台、熔爐與倍率堆疊直接塞進背包。"
+    },
+    "description": [
+      "打造讓背包化身為移動基地的三項核心模組：",
+      "• 合成升級（Crafting）：隨時開啟 3×3 合成格。",
+      "• 熔煉升級（Smelting）：旅途中自動燒製礦石與食物。",
+      "• 堆疊升級 T1（Stack Upgrade Tier 1）：單格堆疊上限翻倍。",
+      "",
+      "後續也可挑戰更高階堆疊升級（T2～T4）、高爐／煙燻升級、經驗泵與永恆升級！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_1",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          -32,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

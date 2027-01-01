@@ -1,0 +1,96 @@
+{
+  "dependencies": [
+    "ch1welcome"
+  ],
+  "tasks": {
+    "check_sync": {
+      "type": "heracles:check",
+      "title": "瞭解 64 格同步與 /heracles 補發指令",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 1
+    },
+    "starter_pack": {
+      "type": "heracles:selectable",
+      "title": "營地小物自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_bed": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:white_bed",
+            "count": 1
+          }
+        },
+        "opt_lantern": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:lantern",
+            "count": 4
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch1teamsync @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "多人同樂與進度同步",
+    "subtitle": "瞭解 64 格自動隊友同步與手動補發指令。",
+    "description": [
+      "這是一份專為多人連線設計的整合包，一起冒險不用每個人重複刷素材或卡關！",
+      "",
+      "• 自動隊友同步：重要里程碑、Boss 討伐與維度任務皆附帶「同步附近隊友進度 (64格)」獎勵按鈕。完成者點擊領獎時，會自動替半徑 64 格內的隊友標記該任務完成（隊友仍可親自點開領取自己的獎勵！）。",
+      "• 手動補發指令：若有隊友當時不在範圍內或離線，擁有管理員權限（OP）的玩家可輸入：",
+      "  /heracles complete <任務ID> <玩家名稱>",
+      "  例如：/heracles complete ch1netherprep Steve",
+      "",
+      "快按下這個任務的獎勵領取，試試 64 格隊友同步吧！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bell",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "1. 啟程與多人同樂": {
+        "position": [
+          -128,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

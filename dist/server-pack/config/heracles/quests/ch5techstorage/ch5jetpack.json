@@ -1,0 +1,108 @@
+{
+  "dependencies": [
+    "ch5diving"
+  ],
+  "tasks": {
+    "jetpack": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create_jetpack:jetpack",
+          "count": 1
+        }
+      },
+      "item": "create_jetpack:jetpack",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "機械噴射背包"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 8
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "空中征服者補給",
+      "amount": 1,
+      "rewards": {
+        "opt_diamond": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 6
+          },
+          "title": "鑽石 ×6"
+        },
+        "opt_netherite": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 1
+          },
+          "title": "獄髓錠 ×1"
+        },
+        "opt_tpl": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create_dragons_plus:blaze_upgrade_smithing_template",
+            "count": 1
+          },
+          "title": "烈焰升級鍛造模板 ×1"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch5jetpack @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "衝破天際：機械噴射背包",
+    "subtitle": {
+      "text": "壓縮空氣推動自由飛行，建築與探索利器！"
+    },
+    "description": [
+      "在大型機械合成器陣列中，結合終界取得的鞘翅（Elytra）、銅製背罐、精密構件、黃銅板、滑槽與傳動桿，打造機械噴射背包（Create Jetpack）。",
+      "",
+      "與銅製背罐一樣透過旋轉動能充氣，穿戴後支援懸停與動力飛行，也能在鍛造台升級為獄髓噴射背包！",
+      "",
+      "完成此任務將自動同步給附近 64 格內的隊友！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create_jetpack:jetpack",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/gears.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          352,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

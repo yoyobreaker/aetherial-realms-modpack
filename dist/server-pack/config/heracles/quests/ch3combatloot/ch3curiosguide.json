@@ -1,0 +1,93 @@
+{
+  "dependencies": [
+    "ch3ironkit"
+  ],
+  "tasks": {
+    "check_curios": {
+      "type": "heracles:check",
+      "title": "已了解 Curios 飾品欄與寶箱怪機制",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "artifacts:crystal_heart",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 2
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "尋寶啟程補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:gold_ingot",
+            "count": 6
+          },
+          "title": "金錠 ×6"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "waystones:warp_scroll",
+            "count": 2
+          },
+          "title": "傳送捲軸 ×2"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:lantern",
+            "count": 8
+          },
+          "title": "燈籠 ×8"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "奇珍飾品欄位指南",
+    "subtitle": "認識 Curios 飾品欄，裝備奇珍異寶獲得常駐被動。",
+    "description": [
+      "打開背包介面，在人物立繪左上角可開啟 Curios 飾品欄位！",
+      "",
+      "可穿戴的飾品類型包括：頭部、臉部、項鍊、背部、腰帶、手部、腳部、戒指與護符等。",
+      "• 奇珍飾品（Artifacts）無法直接合成，主要藏在地底營地的寶箱怪（Mimic）身上，或透過探索強化地牢寶箱取得。",
+      "• 看到地底營地裡的孤單木箱要多加小心——敲開它可能會跳出兇猛的寶箱怪！",
+      "",
+      "了解飾品欄位置與寶箱怪來源後，即可勾選完成本任務。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "artifacts:crystal_heart",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "3. 神兵武裝與奇珍飾品": {
+        "position": [
+          -128,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "dependencies": [
+    "ch4arsarchmagebook",
+    "ch4arsautomation"
+  ],
+  "tasks": {
+    "adv_book": {
+      "type": "heracles:advancement",
+      "title": "完成進度：更強的魔法！",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:archmage_spell_book",
+          "count": 1
+        }
+      },
+      "advancements": [
+        "ars_nouveau:archmage_spell_book"
+      ]
+    },
+    "adv_tribute": {
+      "type": "heracles:advancement",
+      "title": "完成進度：荒靈貢品",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:wilden_tribute",
+          "count": 1
+        }
+      },
+      "advancements": [
+        "ars_nouveau:wilden_tribute"
+      ]
+    },
+    "ring": {
+      "type": "heracles:item",
+      "title": "製作大節能戒指 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:ring_of_greater_discount",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:ring_of_greater_discount",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 10
+    },
+    "xp_bottles": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:experience_bottle",
+        "count": 24
+      }
+    },
+    "trophy_pack": {
+      "type": "heracles:selectable",
+      "title": "魔藝大法師榮耀自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_netherite": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 2
+          }
+        },
+        "opt_egapple": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:enchanted_golden_apple",
+            "count": 1
+          }
+        },
+        "opt_dblock": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond_block",
+            "count": 1
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch4arsmaster @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "魔藝大法師",
+    "subtitle": {
+      "text": "集齊三階法典、荒靈貢品與大節能戒指，登峰造極。"
+    },
+    "description": [
+      "你已經徹底掌握魔源網路、魔寵自動化、法術砲塔、傳送門與三階自由編織魔法的精髓！",
+      "",
+      "完成「大節能戒指」以大幅降低施法魔力消耗，並同時擁有「更強的魔法！」與「荒靈貢品」兩項成就進度，成為名副其實的魔藝大法師。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ars_nouveau:ring_of_greater_discount",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          224,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

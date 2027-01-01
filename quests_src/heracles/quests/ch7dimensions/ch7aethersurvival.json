@@ -1,0 +1,117 @@
+{
+  "dependencies": [
+    "ch7aetherportal"
+  ],
+  "tasks": {
+    "pick": {
+      "type": "heracles:item",
+      "title": "製作神聖石鎬 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aether:holystone_pickaxe",
+          "count": 1
+        }
+      },
+      "item": "aether:holystone_pickaxe",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "ambrosium": {
+      "type": "heracles:item",
+      "title": "收集神珀碎片 ×8",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aether:ambrosium_shard",
+          "count": 1
+        }
+      },
+      "item": "aether:ambrosium_shard",
+      "amount": 8,
+      "collection": "AUTOMATIC"
+    },
+    "bucket": {
+      "type": "heracles:item",
+      "title": "製作天根木桶 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aether:skyroot_bucket",
+          "count": 1
+        }
+      },
+      "item": "aether:skyroot_bucket",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "雲端開拓補給包",
+      "amount": 1,
+      "rewards": {
+        "berries": {
+          "type": "heracles:item",
+          "item": {
+            "id": "aether:enchanted_berry",
+            "count": 8
+          }
+        },
+        "golden_chute": {
+          "type": "heracles:item",
+          "item": {
+            "id": "aether:golden_parachute",
+            "count": 1
+          }
+        },
+        "healing": {
+          "type": "heracles:item",
+          "item": {
+            "id": "aether:healing_stone",
+            "count": 2
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "天境求生之道",
+    "subtitle": "改用天根木與神聖石工具，適應雲端礦物。",
+    "description": [
+      "在天境中，主世界的工具對當地礦石效率大幅降低，建議立刻砍伐天根木並開採神聖石製作專屬工具！",
+      "",
+      "神珀碎片 (Ambrosium Shard) 是天境的萬用能源：除了製作神珀火把外，還能直接右鍵食用回血，更是祭壇 (Altar) 的燃料。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aether:ambrosium_shard",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "7. 異界維度遠征": {
+        "position": [
+          -64,
+          -104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

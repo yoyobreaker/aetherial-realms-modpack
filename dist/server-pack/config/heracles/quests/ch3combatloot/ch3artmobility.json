@@ -1,0 +1,95 @@
+{
+  "dependencies": [
+    "ch3curiosguide"
+  ],
+  "tasks": {
+    "feet_art": {
+      "type": "heracles:item",
+      "item": "#artifacts:slot/feet",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有任意一件足部奇珍飾品",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "artifacts:running_shoes",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "疾行探險補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:emerald",
+            "count": 8
+          },
+          "title": "綠寶石 ×8"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_carrot",
+            "count": 8
+          },
+          "title": "金胡蘿蔔 ×8"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:firework_rocket",
+            "count": 16
+          },
+          "title": "煙火 ×16"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "奇珍機動：健步如飛",
+    "subtitle": "收集足部移動飾品，大幅提升跑圖與閃避手感。",
+    "description": [
+      "探索廣大世界與史詩地牢時，移動型奇珍飾品能帶來天翻地覆的便利：",
+      "",
+      "• 足部飾品：跑步鞋（Running Shoes）、水上疾衝靴（Aqua-Dashers）、兔子彈跳靴（Bunny Hoppers）、漫步者之靴（Strider Shoes）、雪靴（Snowshoes）、蛙鞋（Flippers）、貓咪拖鞋（Kitty Slippers）。",
+      "• 其他超強機動好物：瓶裝雲（Cloud in a Bottle，空中二段跳）、氦氣紅鶴（Helium Flamingo，短暫漂浮）、雨傘（Umbrella，手持緩降兼擋箭）。",
+      "",
+      "獲得任意一件 Artifacts 足部飾品（#artifacts:slot/feet）即可完成！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "artifacts:running_shoes",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "groups": {
+      "3. 神兵武裝與奇珍飾品": {
+        "position": [
+          -64,
+          104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

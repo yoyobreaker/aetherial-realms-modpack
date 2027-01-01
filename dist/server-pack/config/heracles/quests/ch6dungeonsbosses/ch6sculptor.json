@@ -1,0 +1,106 @@
+{
+  "dependencies": [
+    "ch6dungeonsarise"
+  ],
+  "tasks": {
+    "sculptor_trial": {
+      "type": "heracles:advancement",
+      "title": "完成通比的修道院試煉",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "mowziesmobs:earthrend_gauntlet",
+          "count": 1
+        }
+      },
+      "advancements": [
+        "mowziesmobs:sculptor_challenge"
+      ]
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 7
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "地術修煉補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:emerald",
+            "count": 16
+          },
+          "title": "綠寶石 ×16"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 5
+          },
+          "title": "鑽石 ×5"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 4
+          },
+          "title": "金蘋果 ×4"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6sculptor @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "巖石雕師：通比之試",
+    "subtitle": "登上山頂修道院，完成通比的大地試煉。",
+    "description": [
+      "通比（Tongbi, the Sculptor）隱居在高山之巔的【修道院（Monastery）】。",
+      "",
+      "與其他直接開戰的頭目不同，通比會邀請你參加限時平台跳躍試煉：",
+      "• 試煉規則：禁止放置方塊、破壞方塊、傳送或飛行，必須憑實力抵達終點並右鍵點擊通比！",
+      "• 通過試煉即可獲得成就【You Must Believe】並贏得神妙武器【裂地護臂（Earthrend Gauntlet）】，能抬起巨石投擲、鑽地潛行並升起土柱！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "mowziesmobs:earthrend_gauntlet",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/pentagons.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          0,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

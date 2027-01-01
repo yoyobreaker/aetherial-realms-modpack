@@ -1,0 +1,108 @@
+{
+  "dependencies": [
+    "ch6aquamirae"
+  ],
+  "tasks": {
+    "kill": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗斯庫拉 (Scylla)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "cataclysm:storm_eye",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "cataclysm:scylla"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 11
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "風暴凱旋補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "cataclysm:essence_of_the_storm",
+            "count": 1
+          },
+          "title": "風暴精華 ×1"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 1
+          },
+          "title": "獄髓錠 ×1"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:enchanted_golden_apple",
+            "count": 1
+          },
+          "title": "附魔金蘋果 ×1"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6scylla @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "災變：風暴女皇斯庫拉",
+    "subtitle": "登上雲端衛城，迎接 Cataclysm 3.33 雷霆風暴。",
+    "description": [
+      "【定位方式】：使用【風暴之眼（Eye of Storm）】尋找高空浮島上的【衛城（Acropolis）】。",
+      "",
+      "【戰鬥重點】：",
+      "• 斯庫拉（Scylla）是 Cataclysm 3.33 新增的強大風暴 Boss，能操控浪潮、海蛇幻影、巨錨與雷電轟擊！",
+      "• 浮空場地開闊但容易被擊飛，請保持機動並留意隊友位置。",
+      "• 掉落重點：【風暴精華（Essence of the Storm）】，可鍛造【霆浪之錨（Ceraunus）】、【雷光電矛（Astrape）】等傳奇神兵！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "cataclysm:ceraunus",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          128,
+          208
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

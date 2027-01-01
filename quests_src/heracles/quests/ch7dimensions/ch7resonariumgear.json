@@ -1,0 +1,118 @@
+{
+  "dependencies": [
+    "ch7othersideexplore"
+  ],
+  "tasks": {
+    "echo": {
+      "type": "heracles:item",
+      "title": "獲得強化迴聲碎片 ×4",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "deeperdarker:reinforced_echo_shard",
+          "count": 1
+        }
+      },
+      "item": "deeperdarker:reinforced_echo_shard",
+      "amount": 4,
+      "collection": "AUTOMATIC"
+    },
+    "plate": {
+      "type": "heracles:item",
+      "title": "製作共鳴石護板 ×2",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "deeperdarker:resonarium_plate",
+          "count": 1
+        }
+      },
+      "item": "deeperdarker:resonarium_plate",
+      "amount": 2,
+      "collection": "AUTOMATIC"
+    },
+    "template": {
+      "type": "heracles:item",
+      "title": "取得共鳴石鍛造模板 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "deeperdarker:resonarium_upgrade_smithing_template",
+          "count": 1
+        }
+      },
+      "item": "deeperdarker:resonarium_upgrade_smithing_template",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 7
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "伏聆工匠補給包",
+      "amount": 1,
+      "rewards": {
+        "resonarium": {
+          "type": "heracles:item",
+          "item": {
+            "id": "deeperdarker:resonarium",
+            "count": 6
+          }
+        },
+        "reinforced_echo": {
+          "type": "heracles:item",
+          "item": {
+            "id": "deeperdarker:reinforced_echo_shard",
+            "count": 2
+          }
+        },
+        "netherite_scrap": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_scrap",
+            "count": 3
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "共鳴石與強化迴聲",
+    "subtitle": "鍛造彼端獨特材質，為伏守者神裝鋪路。",
+    "description": [
+      "在彼端開採「共鳴石」並鍛造「共鳴石護板」，搭配共鳴石鍛造模板在鍛造台升級你的裝備。",
+      "",
+      "同時收集足夠的回聲碎片與彼端掉落物，合成關鍵進階素材「強化迴聲碎片 (Reinforced Echo Shard)」，",
+      "為最終的伏守者武裝做好準備！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "deeperdarker:resonarium_plate",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "7. 異界維度遠征": {
+        "position": [
+          64,
+          104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

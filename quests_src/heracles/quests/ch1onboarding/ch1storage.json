@@ -1,0 +1,106 @@
+{
+  "dependencies": [
+    "ch1workbench"
+  ],
+  "tasks": {
+    "chests": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:chest",
+          "count": 1
+        }
+      },
+      "item": "minecraft:chest",
+      "amount": 2,
+      "collection": "AUTOMATIC",
+      "title": "擁有儲物箱 ×2"
+    },
+    "barrel": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:barrel",
+          "count": 1
+        }
+      },
+      "item": "minecraft:barrel",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有木桶 ×1"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 2
+    },
+    "storage_pack": {
+      "type": "heracles:selectable",
+      "title": "整理補給自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_iron": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 6
+          }
+        },
+        "opt_chests": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:chest",
+            "count": 4
+          }
+        },
+        "opt_torches": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:torch",
+            "count": 32
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "安全儲物與背包整理",
+    "subtitle": "製作儲物箱與木桶，善用一鍵整理與滑鼠手勢。",
+    "description": [
+      "冒險背包很快就會爆炸，先在基地準備好基礎儲物空間吧！",
+      "",
+      "內建三大背包便利模組：",
+      "• Inventory Profiles Next（IPN）：提供一鍵整理背包/箱子、鎖定欄位與工具耐久耗盡自動補充功能。",
+      "• Inventory Essentials：支援快速轉移同類物品與便利快捷鍵。",
+      "• Mouse Tweaks：按住左鍵拖曳快速平分物品，對著物品滾動滑鼠滾輪即可單件存取。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:chest",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "1. 啟程與多人同樂": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "dependencies": [
+    "ch1corpse"
+  ],
+  "tasks": {
+    "tome": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "xpbook:xp_tome",
+          "count": 1
+        }
+      },
+      "item": "xpbook:xp_tome",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有經驗典籍 ×1"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "xp_pack": {
+      "type": "heracles:selectable",
+      "title": "經驗修煉自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_bottles": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 8
+          }
+        },
+        "opt_lapis": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:lapis_lazuli",
+            "count": 16
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "經驗典籍：安全存經驗",
+    "subtitle": "把辛辛苦苦累積的等級存起來，再也不怕噴光！",
+    "description": [
+      "在進入危險地牢或挑戰 Boss 之前，先把經驗存進經驗典籍（xpbook:xp_tome）吧！",
+      "",
+      "• 合成方式：4 個終界珍珠環繞 1 本書。",
+      "• 手持右鍵可存入經驗值（最多 30 等），潛行（Shift）＋右鍵即可領出使用。",
+      "• 小提醒：若要買終界珍珠，也可以先把上方路線的「集中交易站」做出來向牧師村民交易喔！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "xpbook:xp_tome",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "1. 啟程與多人同樂": {
+        "position": [
+          0,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

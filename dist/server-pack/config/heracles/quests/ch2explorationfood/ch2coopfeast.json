@@ -1,0 +1,111 @@
+{
+  "dependencies": [
+    "ch2explorerscompass",
+    "ch2sweetsdrinks"
+  ],
+  "tasks": {
+    "feast": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:roast_chicken_block",
+          "count": 1
+        }
+      },
+      "item": "#farmersdelight:feasts",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "製作任意團隊盛宴方塊 ×1"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 6
+    },
+    "diamond": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:diamond",
+        "count": 2
+      }
+    },
+    "feast_pack": {
+      "type": "heracles:selectable",
+      "title": "主廚加菜自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_roast": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:roast_chicken_block",
+            "count": 1
+          }
+        },
+        "opt_ham": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:honey_glazed_ham_block",
+            "count": 1
+          }
+        },
+        "opt_pumpkin": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:stuffed_pumpkin_block",
+            "count": 1
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch2coopfeast @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "團隊盛宴：開飯啦！",
+    "subtitle": "擺出一整道豪華大餐，揪隊友一起拿碗盛裝享用！",
+    "description": [
+      "第二章終極里程碑！完成一道可擺放在餐桌上的農夫樂事盛宴方塊：",
+      "",
+      "• 任意盛宴皆可完成：烤全雞（roast_chicken_block）、南瓜餡（stuffed_pumpkin_block）、蜜汁火腿（honey_glazed_ham_block）、牧羊人派（shepherds_pie_block）或壽司拼盤（rice_roll_medley_block）。",
+      "• 將盛宴放在基地餐桌上，多數盛宴可手持木碗右鍵盛裝 4 份豪華餐點（壽司拼盤可直接取用），獲得長效「營養」增益！",
+      "• 完成後領獎將自動同步 64 格內隊友進度！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:roast_chicken_block",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hearts.png",
+    "groups": {
+      "2. 探索準備與農夫料理": {
+        "position": [
+          192,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

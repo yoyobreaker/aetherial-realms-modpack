@@ -1,0 +1,109 @@
+{
+  "dependencies": [
+    "ch3artmobility"
+  ],
+  "tasks": {
+    "hands_art": {
+      "type": "heracles:item",
+      "item": "#artifacts:slot/hands",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有任意一件手部奇珍飾品",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "artifacts:power_glove",
+          "count": 1
+        }
+      }
+    },
+    "neck_art": {
+      "type": "heracles:item",
+      "item": "#artifacts:slot/necklace",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有任意一件項鍊或圍巾飾品",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "artifacts:cross_necklace",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "實戰奇珍補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 3
+          },
+          "title": "鑽石 ×3"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 2
+          },
+          "title": "金蘋果 ×2"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 10
+          },
+          "title": "附魔之瓶 ×10"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "奇珍武藝：手套與項鍊",
+    "subtitle": "搭配手部強化與項鍊圍巾，全面拉升實戰數值。",
+    "description": [
+      "進攻與防禦型奇珍能與 Simply Swords 武器產生絕佳連鎖效果：",
+      "",
+      "• 手部飾品（Hands）：強力手套（Power Glove）、火焰護手（Fire Gauntlet）、野性之爪（Feral Claws，提高攻速）、吸血鬼手套（Vampiric Glove，攻擊回血）、枯萎手環（Withered Bracelet）。",
+      "• 項鍊與圍巾（Necklace）：十字項鍊（Cross Necklace，延長無敵時間）、火焰／電擊／荊棘墜飾、驚恐項鍊（Panic Necklace）、幸運圍巾（Lucky Scarf，額外幸運挖掘）、隱形圍巾（Scarf of Invisibility）。",
+      "",
+      "分別取得一件手部飾品與一件項鍊／圍巾飾品即可完成。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "artifacts:power_glove",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "groups": {
+      "3. 神兵武裝與奇珍飾品": {
+        "position": [
+          0,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

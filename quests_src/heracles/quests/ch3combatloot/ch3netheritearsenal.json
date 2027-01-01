@@ -1,0 +1,106 @@
+{
+  "dependencies": [
+    "ch3diamondarsenal"
+  ],
+  "tasks": {
+    "n_weapon": {
+      "type": "heracles:item",
+      "item": "#simplyswords:netherite_gear",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有任意一把獄髓 Simply Swords 武器",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "simplyswords:netherite_claymore",
+          "count": 1
+        }
+      }
+    },
+    "n_chest": {
+      "type": "heracles:item",
+      "item": "minecraft:netherite_chestplate",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有獄髓胸甲",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:netherite_chestplate",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 6
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "符文前導補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "simplyswords:runic_tablet",
+            "count": 1
+          },
+          "title": "符文石板 ×1"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_scrap",
+            "count": 2
+          },
+          "title": "獄髓碎片 ×2"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 16
+          },
+          "title": "附魔之瓶 ×16"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "獄髓神兵鍛造",
+    "subtitle": "使用鍛造模板將主力武器與胸甲晉升為獄髓。",
+    "description": [
+      "前往地獄堡壘與豬布林堡壘收集獄髓升級鍛造模板，並於熔岩層挖掘遠古遺骸合成獄髓錠。",
+      "",
+      "獄髓階級的 Simply Swords 武器不僅火力大幅躍升，更是後續在鍛造台升級為「符文武器」的必備基底！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simplyswords:netherite_claymore",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "groups": {
+      "3. 神兵武裝與奇珍飾品": {
+        "position": [
+          64,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

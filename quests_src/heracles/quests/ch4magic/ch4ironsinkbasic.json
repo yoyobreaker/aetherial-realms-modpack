@@ -1,0 +1,119 @@
+{
+  "dependencies": [
+    "ch4ironsscrollforge"
+  ],
+  "tasks": {
+    "common_ink": {
+      "type": "heracles:item",
+      "title": "取得普通墨水 ×2",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:common_ink",
+          "count": 1
+        }
+      },
+      "item": "irons_spellbooks:common_ink",
+      "amount": 2,
+      "collection": "AUTOMATIC"
+    },
+    "uncommon_ink": {
+      "type": "heracles:item",
+      "title": "取得卓越墨水 ×2",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:uncommon_ink",
+          "count": 1
+        }
+      },
+      "item": "irons_spellbooks:uncommon_ink",
+      "amount": 2,
+      "collection": "AUTOMATIC"
+    },
+    "rare_ink": {
+      "type": "heracles:item",
+      "title": "取得稀有墨水 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:rare_ink",
+          "count": 1
+        }
+      },
+      "item": "irons_spellbooks:rare_ink",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "墨水坊補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_rare_ink": {
+          "type": "heracles:item",
+          "item": {
+            "id": "irons_spellbooks:rare_ink",
+            "count": 2
+          }
+        },
+        "opt_glow_ink": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:glow_ink_sac",
+            "count": 8
+          }
+        },
+        "opt_bottles": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:glass_bottle",
+            "count": 16
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "墨水之道：基礎調配",
+    "subtitle": {
+      "text": "蒐集普通、卓越與稀有墨水，邁向中階法術。"
+    },
+    "description": [
+      "在 Iron's Spells 中，墨水分為普通、卓越、稀有、史詩、傳說五個品階，直接決定捲軸撰寫台的產出上限。",
+      "",
+      "基礎墨水主要靠探索魔法結構寶箱、擊敗法師敵人或透過煉金鍋將低階墨水升級取得，別忘了善用 JEI 查詢升級配方。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "irons_spellbooks:rare_ink",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          -96,
+          -104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

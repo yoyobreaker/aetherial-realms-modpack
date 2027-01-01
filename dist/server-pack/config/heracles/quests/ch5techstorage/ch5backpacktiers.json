@@ -1,0 +1,122 @@
+{
+  "dependencies": [
+    "ch5backpack"
+  ],
+  "tasks": {
+    "copper": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:copper_backpack",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedbackpacks:copper_backpack",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "取得銅背包"
+    },
+    "iron": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:iron_backpack",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedbackpacks:iron_backpack",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "取得鐵背包"
+    },
+    "gold": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:gold_backpack",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedbackpacks:gold_backpack",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "取得黃金背包"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "金屬擴容補給",
+      "amount": 1,
+      "rewards": {
+        "opt_copper": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:copper_ingot",
+            "count": 16
+          },
+          "title": "銅錠 ×16"
+        },
+        "opt_iron": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 12
+          },
+          "title": "鐵錠 ×12"
+        },
+        "opt_gold": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:gold_ingot",
+            "count": 10
+          },
+          "title": "金錠 ×10"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "容量擴張：銅鐵金背包",
+    "subtitle": {
+      "text": "逐級擴充格子與升級槽，再多戰利品也裝得下。"
+    },
+    "description": [
+      "將精製背包依序升級為銅背包、鐵背包與黃金背包。",
+      "",
+      "升級會完整保留背包內的物品與已安裝模組；記得每個階級完成後先放入背包欄位一次，以確保自動偵測進度。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:gold_backpack",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          -224,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

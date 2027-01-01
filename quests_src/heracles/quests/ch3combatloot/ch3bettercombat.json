@@ -1,0 +1,91 @@
+{
+  "dependencies": [],
+  "tasks": {
+    "check_bc": {
+      "type": "heracles:check",
+      "title": "已了解 Better Combat 連擊與雙持機制",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:wooden_sword",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 2
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "新人習武補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:bread",
+            "count": 8
+          },
+          "title": "麵包 ×8"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:torch",
+            "count": 32
+          },
+          "title": "火把 ×32"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 4
+          },
+          "title": "鐵錠 ×4"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "連擊藝術：戰鬥革新",
+    "subtitle": "熟悉連段揮砍、攻擊距離與雙持戰鬥節奏。",
+    "description": [
+      "本模組包搭載了 Better Combat 戰鬥系統，所有原版與模組近戰武器都擁有全新的動態揮砍動作與真實判定範圍。",
+      "",
+      "• 連擊機制：按住左鍵即可流暢打出多段連續攻擊，不同武器會有橫掃、突刺或重劈等招式。",
+      "• 雙持武器：在副手裝備單手武器（例如細劍、彎刀、短刃）時，攻擊會自動交替揮出左右手連擊！",
+      "• 攻擊距離：長槍、長戟與大劍能先發制人保持距離，但揮速較慢，請善用走位與盾牌節奏。",
+      "",
+      "閱讀並了解基礎機制後，即可勾選完成本任務。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:wooden_sword",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "groups": {
+      "3. 神兵武裝與奇珍飾品": {
+        "position": [
+          -256,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

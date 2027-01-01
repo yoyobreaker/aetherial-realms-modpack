@@ -1,0 +1,145 @@
+{
+  "dependencies": [
+    "ch4ironshighbook",
+    "ch4ironscauldron"
+  ],
+  "tasks": {
+    "dead_king": {
+      "type": "heracles:kill_entity",
+      "title": "討伐死者之王 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:necronomicon_spell_book",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "irons_spellbooks:dead_king"
+      },
+      "amount": 1
+    },
+    "cryomancer": {
+      "type": "heracles:kill_entity",
+      "title": "討伐冰霜術士 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:frozen_bone",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "irons_spellbooks:cryomancer"
+      },
+      "amount": 1
+    },
+    "pyromancer": {
+      "type": "heracles:kill_entity",
+      "title": "討伐熾焰術士 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:cinder_essence",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "irons_spellbooks:pyromancer"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 10
+    },
+    "xp_bottles": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:experience_bottle",
+        "count": 24
+      }
+    },
+    "trophy_pack": {
+      "type": "heracles:selectable",
+      "title": "奧術宗師榮耀自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_netherite": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 2
+          }
+        },
+        "opt_egapple": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:enchanted_golden_apple",
+            "count": 1
+          }
+        },
+        "opt_ink": {
+          "type": "heracles:item",
+          "item": {
+            "id": "irons_spellbooks:legendary_ink",
+            "count": 2
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch4ironsmaster @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "奧術宗師：三大法師狩獵",
+    "subtitle": {
+      "text": "討伐死者之王、冰霜術士與熾焰術士，登頂奧術殿堂。"
+    },
+    "description": [
+      "真正配得上「奧術宗師」之名的冒險者，必須征服三大魔法強敵：",
+      "• 死者之王 — 盤踞於「地下墓穴」最深處",
+      "• 冰霜術士 — 駐守於雪山「冰霜高塔」",
+      "• 熾焰術士 — 鎮守於「熾焰高塔」",
+      "",
+      "小提示：請於本任務解鎖後再完成擊殺以計入進度；擊敗後可使用獎勵同步 64 格內的隊友！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "irons_spellbooks:necronomicon_spell_book",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          224,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

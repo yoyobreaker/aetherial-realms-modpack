@@ -1,0 +1,108 @@
+{
+  "dependencies": [
+    "ch6stronghold"
+  ],
+  "tasks": {
+    "kill": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗獄髓巨獸",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "cataclysm:monstrous_eye",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "cataclysm:netherite_monstrosity"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 9
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "巨獸凱旋補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 1
+          },
+          "title": "獄髓錠 ×1"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 4
+          },
+          "title": "金蘋果 ×4"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 20
+          },
+          "title": "附魔之瓶 ×20"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6monstrosity @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "災變：獄髓巨獸",
+    "subtitle": "追尋巨獸之眼，擊潰靈魂鐵匠鋪的戰爭機器。",
+    "description": [
+      "【定位方式】：使用【巨獸之眼（Eye of Monstrous）】尋找地獄中的【靈魂鐵匠鋪（Soul Black Smith）】。",
+      "",
+      "【戰鬥重點】：",
+      "• 獄髓巨獸會噴吐岩漿炸彈、砸地震波並在半血後吸收熔岩回血。",
+      "• 建議裝備防火藥水、高機動力飾品與遠程牽制手段，團隊分工拉開仇恨更穩妥！",
+      "• 掉落重點：巨獸犄角（可鍛造【獄髓鍛錘】或【巨獸頭盔】）。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "cataclysm:monstrous_helm",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          128,
+          -208
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "dependencies": [
+    "ch2spyglass"
+  ],
+  "tasks": {
+    "iron_axe": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:iron_axe",
+          "count": 1
+        }
+      },
+      "item": "minecraft:iron_axe",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有鐵斧 ×1"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 2
+    },
+    "lumber_pack": {
+      "type": "heracles:selectable",
+      "title": "伐木補給自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_oak": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:oak_log",
+            "count": 24
+          }
+        },
+        "opt_coal": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:coal",
+            "count": 16
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "連鎖伐木與樹葉消散",
+    "subtitle": "打造鐵斧體驗一刀整棵倒樹的暢快手感！",
+    "description": [
+      "收集木材再也不用搭高台慢慢砍啦：",
+      "",
+      "• FallingTree：拿著斧頭砍伐樹幹底部一格，整棵樹的原木會瞬間連鎖倒下（溫馨提醒：蓋木屋修牆時記得按住 Shift 切回單格破壞，避免整棟拆掉！）。",
+      "• Leaves Be Gone：原木清空後，懸浮的樹葉會在數秒內快速自動消散，樹苗與蘋果掉落超省心。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:iron_axe",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "2. 探索準備與農夫料理": {
+        "position": [
+          -64,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

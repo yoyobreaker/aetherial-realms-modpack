@@ -1,0 +1,100 @@
+{
+  "dependencies": [
+    "ch7netherportal"
+  ],
+  "tasks": {
+    "fortress": {
+      "type": "heracles:structure",
+      "title": "造訪強化地獄要塞",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:nether_brick",
+          "count": 1
+        }
+      },
+      "structures": "betterfortresses:fortress"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "要塞戰備補給包",
+      "amount": 1,
+      "rewards": {
+        "blaze_rod": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:blaze_rod",
+            "count": 4
+          }
+        },
+        "wither_skull": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:wither_skeleton_skull",
+            "count": 1
+          }
+        },
+        "nether_wart": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:nether_wart",
+            "count": 12
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch7netherfortress @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "征服強化地獄要塞",
+    "subtitle": "探索 YUNG's 全面重製的宏偉地獄要塞。",
+    "description": [
+      "在地獄尋找並踏入 YUNG's Better Nether Fortresses 的強化地獄要塞 (betterfortresses:fortress)。",
+      "",
+      "要塞中可收集烈焰桿、地獄疙瘩與凋零骷髏頭顱，是釀造藥水、開啟終界與召喚凋零怪的關鍵據點。",
+      "沿途若看到 nova_structures 的地獄據點或豬布林堡壘，也別忘了順手尋寶！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:nether_brick",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/pentagons.png",
+    "groups": {
+      "7. 異界維度遠征": {
+        "position": [
+          -128,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

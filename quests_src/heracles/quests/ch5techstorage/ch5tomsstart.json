@@ -1,0 +1,108 @@
+{
+  "dependencies": [
+    "ch5storagectrl"
+  ],
+  "tasks": {
+    "conn": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "toms_storage:inventory_connector",
+          "count": 1
+        }
+      },
+      "item": "toms_storage:inventory_connector",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "庫存連接器"
+    },
+    "term": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "toms_storage:storage_terminal",
+          "count": 1
+        }
+      },
+      "item": "toms_storage:storage_terminal",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "儲存終端"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "佈線材料補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_cable": {
+          "type": "heracles:item",
+          "item": {
+            "id": "toms_storage:inventory_cable",
+            "count": 16
+          },
+          "title": "庫存纜線 ×16"
+        },
+        "opt_pearl": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:ender_pearl",
+            "count": 6
+          },
+          "title": "終界珍珠 ×6"
+        },
+        "opt_glow": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:glowstone_dust",
+            "count": 24
+          },
+          "title": "螢石粉 ×24"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "萬箱一線：儲存終端",
+    "subtitle": {
+      "text": "告別翻箱倒櫃，一鍵搜尋全基地庫存。"
+    },
+    "description": [
+      "製作湯姆簡易倉儲（Tom's Simple Storage）的庫存連接器（Inventory Connector）與儲存終端（Storage Terminal）。",
+      "",
+      "將庫存連接器緊貼倉儲控制器或相連箱群，再於側面裝上儲存終端即可統一檢索與存取所有物品；遠處倉庫可用庫存纜線（Inventory Cable）串接。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "toms_storage:storage_terminal",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          160,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

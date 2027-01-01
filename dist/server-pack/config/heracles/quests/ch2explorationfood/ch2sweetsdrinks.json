@@ -1,0 +1,105 @@
+{
+  "dependencies": [
+    "ch2adventuremeals"
+  ],
+  "tasks": {
+    "sweets": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:sweet_berry_cheesecake_slice",
+          "count": 1
+        }
+      },
+      "item": "#farmersdelight:sweets",
+      "amount": 2,
+      "collection": "AUTOMATIC",
+      "title": "準備任意甜點 ×2"
+    },
+    "drinks": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:apple_cider",
+          "count": 1
+        }
+      },
+      "item": "#farmersdelight:drinks",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "準備任意特調飲品 ×1"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "tea_pack": {
+      "type": "heracles:selectable",
+      "title": "午茶點心自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_cider": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:apple_cider",
+            "count": 3
+          }
+        },
+        "opt_cocoa": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:hot_cocoa",
+            "count": 3
+          }
+        },
+        "opt_cake": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:sweet_berry_cheesecake",
+            "count": 1
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "飯後甜點與特調飲品",
+    "subtitle": "派餅切塊與功能飲料，讓團隊野餐充滿戰鬥 Buff。",
+    "description": [
+      "飯後怎麼能少了甜點和飲料？它們在 Boss 戰裡可是意外實用的輔助品！",
+      "",
+      "• 蘋果派、巧克力派、甜莓起司蛋糕擺在地上用刀切，可以分成 4 片與隊友共享。",
+      "• 飲品推薦：蘋果酒（apple_cider，提供額外吸收效果）、熱可可（hot_cocoa，解除 1 個負面狀態）、西瓜汁（melon_juice，立即回血）。",
+      "• 準備任意 2 份甜點與 1 杯飲品，一起享受午茶時光！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:apple_cider",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hearts.png",
+    "groups": {
+      "2. 探索準備與農夫料理": {
+        "position": [
+          128,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

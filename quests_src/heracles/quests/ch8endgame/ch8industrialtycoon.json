@@ -1,0 +1,106 @@
+{
+  "dependencies": [
+    "ch5storagehub",
+    "ch5createmaster"
+  ],
+  "tasks": {
+    "celebrate": {
+      "type": "heracles:check",
+      "title": "致敬智慧倉儲與自動化工廠",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:anvil",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 20
+    },
+    "emerald": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:emerald_block",
+        "count": 4
+      }
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "巨匠建材補給包",
+      "amount": 1,
+      "rewards": {
+        "iron": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:iron_block",
+            "count": 8
+          }
+        },
+        "gold": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:gold_block",
+            "count": 6
+          }
+        },
+        "redstone": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:redstone_block",
+            "count": 8
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch8industrialtycoon @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "機械與倉儲巨匠",
+    "subtitle": "以齒輪與智慧倉儲構築高效基地。",
+    "description": [
+      "同時完成第 5 章上線「智慧倉儲中樞」與下線「機械附魔大師 (Create)」即可解鎖！",
+      "",
+      "從井然有序的跨維度物品調度，到轟隆運轉的自動化產線，你已是 Aetherial Realms 最令人敬佩的總工程師。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:anvil",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/gears.png",
+    "groups": {
+      "8. 終局榮耀：世界征服者": {
+        "position": [
+          -64,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

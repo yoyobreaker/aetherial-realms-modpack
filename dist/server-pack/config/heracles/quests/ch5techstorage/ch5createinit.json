@@ -1,0 +1,108 @@
+{
+  "dependencies": [],
+  "tasks": {
+    "wrench": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:wrench",
+          "count": 1
+        }
+      },
+      "item": "create:wrench",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "製作扳手"
+    },
+    "goggles": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:goggles",
+          "count": 1
+        }
+      },
+      "item": "create:goggles",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "製作工程師護目鏡"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 2
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "工程新手工具包",
+      "amount": 1,
+      "rewards": {
+        "opt_andesite": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:andesite",
+            "count": 32
+          },
+          "title": "安山岩 ×32"
+        },
+        "opt_iron": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 8
+          },
+          "title": "鐵錠 ×8"
+        },
+        "opt_roll": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:sweet_roll",
+            "count": 4
+          },
+          "title": "蛋糕捲 ×4"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "機械動力啟程：扳手與護目鏡",
+    "subtitle": {
+      "text": "轉動齒輪之前，先備齊工程師的雙眼與雙手。"
+    },
+    "description": [
+      "製作機械動力（Create 6.0.10）的兩樣必備工具：扳手與工程師護目鏡。",
+      "",
+      "• 扳手：右鍵旋轉方塊方向，蹲下右鍵瞬間拆卸機械零件。",
+      "• 工程師護目鏡：戴在頭上即可檢視各機器的應力（SU）與轉速（RPM）。",
+      "• 強大內建教學：游標移到任何 Create 物品上長按 W 鍵，就能觀看動態思索（Ponder）教學！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:wrench",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/gears.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          -416,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

@@ -1,8 +1,8 @@
 {
   "name": "Aetherial Realms",
   "slug": "AetherialRealms",
-  "version": "1.0.0",
-  "summary": "MC 1.21.1 NeoForge 多人冒險 RPG × 魔法 × 輕量機械整合包（無建築雜物、內建語音與光影）",
+  "version": "1.1.0",
+  "summary": "MC 1.21.1 NeoForge 多人冒險 RPG × 魔法 × 輕量機械整合包（內建 8 章 Odyssey Quests 任務書、語音、光影與便利優化）",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.269",
   "java_version": "21",
@@ -38,7 +38,10 @@
         { "slug": "open-parties-and-claims", "note": "組隊、隊友位置顯示與領地保護" },
         { "slug": "waystones", "release_only": true, "note": "傳送石碑與傳送卷軸，方便多人會合" },
         { "slug": "corpse", "release_only": true, "note": "死亡後產生屍體保存全部物品與座標" },
-        { "slug": "chat-heads", "release_only": true, "client_only": true, "note": "聊天欄顯示玩家頭像" }
+        { "slug": "chat-heads", "release_only": true, "client_only": true, "note": "聊天欄顯示玩家頭像" },
+        { "slug": "odyssey-quests", "version_number": "2.0.3", "note": "Odyssey Quests (Heracles) 樹狀任務書，內建 8 章繁體中文任務與隊友 64 格同步按鈕" },
+        { "slug": "ping-wheel", "note": "滑鼠中鍵 3D 標記敵人、寶箱與集合位置（多人探險神物）" },
+        { "slug": "netherportalfix", "release_only": true, "note": "修正多人來回地獄傳送門出口錯亂問題" }
       ]
     },
     {
@@ -115,7 +118,19 @@
         { "slug": "crafting-tweaks", "release_only": true, "note": "工作台一鍵平衡、清空與旋轉" },
         { "slug": "fallingtree", "release_only": true, "note": "蹲下或揮斧快速砍倒整棵樹" },
         { "slug": "rightclickharvest", "release_only": true, "note": "右鍵收割並自動補種作物" },
-        { "slug": "leaves-be-gone", "release_only": true, "note": "樹幹砍完後樹葉加速自然掉落" }
+        { "slug": "leaves-be-gone", "release_only": true, "note": "樹幹砍完後樹葉加速自然掉落" },
+        { "slug": "overflowing-bars", "release_only": true, "client_only": true, "note": "多層彩色血量、護甲與韌性條（Boss 戰超清晰）" },
+        { "slug": "easy-anvils", "release_only": true, "note": "解除鐵砧「過於昂貴」上限並保留物品" },
+        { "slug": "easy-magic", "release_only": true, "note": "附魔台可重新洗附魔並保留物品與青金石" },
+        { "slug": "visual-workbench", "release_only": true, "note": "工作台關閉不掉物品並顯示 3D 擺放" },
+        { "slug": "trading-post", "release_only": true, "note": "交易站：一個介面直接交易附近所有村民" },
+        { "slug": "shulkerboxtooltip", "release_only": true, "note": "滑鼠移到界伏盒或容器上即可預覽內容" },
+        { "slug": "inventory-essentials", "release_only": true, "note": "Shift 滾輪／空白鍵等快速搬運物品操作" },
+        { "slug": "inventory-profiles-next", "release_only": true, "client_only": true, "note": "一鍵自動整理背包與箱子、自動補齊物品" },
+        { "slug": "xp-tome", "release_only": true, "note": "經驗存儲書：打王前把等級存起來不怕掉" },
+        { "slug": "spyglass-improvements", "release_only": true, "client_only": true, "note": "背包有望遠鏡時按 Z 隨時望遠縮放" },
+        { "slug": "just-enough-professions-jep", "release_only": true, "client_only": true, "note": "JEI 顯示村民職業與對應工作方塊" },
+        { "slug": "betterf3", "release_only": true, "client_only": true, "note": "更清爽易讀的彩色 F3 座標與效能資訊" }
       ]
     }
   ],
@@ -155,6 +170,9 @@
     "sodium": "sodium",
     "sophisticatedcore": "sophisticated-core",
     "yungsapi": "yungs-api",
-    "jade": "jade"
+    "jade": "jade",
+    "heracles": "odyssey-quests",
+    "resourcefullib": "resourceful-lib",
+    "libipn": "libipn"
   }
 }

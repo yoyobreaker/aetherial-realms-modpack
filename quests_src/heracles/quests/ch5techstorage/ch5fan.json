@@ -1,0 +1,96 @@
+{
+  "dependencies": [
+    "ch5mixer"
+  ],
+  "tasks": {
+    "fan": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:encased_fan",
+          "count": 1
+        }
+      },
+      "item": "create:encased_fan",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "製作鼓風機"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "風力產線補給",
+      "amount": 1,
+      "rewards": {
+        "opt_chute": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:chute",
+            "count": 8
+          },
+          "title": "滑槽 ×8"
+        },
+        "opt_iron": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 12
+          },
+          "title": "鐵錠 ×12"
+        },
+        "opt_stew": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:beef_stew",
+            "count": 6
+          },
+          "title": "燉牛肉 ×6"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "御風加工：批量洗熔燻",
+    "subtitle": {
+      "text": "零燃料消耗，一次處理一整組物資的神器。"
+    },
+    "description": [
+      "製作鼓風機（Encased Fan），讓氣流吹過不同介質來進行免費批量加工：",
+      "• 吹過水：批量洗滌（礫石→鐵粒、沙子→黏土）。",
+      "• 吹過火／營火：批量煙燻（瞬熟食物）。",
+      "• 吹過岩漿：批量熔煉（免煤炭燒整組礦石）。",
+      "• 吹過靈魂火／靈魂營火：批量纏魂。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:encased_fan",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/gears.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          -32,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

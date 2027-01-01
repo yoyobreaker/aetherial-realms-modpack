@@ -1,0 +1,98 @@
+{
+  "dependencies": [
+    "ch3simplyentry"
+  ],
+  "tasks": {
+    "heavy_weapon": {
+      "type": "heracles:item",
+      "item": "#simplyswords:heavy_weapons",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有任意一把 Simply Swords 重型武器",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "simplyswords:iron_claymore",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "重裝戰士補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 2
+          },
+          "title": "鑽石 ×2"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:steak_and_potatoes",
+            "count": 4
+          },
+          "title": "牛排與馬鈴薯 ×4"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:emerald",
+            "count": 6
+          },
+          "title": "綠寶石 ×6"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "重型兵刃：破陣之力",
+    "subtitle": "揮舞大劍、巨斧或巨錘，享受範圍壓制感。",
+    "description": [
+      "重型雙手武器犧牲副手盾牌與部分攻速，換取驚人的單擊傷害、擊退距離與大範圍橫掃。",
+      "",
+      "代表武器類型：",
+      "• 大劍（Claymore）：極具魄力的寬廣弧形劈砍。",
+      "• 巨斧（Greataxe）：毀滅性的重擊，對付群聚怪物十分痛快。",
+      "• 巨錘（Greathammer）：厚重砸擊手感，搭配擊退走位效果拔群。",
+      "• 其他選擇：長戟（Halberd）、長刀（Glaive）、巨鐮（Scythe）。",
+      "",
+      "取得任意一把重型武器（不限鐵／金／鑽石／獄髓材質）即可完成！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simplyswords:iron_claymore",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "groups": {
+      "3. 神兵武裝與奇珍飾品": {
+        "position": [
+          -64,
+          -104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

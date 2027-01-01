@@ -1,0 +1,92 @@
+{
+  "dependencies": [
+    "ch1easymagic"
+  ],
+  "tasks": {
+    "anvil": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:anvil",
+          "count": 1
+        }
+      },
+      "item": "minecraft:anvil",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有鐵砧 ×1"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "smith_pack": {
+      "type": "heracles:selectable",
+      "title": "鍛造修繕自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_iron": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 12
+          }
+        },
+        "opt_xp": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 10
+          }
+        },
+        "opt_tag": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:name_tag",
+            "count": 2
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "簡易鐵砧升級",
+    "subtitle": "告別「過於昂貴！」噩夢，自由修補與命名神裝。",
+    "description": [
+      "打造一把鐵砧來強化、合併附魔與幫心愛的武器取名字吧！",
+      "",
+      "Easy Anvils 幫你省下無數心血：",
+      "• 物品會留在鐵砧上，關閉視窗不會掉出。",
+      "• 解除討厭的「過於昂貴！（Too Expensive!）」限制，高階附魔書合併更自由。",
+      "• 命名道具更划算，且受損鐵砧也能用鐵方塊右鍵修復，不用一直重做！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:anvil",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "1. 啟程與多人同樂": {
+        "position": [
+          128,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

@@ -1,10 +1,10 @@
 {
   "name": "Aetherial Realms",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.269",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.269/neoforge-21.1.269-installer.jar",
-  "mod_count": 76,
+  "mod_count": 87,
   "mods": [
     {
       "slug": "lithium",
@@ -160,6 +160,42 @@
       "size": 256780,
       "sha1": "0d73e082e4d5c0f185aa8030bcefb68c259d1107",
       "sha512": "22261271a46bdbbf8b27bf34304abe69561612d5c3b56947170910948426566b812b3f72153880b64a223fff5858b5ae1e8290d46deb9271ecf6dc88b0ba3f9b",
+      "auto_dep": false
+    },
+    {
+      "slug": "odyssey-quests",
+      "title": "Odyssey Quests",
+      "category": "多人連線與合作",
+      "version": "2.0.3",
+      "filename": "heracles-neoforge-1.21.1-2.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/lo90fZoB/versions/DYaRmc9w/heracles-neoforge-1.21.1-2.0.3.jar",
+      "size": 2297249,
+      "sha1": "43d0b1c4530fd0fc12addbce9892a8f85ebc3b7e",
+      "sha512": "169520d794a26ed2b6cde03bcb50de0c20bb5a3464ae5c3ac36ca789edea65e26ec1e923cbfffaad9ebe4657a85ae876a3297d882b4376da3b42d212d32aff6d",
+      "auto_dep": false
+    },
+    {
+      "slug": "ping-wheel",
+      "title": "Ping Wheel",
+      "category": "多人連線與合作",
+      "version": "1.13.1",
+      "filename": "Ping-Wheel-1.13.1-neoforge-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/QQXAdCzh/versions/8rKASRVH/Ping-Wheel-1.13.1-neoforge-1.21.1.jar",
+      "size": 164577,
+      "sha1": "f0c135098742d03497bc108ff39062c37acb191d",
+      "sha512": "79a819fdb532ce9a8a256431a6deec8d61737fd08dfea16847b78dd17d5775165848e3d08dbd26fa45e07ec0f92e42a858ca85ecca2bebc2c2314a20db0f461d",
+      "auto_dep": false
+    },
+    {
+      "slug": "netherportalfix",
+      "title": "NetherPortalFix",
+      "category": "多人連線與合作",
+      "version": "21.1.1+neoforge-1.21.1",
+      "filename": "netherportalfix-neoforge-1.21.1-21.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/nPZr02ET/versions/O09BGtgh/netherportalfix-neoforge-1.21.1-21.1.1.jar",
+      "size": 211972,
+      "sha1": "9f1ba483216aebce1ee6185601231158684f5de8",
+      "sha512": "be26c53b4e7aa9dc27b05fe4cafdd120a3d1356410b35d25381d473bd9a7aa19ce6cec1bb982fda842f2a663d15dec5d12248b50141f9479a5e9ec33ed2ab3f7",
       "auto_dep": false
     },
     {
@@ -679,6 +715,90 @@
       "auto_dep": false
     },
     {
+      "slug": "easy-anvils",
+      "title": "Easy Anvils",
+      "category": "美食探索與便利功能",
+      "version": "v21.1.0-1.21.1-NeoForge",
+      "filename": "EasyAnvils-v21.1.0-1.21.1-NeoForge.jar",
+      "url": "https://cdn.modrinth.com/data/OZBR5JT5/versions/fSQSKhdF/EasyAnvils-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 152297,
+      "sha1": "376c02e44dfcb44b79a494b1dba87b2ffb24277f",
+      "sha512": "366eed1f4831e4044566833e07e5f6201ef1d178d0b30938b8a8a34bcac08c904c95ca0afe87bd55ea06b87cce85ee70c95d0cddd0ae053b1302d288252fe98f",
+      "auto_dep": false
+    },
+    {
+      "slug": "easy-magic",
+      "title": "Easy Magic",
+      "category": "美食探索與便利功能",
+      "version": "v21.1.4-1.21.1-NeoForge",
+      "filename": "EasyMagic-v21.1.4-1.21.1-NeoForge.jar",
+      "url": "https://cdn.modrinth.com/data/9hx3AbJM/versions/MxbfrOEv/EasyMagic-v21.1.4-1.21.1-NeoForge.jar",
+      "size": 143992,
+      "sha1": "bbd1d7afd2b803f6c8055b5342d581ea542e132e",
+      "sha512": "30c7383c0f3b6d767652fa58c3b4e4ee7169c28f1e7653493db1cd62289447cd0698967453c4fa09dc1327b322e7c7ad8476d24a557ac0cb521d08e8ab5fc8da",
+      "auto_dep": false
+    },
+    {
+      "slug": "visual-workbench",
+      "title": "Visual Workbench",
+      "category": "美食探索與便利功能",
+      "version": "21.1.2",
+      "filename": "VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",
+      "url": "https://cdn.modrinth.com/data/kfqD1JRw/versions/3646RfLS/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",
+      "size": 76670,
+      "sha1": "dd5b71bff42ce3f845afc9c3640d4f4f63ccdb1b",
+      "sha512": "3737a436143acc1c6f80d0633371dafb4e24026d585bf5afa80421e1d1d6bbd2243d040c43a70d6796377227c0762d058c27c2b16a3fb20d0c2602bd04ae2038",
+      "auto_dep": false
+    },
+    {
+      "slug": "trading-post",
+      "title": "Trading Post",
+      "category": "美食探索與便利功能",
+      "version": "v21.1.1-1.21.1-NeoForge",
+      "filename": "TradingPost-v21.1.1-1.21.1-NeoForge.jar",
+      "url": "https://cdn.modrinth.com/data/8pcjMDgj/versions/iAzPpBdI/TradingPost-v21.1.1-1.21.1-NeoForge.jar",
+      "size": 121731,
+      "sha1": "030a4f9fb5be80db3f982ded814fbc36e5101a7e",
+      "sha512": "6178ad0c025674ac204e95e14efd9c320f4148b248a5284eab724a83bb75471ff147ea4bc18956441bcc6f4e10a105624390a2503c59dbe17179ec0b7d240754",
+      "auto_dep": false
+    },
+    {
+      "slug": "shulkerboxtooltip",
+      "title": "Shulker Box Tooltip",
+      "category": "美食探索與便利功能",
+      "version": "5.1.9+1.21.1-neoforge",
+      "filename": "shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/IuqNIoAi/shulkerboxtooltip-neoforge-5.1.9%2B1.21.1.jar",
+      "size": 381204,
+      "sha1": "bddbccd689529f7f7ab04479e62c5e09b0be6be5",
+      "sha512": "805e4566c63d240d9ec01fa0b785e1b6d5be323db9476a041b96cb026e19496f00d5a14d3a94ce999884e44bc5cd7e725ece6f13f7d5952acc274ffb1fc183ab",
+      "auto_dep": false
+    },
+    {
+      "slug": "inventory-essentials",
+      "title": "Inventory Essentials",
+      "category": "美食探索與便利功能",
+      "version": "21.1.20+neoforge-1.21.1",
+      "filename": "inventoryessentials-neoforge-1.21.1-21.1.20.jar",
+      "url": "https://cdn.modrinth.com/data/Boon8xwi/versions/B2gBjJSj/inventoryessentials-neoforge-1.21.1-21.1.20.jar",
+      "size": 201140,
+      "sha1": "7a3d6c52ae45491581a97bf09053cd0bd14d4a82",
+      "sha512": "70687fe3abd640cd6f9145e107b58b1b11a94c2cbb67cd8e5aa9a924b33e9532fe8bd6a47026250d65f379c89202a67eb32ab74105cc717b70871a0481925a9c",
+      "auto_dep": false
+    },
+    {
+      "slug": "xp-tome",
+      "title": "XP Tome",
+      "category": "美食探索與便利功能",
+      "version": "v2.4",
+      "filename": "xptome-1.21.1-2.4.jar",
+      "url": "https://cdn.modrinth.com/data/AnpW69o3/versions/IYlI91dy/xptome-1.21.1-2.4.jar",
+      "size": 28123,
+      "sha1": "d2fd4dca74cbfc9933f6834427b6f2f6f59d0a6f",
+      "sha512": "9fd9f627dc8399fca1a1245419819929e5890a61f4db834e30a6f7a9be6381e4c5df19e8f8d6886767fec1ee636073ea03fe0bbf5a5fefff9846512eabee8aa3",
+      "auto_dep": false
+    },
+    {
       "slug": "architectury-api",
       "title": "Architectury API",
       "category": "自動解析前置函式庫",
@@ -880,6 +1000,18 @@
       "size": 1451120,
       "sha1": "fd584167f1277aef5411a98a22390c65cabe6e07",
       "sha512": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484",
+      "auto_dep": true
+    },
+    {
+      "slug": "resourceful-lib",
+      "title": "Resourceful Lib",
+      "category": "自動解析前置函式庫",
+      "version": "3.0.12",
+      "filename": "resourcefullib-neoforge-1.21-3.0.12.jar",
+      "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar",
+      "size": 484332,
+      "sha1": "24389c8e48ff0e8594e4686b750c494c66a5f8df",
+      "sha512": "a9d20e345faa9bcb297bd95ac9524205834804d1bb13518397dd4f7f62b352b08c3339ee7f7870d3669078ceeb33d5c31ea527aecce4b31d62ec1ff7d8b562c8",
       "auto_dep": true
     },
     {

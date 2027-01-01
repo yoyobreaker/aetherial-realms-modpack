@@ -1,0 +1,103 @@
+{
+  "dependencies": [
+    "ch1storage"
+  ],
+  "tasks": {
+    "warp_stone": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "waystones:warp_stone",
+          "count": 1
+        }
+      },
+      "item": "waystones:warp_stone",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有傳送石 ×1"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "scroll_pack": {
+      "type": "heracles:selectable",
+      "title": "傳送補給自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_warp": {
+          "type": "heracles:item",
+          "item": {
+            "id": "waystones:warp_scroll",
+            "count": 3
+          }
+        },
+        "opt_return": {
+          "type": "heracles:item",
+          "item": {
+            "id": "waystones:return_scroll",
+            "count": 4
+          }
+        },
+        "opt_dust": {
+          "type": "heracles:item",
+          "item": {
+            "id": "waystones:warp_dust",
+            "count": 6
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch1waystones @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "傳送石碑與傳送石",
+    "subtitle": "串聯團隊據點，從此跑圖回村只要一瞬間。",
+    "description": [
+      "在村莊探索時記得對野生的傳送石碑（waystones:waystone）按右鍵啟動綁定！",
+      "",
+      "• 傳送石（waystones:warp_stone）：以 4 紫水晶碎片 + 4 終界珍珠 + 1 綠寶石合成，冷卻完畢後即可無限次傳送至已綁定的石碑。",
+      "• 想要在自己家蓋一座石碑？用 1 顆傳送石 + 3 個石磚 + 3 個黑曜石就能合成！",
+      "• 多人連線時也能製作專用石碑（Sharestone），讓同一顏色的石碑彼此互通。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "waystones:waystone",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
+    "groups": {
+      "1. 啟程與多人同樂": {
+        "position": [
+          64,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

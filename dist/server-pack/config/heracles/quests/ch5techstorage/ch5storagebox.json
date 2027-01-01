@@ -1,0 +1,108 @@
+{
+  "dependencies": [
+    "ch5bputility"
+  ],
+  "tasks": {
+    "chest": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedstorage:chest",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedstorage:chest",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "精製儲物箱"
+    },
+    "barrel": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedstorage:barrel",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedstorage:barrel",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "精製木桶"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "倉庫建置補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_oak": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:oak_log",
+            "count": 32
+          },
+          "title": "橡木原木 ×32"
+        },
+        "opt_tape": {
+          "type": "heracles:item",
+          "item": {
+            "id": "sophisticatedstorage:packing_tape",
+            "count": 2
+          },
+          "title": "封箱膠帶 ×2"
+        },
+        "opt_base": {
+          "type": "heracles:item",
+          "item": {
+            "id": "sophisticatedstorage:upgrade_base",
+            "count": 2
+          },
+          "title": "倉儲升級基底 ×2"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "基地倉儲：精製儲物箱與木桶",
+    "subtitle": {
+      "text": "把隨身背包的擴充智慧帶回基地倉庫。"
+    },
+    "description": [
+      "製作精製儲物箱與精製木桶（任何木種皆可），為基地建立可無限擴充的收納系統。",
+      "",
+      "小提示：使用封箱膠帶（Packing Tape）就能連同內部物品打包搬移箱子；油漆刷（Paintbrush）則可替箱體上色分類。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedstorage:chest",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          32,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "dependencies": [
+    "ch3runicuniques",
+    "ch3higharmor"
+  ],
+  "tasks": {
+    "totem": {
+      "type": "heracles:item",
+      "item": "minecraft:totem_of_undying",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "隨身備有不死圖騰 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:totem_of_undying",
+          "count": 1
+        }
+      }
+    },
+    "gapple": {
+      "type": "heracles:item",
+      "item": "minecraft:golden_apple",
+      "amount": 4,
+      "collection": "AUTOMATIC",
+      "title": "隨身備有金蘋果 ×4",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:golden_apple",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 10
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "武裝完備榮耀禮包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 2
+          },
+          "title": "獄髓錠 ×2"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:enchanted_golden_apple",
+            "count": 1
+          },
+          "title": "附魔金蘋果 ×1"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 24
+          },
+          "title": "附魔之瓶 ×24"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch3fullygeared @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "武裝完備",
+    "subtitle": "神兵、重甲、奇珍與保命物資就位，隨時迎戰史詩 Boss！",
+    "description": [
+      "恭喜你將戰力推向全新境界！手中的符文神兵、傳說武器、全套獄髓護甲與全身 Curios 奇珍飾品已能應對絕大多數威脅。",
+      "",
+      "踏進大型地牢或挑戰災變 Boss 前，別忘了隨身帶上不死圖騰與金蘋果以防萬一。",
+      "此為第三章最終里程碑，也是邁向第八章【世界征服者】的重要基石！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:netherite_sword",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+    "groups": {
+      "3. 神兵武裝與奇珍飾品": {
+        "position": [
+          192,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

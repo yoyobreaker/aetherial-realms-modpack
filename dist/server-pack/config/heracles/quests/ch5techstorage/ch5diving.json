@@ -1,0 +1,122 @@
+{
+  "dependencies": [
+    "ch5crafter"
+  ],
+  "tasks": {
+    "tank": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:copper_backtank",
+          "count": 1
+        }
+      },
+      "item": "create:copper_backtank",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "銅製背罐"
+    },
+    "helm": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:copper_diving_helmet",
+          "count": 1
+        }
+      },
+      "item": "create:copper_diving_helmet",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "銅製潛水頭盔"
+    },
+    "boots": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:copper_diving_boots",
+          "count": 1
+        }
+      },
+      "item": "create:copper_diving_boots",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "銅製潛水靴子"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "深潛裝備補給",
+      "amount": 1,
+      "rewards": {
+        "opt_copper": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:copper_ingot",
+            "count": 24
+          },
+          "title": "銅錠 ×24"
+        },
+        "opt_scrap": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_scrap",
+            "count": 2
+          },
+          "title": "獄髓碎片 ×2"
+        },
+        "opt_brass": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:brass_ingot",
+            "count": 12
+          },
+          "title": "黃銅錠 ×12"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "高壓裝備：銅製背罐與潛水裝",
+    "subtitle": {
+      "text": "靠壓縮空氣自由潛入深海遺跡！"
+    },
+    "description": [
+      "製作銅製背罐、銅製潛水頭盔與銅製潛水靴子。",
+      "",
+      "將背罐放在地上並從頂部通入旋轉動能（轉速越快充氣越快）即可蓄壓；穿戴整套潛水裝不僅能水下呼吸，還能在海底靈活行走。日後可進一步升級為耐熔岩的獄髓潛水裝！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:copper_backtank",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/gears.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          288,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

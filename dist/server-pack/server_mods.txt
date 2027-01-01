@@ -1,5 +1,5 @@
-# Aetherial Realms v1.0.0 - Dedicated Server Mods (1.21.1 / NeoForge 21.1.269)
-# Total server-side mods: 76
+# Aetherial Realms v1.1.0 - Dedicated Server Mods (1.21.1 / NeoForge 21.1.269)
+# Total server-side mods: 87
 
 [MOD] lithium-neoforge-0.15.4+mc1.21.1.jar | Lithium (mc1.21.1-0.15.4-neoforge) | https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar
 [MOD] ferritecore-7.0.3-neoforge.jar | FerriteCore (7.0.3-neoforge) | https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar
@@ -14,6 +14,9 @@
 [MOD] open-parties-and-claims-neoforge-1.21.1-0.34.1.jar | Open Parties and Claims (neoforge-1.21.1-0.34.1) | https://cdn.modrinth.com/data/gF3BGWvG/versions/ZekDWLzZ/open-parties-and-claims-neoforge-1.21.1-0.34.1.jar
 [MOD] waystones-neoforge-1.21.1-21.1.48.jar | Waystones (21.1.48+neoforge-1.21.1) | https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar
 [MOD] corpse-neoforge-1.21.1-1.1.22.jar | Corpse (neoforge-1.21.1-1.1.22) | https://cdn.modrinth.com/data/WrpuIfhw/versions/SElnDbg1/corpse-neoforge-1.21.1-1.1.22.jar
+[MOD] heracles-neoforge-1.21.1-2.0.3.jar | Odyssey Quests (2.0.3) | https://cdn.modrinth.com/data/lo90fZoB/versions/DYaRmc9w/heracles-neoforge-1.21.1-2.0.3.jar
+[MOD] Ping-Wheel-1.13.1-neoforge-1.21.1.jar | Ping Wheel (1.13.1) | https://cdn.modrinth.com/data/QQXAdCzh/versions/8rKASRVH/Ping-Wheel-1.13.1-neoforge-1.21.1.jar
+[MOD] netherportalfix-neoforge-1.21.1-21.1.1.jar | NetherPortalFix (21.1.1+neoforge-1.21.1) | https://cdn.modrinth.com/data/nPZr02ET/versions/O09BGtgh/netherportalfix-neoforge-1.21.1-21.1.1.jar
 [MOD] Terralith_1.21.1_v2.6.2_Neoforge.jar | Terralith (2.6.2) | https://cdn.modrinth.com/data/8oi3bsk5/versions/IY93YaEe/Terralith_1.21.1_v2.6.2_Neoforge.jar
 [MOD] Nullscape_1.21.x_v1.2.14.jar | Nullscape (1.2.14) | https://cdn.modrinth.com/data/LPjGiSO4/versions/3fv8O3xX/Nullscape_1.21.x_v1.2.14.jar
 [MOD] dungeons-and-taverns-v4.4.4.jar | Dungeons and Taverns (v4.4.4+mod) | https://cdn.modrinth.com/data/tpehi7ww/versions/BYUUUeZA/dungeons-and-taverns-v4.4.4.jar
@@ -57,6 +60,13 @@
 [MOD] FallingTree-1.21.1-1.21.1.11.jar | FallingTree (1.21.1-1.21.1.11) | https://cdn.modrinth.com/data/Fb4jn8m6/versions/wxGXaJMA/FallingTree-1.21.1-1.21.1.11.jar
 [MOD] rightclickharvest-neoforge-4.7.2-1.21.1.jar | RightClickHarvest (4.7.2+1.21.1) | https://cdn.modrinth.com/data/Cnejf5xM/versions/HyE2GtVg/rightclickharvest-neoforge-4.7.2-1.21.1.jar
 [MOD] LeavesBeGone-v21.1.1-1.21.1-NeoForge.jar | Leaves Be Gone (v21.1.1-1.21.1-NeoForge) | https://cdn.modrinth.com/data/AVq17PqV/versions/kAbmpvF3/LeavesBeGone-v21.1.1-1.21.1-NeoForge.jar
+[MOD] EasyAnvils-v21.1.0-1.21.1-NeoForge.jar | Easy Anvils (v21.1.0-1.21.1-NeoForge) | https://cdn.modrinth.com/data/OZBR5JT5/versions/fSQSKhdF/EasyAnvils-v21.1.0-1.21.1-NeoForge.jar
+[MOD] EasyMagic-v21.1.4-1.21.1-NeoForge.jar | Easy Magic (v21.1.4-1.21.1-NeoForge) | https://cdn.modrinth.com/data/9hx3AbJM/versions/MxbfrOEv/EasyMagic-v21.1.4-1.21.1-NeoForge.jar
+[MOD] VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar | Visual Workbench (21.1.2) | https://cdn.modrinth.com/data/kfqD1JRw/versions/3646RfLS/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar
+[MOD] TradingPost-v21.1.1-1.21.1-NeoForge.jar | Trading Post (v21.1.1-1.21.1-NeoForge) | https://cdn.modrinth.com/data/8pcjMDgj/versions/iAzPpBdI/TradingPost-v21.1.1-1.21.1-NeoForge.jar
+[MOD] shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar | Shulker Box Tooltip (5.1.9+1.21.1-neoforge) | https://cdn.modrinth.com/data/2M01OLQq/versions/IuqNIoAi/shulkerboxtooltip-neoforge-5.1.9%2B1.21.1.jar
+[MOD] inventoryessentials-neoforge-1.21.1-21.1.20.jar | Inventory Essentials (21.1.20+neoforge-1.21.1) | https://cdn.modrinth.com/data/Boon8xwi/versions/B2gBjJSj/inventoryessentials-neoforge-1.21.1-21.1.20.jar
+[MOD] xptome-1.21.1-2.4.jar | XP Tome (v2.4) | https://cdn.modrinth.com/data/AnpW69o3/versions/IYlI91dy/xptome-1.21.1-2.4.jar
 [LIB] architectury-13.0.12-neoforge.jar | Architectury API (13.0.12+neoforge) | https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar
 [LIB] balm-neoforge-1.21.1-21.0.68.jar | Balm (21.0.68+neoforge-1.21.1) | https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar
 [LIB] cloth-config-15.0.166-neoforge.jar | Cloth Config API (15.0.166+neoforge) | https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar
@@ -74,6 +84,7 @@
 [LIB] owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar | oωo (owo-lib) (0.12.15.6-beta.1+1.21) | https://cdn.modrinth.com/data/ccKDOlHs/versions/wbdHEItB/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar
 [LIB] player-animation-lib-forge-2.0.4+1.21.1.jar | playerAnimator (2.0.4+1.21.1-forge) | https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar
 [LIB] puzzleslib-v21.1.66-mc1.21.1+neoforge.jar | Puzzles Lib (21.1.66) | https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar
+[LIB] resourcefullib-neoforge-1.21-3.0.12.jar | Resourceful Lib (3.0.12) | https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar
 [LIB] SimplyTooltips-neoforge-0.1.5.jar | Simply Tooltips (0.1.5) | https://cdn.modrinth.com/data/6avVoBVB/versions/Zb6dytvm/SimplyTooltips-neoforge-0.1.5.jar
 [LIB] sophisticatedcore-1.21.1-1.5.56.2579.jar | Sophisticated Core (1.21.1-1.5.56.2579) | https://cdn.modrinth.com/data/nmoqTijg/versions/K13jerwk/sophisticatedcore-1.21.1-1.5.56.2579.jar
 [LIB] YungsApi-1.21.1-NeoForge-5.1.9.jar | YUNG's API (1.21.1-NeoForge-5.1.9) | https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar

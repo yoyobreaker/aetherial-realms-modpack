@@ -1,0 +1,92 @@
+{
+  "dependencies": [],
+  "tasks": {
+    "backpack": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:backpack",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedbackpacks:backpack",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "製作精製背包"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 2
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "行囊補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_leather": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:leather",
+            "count": 12
+          },
+          "title": "皮革 ×12"
+        },
+        "opt_string": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:string",
+            "count": 16
+          },
+          "title": "線 ×16"
+        },
+        "opt_base": {
+          "type": "heracles:item",
+          "item": {
+            "id": "sophisticatedbackpacks:upgrade_base",
+            "count": 1
+          },
+          "title": "基礎升級模組 ×1"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "隨身行囊：精製背包",
+    "subtitle": {
+      "text": "從第一個可升級背包開啟冒險收納時代。"
+    },
+    "description": [
+      "製作一個精製背包（Sophisticated Backpack），解放你爆滿的物品欄。",
+      "",
+      "小技巧：可將背包裝備在背部飾品槽，按下預設快捷鍵 B 即可直接開啟；手持並蹲下右鍵還能放在地上讓隊友共同查看。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:backpack",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          -288,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

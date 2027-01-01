@@ -1,0 +1,106 @@
+{
+  "dependencies": [
+    "ch7aethersunspirit",
+    "ch7othersidewarden"
+  ],
+  "tasks": {
+    "celebrate": {
+      "type": "heracles:check",
+      "title": "加冕天境太陽神與彼端征服",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aether:sun_altar",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 20
+    },
+    "fireworks": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:firework_rocket",
+        "count": 64
+      }
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "雙界凱旋禮包",
+      "amount": 1,
+      "rewards": {
+        "life_shards": {
+          "type": "heracles:item",
+          "item": {
+            "id": "aether:life_shard",
+            "count": 3
+          }
+        },
+        "reinforced_echo": {
+          "type": "heracles:item",
+          "item": {
+            "id": "deeperdarker:reinforced_echo_shard",
+            "count": 4
+          }
+        },
+        "netherite": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 4
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch8realmsconqueror @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "天境與彼端征服者",
+    "subtitle": "制霸雲端烈焰與基岩之下的雙重異界。",
+    "description": [
+      "同時完成第 7 章天境線「黃金地牢：太陽神」與彼端線「伏守者武裝與靈魂鞘翅」即可解鎖！",
+      "",
+      "從主世界、地獄、終界，一路征服到雲端之上的天境與深淵之下的彼端——多元宇宙已傳頌你的名號。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aether:sun_altar",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+    "groups": {
+      "8. 終局榮耀：世界征服者": {
+        "position": [
+          -64,
+          104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

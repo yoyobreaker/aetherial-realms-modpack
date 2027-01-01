@@ -1,0 +1,123 @@
+{
+  "dependencies": [
+    "ch6dungeoncrawl"
+  ],
+  "tasks": {
+    "mz": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗變異殭屍",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "mutantmonsters:hulk_hammer",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "mutantmonsters:mutant_zombie"
+      },
+      "amount": 1
+    },
+    "ms": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗變異骷髏",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "mutantmonsters:mutant_skeleton_skull",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "mutantmonsters:mutant_skeleton"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 6
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "變異狩獵補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 4
+          },
+          "title": "鑽石 ×4"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 3
+          },
+          "title": "金蘋果 ×3"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "mutantmonsters:chemical_x",
+            "count": 2
+          },
+          "title": "X 化學藥劑 ×2"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6mutantbrutes @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "變異獵殺 I：殭屍與骷髏",
+    "subtitle": "討伐夜幕中狂暴的變異殭屍與變異骷髏。",
+    "description": [
+      "Mutant Monsters 讓經典怪物經歷可怕的突變，體型暴漲且擁有毀滅性技能！",
+      "",
+      "• 變異殭屍（Mutant Zombie）：會將你高高砸飛並震擊地面，倒地後若未點火燒盡，還會一次次爬起復活！",
+      "• 變異骷髏（Mutant Skeleton）：連射多重箭雨並揮舞肋骨橫掃，擊敗後會掉落骨塊素材，可合成「變異骷髏護甲」。",
+      "",
+      "小提示：夜晚會在主世界低機率生成，也可用「X 化學藥劑（Chemical X）」親自誘導變異！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "mutantmonsters:hulk_hammer",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/pentagons.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          -192,
+          156
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

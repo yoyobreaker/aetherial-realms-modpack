@@ -1,0 +1,133 @@
+{
+  "dependencies": [
+    "ch4arsapprenticebook"
+  ],
+  "tasks": {
+    "brazier": {
+      "type": "heracles:item",
+      "title": "製作儀式火盆 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:ritual_brazier",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:ritual_brazier",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "tablet": {
+      "type": "heracles:item",
+      "title": "製作召喚荒靈石板 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:ritual_wilden_summon",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:ritual_wilden_summon",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "wilden_boss": {
+      "type": "heracles:kill_entity",
+      "title": "討伐荒靈奇美拉 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:wilden_tribute",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "ars_nouveau:wilden_boss"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 7
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "荒靈狩獵戰利包",
+      "amount": 1,
+      "rewards": {
+        "opt_gapple": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 4
+          }
+        },
+        "opt_totem": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:totem_of_undying",
+            "count": 1
+          }
+        },
+        "opt_gem_block": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:source_gem_block",
+            "count": 4
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch4arsritual @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "儀式火盆與荒靈奇美拉",
+    "subtitle": {
+      "text": "點燃召喚荒靈儀式，迎戰空陸雙棲的荒靈奇美拉。"
+    },
+    "description": [
+      "「儀式火盆」是舉行大型世界魔法的祭壇：放上儀式石板後空手右鍵即可啟動。",
+      "",
+      "將「荒靈角、荒靈之刺、荒靈之翼」各一個投入裝有「召喚荒靈」石板的儀式火盆，就會喚出強敵「荒靈奇美拉」！",
+      "擊敗它後掉落的「荒靈貢品」正是大法師魔法書的關鍵材料，也記得使用獎勵同步隊友！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ars_nouveau:ritual_brazier",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          96,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

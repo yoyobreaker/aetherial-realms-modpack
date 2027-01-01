@@ -1,0 +1,108 @@
+{
+  "dependencies": [
+    "ch5press"
+  ],
+  "tasks": {
+    "mixer": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:mechanical_mixer",
+          "count": 1
+        }
+      },
+      "item": "create:mechanical_mixer",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "機械攪拌器"
+    },
+    "basin": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:basin",
+          "count": 1
+        }
+      },
+      "item": "create:basin",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "工作盆"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "混和產線補給",
+      "amount": 1,
+      "rewards": {
+        "opt_funnel": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:andesite_funnel",
+            "count": 4
+          },
+          "title": "安山漏斗 ×4"
+        },
+        "opt_zinc": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:zinc_ingot",
+            "count": 12
+          },
+          "title": "鋅錠 ×12"
+        },
+        "opt_copper": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:copper_ingot",
+            "count": 16
+          },
+          "title": "銅錠 ×16"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "攪拌工藝：混和與工作盆",
+    "subtitle": {
+      "text": "高速旋轉，開啟合金熔煉與批次加工。"
+    },
+    "description": [
+      "製作機械攪拌器與工作盆（Basin），兩者之間同樣留出一格空氣。",
+      "",
+      "重要提示：機械攪拌器至少需要 30 RPM 才會運轉！如果用大型水車驅動，記得先以齒輪比加速後再接入攪拌器側邊的齒輪。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:mechanical_mixer",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/gears.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          -96,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

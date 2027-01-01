@@ -1,0 +1,123 @@
+{
+  "dependencies": [
+    "ch6mutantbrutes"
+  ],
+  "tasks": {
+    "mc": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗變異苦力怕",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "mutantmonsters:creeper_shard",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "mutantmonsters:mutant_creeper"
+      },
+      "amount": 1
+    },
+    "me": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗變異終界使者",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "mutantmonsters:endersoul_hand",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "mutantmonsters:mutant_enderman"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 7
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "變異終獵補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_scrap",
+            "count": 2
+          },
+          "title": "獄髓碎片 ×2"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:totem_of_undying",
+            "count": 1
+          },
+          "title": "不死圖騰 ×1"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:ender_pearl",
+            "count": 8
+          },
+          "title": "終界珍珠 ×8"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6mutantterrors @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "變異獵殺 II：苦力怕與終界",
+    "subtitle": "迎戰最具破壞力的變異苦力怕與變異終界使者。",
+    "description": [
+      "相較於前兩種，變異苦力怕與變異終界使者更加詭譎致命：",
+      "",
+      "• 變異苦力怕（Mutant Creeper）：四足躍擊、召喚迷你苦力怕，死亡後會留下劇烈內爆的苦力怕蛋，獲得的碎片可打造「苦力怕碎片」。",
+      "• 變異終界使者（Mutant Enderman）：會製造分身、瞬移並抓起方塊投擲！擊敗後會掉落強力的「終界之魂手（Endersoul Hand）」。",
+      "",
+      "建議帶著水桶、弓箭與充足血量再挑戰牠們！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "mutantmonsters:endersoul_hand",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/pentagons.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          -128,
+          156
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

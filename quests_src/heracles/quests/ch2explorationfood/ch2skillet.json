@@ -1,0 +1,98 @@
+{
+  "dependencies": [
+    "ch2stoveandpot"
+  ],
+  "tasks": {
+    "skillet": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:skillet",
+          "count": 1
+        }
+      },
+      "item": "farmersdelight:skillet",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有平底鍋 ×1"
+    },
+    "campfire": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:campfire",
+          "count": 1
+        }
+      },
+      "item": "minecraft:campfire",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有營火 ×1"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 2
+    },
+    "brunch_pack": {
+      "type": "heracles:selectable",
+      "title": "野炊早午餐自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_bacon": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:cooked_bacon",
+            "count": 6
+          }
+        },
+        "opt_egg": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:fried_egg",
+            "count": 6
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "平底鍋與營火野炊",
+    "subtitle": "出門在外也能架著營火現煎培根與荷包蛋。",
+    "description": [
+      "平底鍋（farmersdelight:skillet）是探險野炊的好夥伴！",
+      "",
+      "• 放在熱源（爐灶或營火）上可以高速煎烤大量肉品與煎蛋。",
+      "• 拿在手上靠近營火附近右鍵長按，甚至能隨時隨地進行「行動烹飪」。",
+      "• 遇到怪物貼臉時，它也是一把帶有清脆敲擊聲的防身鍋具！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:skillet",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hearts.png",
+    "groups": {
+      "2. 探索準備與農夫料理": {
+        "position": [
+          0,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

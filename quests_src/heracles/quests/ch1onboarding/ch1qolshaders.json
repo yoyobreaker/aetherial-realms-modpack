@@ -1,0 +1,74 @@
+{
+  "dependencies": [
+    "ch1waystones"
+  ],
+  "tasks": {
+    "check_qol": {
+      "type": "heracles:check",
+      "title": "瞭解界伏盒預覽與光影開關 (K 鍵)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:ender_chest",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 2
+    },
+    "glow": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:glow_berries",
+        "count": 8
+      }
+    },
+    "lantern": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:lantern",
+        "count": 4
+      }
+    }
+  },
+  "display": {
+    "title": "界伏盒預覽與光影設定",
+    "subtitle": "滑鼠懸停直接看箱內物，按 K 鍵快速切換光影。",
+    "description": [
+      "兩個讓遊玩體驗瞬間升級的小技巧：",
+      "",
+      "• Shulker Box Tooltip：以後拿到界伏盒（minecraft:shulker_box）時，把滑鼠移過去就能直接預覽裡面裝了什麼，不用一直放下再開開關關；按住 Shift 或 Alt 還能展開完整格位檢視。",
+      "• Iris 光影快捷鍵：預設按下 K 鍵即可快速開關光影（Shaders）！若在多人地牢想衝刺最高幀數或需要更清楚的暗處視野，隨時按 K 就能一秒切換。",
+      "• 別忘了日後也能合成終界箱（minecraft:ender_chest），享有跨維度的個人安全倉庫。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:ender_chest",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "1. 啟程與多人同樂": {
+        "position": [
+          128,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

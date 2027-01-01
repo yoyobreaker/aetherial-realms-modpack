@@ -1,0 +1,109 @@
+{
+  "dependencies": [
+    "ch3artcombat"
+  ],
+  "tasks": {
+    "face_art": {
+      "type": "heracles:item",
+      "item": "#artifacts:slot/face",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有任意一件臉部奇珍飾品",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "artifacts:night_vision_goggles",
+          "count": 1
+        }
+      }
+    },
+    "belt_art": {
+      "type": "heracles:item",
+      "item": "#artifacts:slot/belt",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有任意一件腰帶奇珍飾品",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "artifacts:universal_attractor",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "地底探勘補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:gold_ingot",
+            "count": 10
+          },
+          "title": "金錠 ×10"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:emerald",
+            "count": 8
+          },
+          "title": "綠寶石 ×8"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:obsidian",
+            "count": 8
+          },
+          "title": "黑曜石 ×8"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "奇珍實用：探勘神器",
+    "subtitle": "取得臉部與腰帶飾品，從容面對黑暗、深海與熔岩。",
+    "description": [
+      "實用型奇珍能替你的冒險省下大量麻煩：",
+      "",
+      "• 臉部飾品（Face）：夜視鏡（Night Vision Goggles，地底探險神物）與呼吸管（Snorkel，延長水下閉氣）。",
+      "• 腰帶飾品（Belt）：萬能吸引器（Universal Attractor，自動吸附掉落物）、水晶之心（Crystal Heart，永久增加最大生命值）、黑曜石頭顱（Obsidian Skull，短暫防火抗性）、解毒瓶（Antidote Vessel）、瓶裝雲（Cloud in a Bottle）、歌萊圖騰（Chorus Totem）。",
+      "",
+      "分別取得一件臉部飾品與一件腰帶飾品即可完成。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "artifacts:night_vision_goggles",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "groups": {
+      "3. 神兵武裝與奇珍飾品": {
+        "position": [
+          64,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

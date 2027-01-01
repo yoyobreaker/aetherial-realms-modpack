@@ -1,0 +1,109 @@
+{
+  "dependencies": [
+    "ch5fan"
+  ],
+  "tasks": {
+    "saw": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:mechanical_saw",
+          "count": 1
+        }
+      },
+      "item": "create:mechanical_saw",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "製作機械鋸"
+    },
+    "drill": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:mechanical_drill",
+          "count": 1
+        }
+      },
+      "item": "create:mechanical_drill",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "製作機械鑽頭"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "動態裝置工具包",
+      "amount": 1,
+      "rewards": {
+        "opt_glue": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:super_glue",
+            "count": 2
+          },
+          "title": "強力膠 ×2"
+        },
+        "opt_bearing": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:mechanical_bearing",
+            "count": 1
+          },
+          "title": "動力軸承 ×1"
+        },
+        "opt_slime": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:slime_ball",
+            "count": 12
+          },
+          "title": "史萊姆球 ×12"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "自動化採集：機械鋸與鑽頭",
+    "subtitle": {
+      "text": "解放雙手，從原木收割到隧道掘進一手包辦。"
+    },
+    "description": [
+      "製作機械鋸與機械鑽頭，打造你的第一個動態裝置！",
+      "",
+      "• 機械鋸：定點可加工原木與木板；裝在動力軸承（Mechanical Bearing）上更能一秒整棵砍伐樹木。",
+      "• 機械鑽頭：可輕鬆破壞鵝卵石機產出或打造自動礦道掘進機；用強力膠（Super Glue）即可黏合多格結構。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:mechanical_saw",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/gears.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          32,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

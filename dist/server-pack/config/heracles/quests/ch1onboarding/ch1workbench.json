@@ -1,0 +1,83 @@
+{
+  "dependencies": [
+    "ch1teamsync"
+  ],
+  "tasks": {
+    "craft_table": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:crafting_table",
+          "count": 1
+        }
+      },
+      "item": "minecraft:crafting_table",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有工作台 ×1"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 1
+    },
+    "wood_or_fuel": {
+      "type": "heracles:selectable",
+      "title": "開荒物資自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_log": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:oak_log",
+            "count": 16
+          }
+        },
+        "opt_coal": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:coal",
+            "count": 12
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "視覺化工作台",
+    "subtitle": "製作第一張工作台，材料留在桌面不怕散落。",
+    "description": [
+      "在這個世界裡，工作台升級成了 Visual Workbench！",
+      "",
+      "• 關閉工作台介面後，放在合成格裡的材料不會再噴滿地，還會直接以 3D 樣貌陳列在桌面上，方便繼續合成或當作基地裝飾。",
+      "• 搭配 JEI 的配方查詢，點擊右下角「+」號即可快速將材料填入工作台。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:crafting_table",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "1. 啟程與多人同樂": {
+        "position": [
+          -64,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

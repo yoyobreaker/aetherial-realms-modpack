@@ -1,0 +1,103 @@
+{
+  "dependencies": [
+    "ch2naturescompass"
+  ],
+  "tasks": {
+    "explorers": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "explorerscompass:explorerscompass",
+          "count": 1
+        }
+      },
+      "item": "explorerscompass:explorerscompass",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有探險家羅盤 ×1"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "expedition_pack": {
+      "type": "heracles:selectable",
+      "title": "遺蹟遠征自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_emerald": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:emerald",
+            "count": 8
+          }
+        },
+        "opt_scroll": {
+          "type": "heracles:item",
+          "item": {
+            "id": "waystones:warp_scroll",
+            "count": 2
+          }
+        },
+        "opt_lantern": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:lantern",
+            "count": 8
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch2explorerscompass @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "探險家羅盤：鎖定遺蹟",
+    "subtitle": "一鍵偵測村莊、要塞與各大史詩地牢位置。",
+    "description": [
+      "想找地牢刷寶或直衝 Boss 據點？探險家羅盤（Explorer's Compass）就是你的最佳嚮導！",
+      "",
+      "• 合成方式：4 個蜘蛛網 + 4 個裂石磚 + 1 個羅盤。",
+      "• 手持右鍵即可搜尋並定位各類結構（村莊、廢棄傳送門、地獄堡壘、終界要塞、Dungeons and Taverns 結構與 Cataclysm Boss 遺蹟等）。",
+      "• 找到地點後別忘了順手在地圖上插個路徑點，或帶隊友一起傳送出發！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "explorerscompass:explorerscompass",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
+    "groups": {
+      "2. 探索準備與農夫料理": {
+        "position": [
+          128,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

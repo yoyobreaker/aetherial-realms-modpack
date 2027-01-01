@@ -1,0 +1,105 @@
+{
+  "dependencies": [
+    "ch4arsimbuement"
+  ],
+  "tasks": {
+    "sourcelink": {
+      "type": "heracles:item",
+      "title": "製作熔煉魔源鏈 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:volcanic_sourcelink",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:volcanic_sourcelink",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "source_jar": {
+      "type": "heracles:item",
+      "title": "製作魔源罐 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:source_jar",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:source_jar",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "魔源擴建自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_agronomic": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:agronomic_sourcelink",
+            "count": 1
+          }
+        },
+        "opt_gem_block": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:source_gem_block",
+            "count": 2
+          }
+        },
+        "opt_jars": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:source_jar",
+            "count": 2
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "魔源鏈與魔源罐",
+    "subtitle": {
+      "text": "建立魔源採集與儲存網路，驅動所有魔藝設備。"
+    },
+    "description": [
+      "魔藝中的機器與合成多半需要消耗「魔源」（Source），並儲存在「魔源罐」裡。",
+      "",
+      "「熔煉魔源鏈」會燃燒煤炭、木頭與至高木原木來產出大量魔源（副產物還能把附近石頭變成岩漿！）；若偏好田園風，也可以在獎勵中挑選「農業源鏈」，透過農作物生長自動產能。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ars_nouveau:source_jar",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          -96,
+          104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

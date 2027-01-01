@@ -1,0 +1,108 @@
+{
+  "dependencies": [
+    "ch5andesite"
+  ],
+  "tasks": {
+    "small": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:water_wheel",
+          "count": 1
+        }
+      },
+      "item": "create:water_wheel",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "製作水車"
+    },
+    "large": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:large_water_wheel",
+          "count": 1
+        }
+      },
+      "item": "create:large_water_wheel",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "製作大型水車"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "水力工坊補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_belt": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:belt_connector",
+            "count": 8
+          },
+          "title": "輸送帶 ×8"
+        },
+        "opt_kelp": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:dried_kelp",
+            "count": 24
+          },
+          "title": "海帶乾 ×24"
+        },
+        "opt_tea": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:builders_tea",
+            "count": 4
+          },
+          "title": "建築工人茶 ×4"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "穩定動能：大小水車",
+    "subtitle": {
+      "text": "讓永不止息的水流推動你的工坊。"
+    },
+    "description": [
+      "建造水車與大型水車，為工坊提供 24 小時穩定運轉的旋轉應力。",
+      "",
+      "讓水流順著葉片方向包覆側面即可最大化輸出；大型水車轉速較慢但應力強勁，搭配大齒輪帶動小齒輪就能輕鬆拉高轉速。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:large_water_wheel",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/gears.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          -288,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

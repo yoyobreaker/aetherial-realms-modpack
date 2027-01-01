@@ -1,0 +1,106 @@
+{
+  "dependencies": [
+    "ch6dungeonsarise"
+  ],
+  "tasks": {
+    "kill_um": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗烏姆武希（太陽鳥）",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "mowziesmobs:sol_visage",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "mowziesmobs:umvuthi"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 7
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "烈陽戰利補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:gold_ingot",
+            "count": 16
+          },
+          "title": "金錠 ×16"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 4
+          },
+          "title": "金蘋果 ×4"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 14
+          },
+          "title": "附魔之瓶 ×14"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6umvuthi @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "烈陽之鳥：烏姆武希",
+    "subtitle": "造訪莽原太陽祭壇，對決太陽鳥酋長。",
+    "description": [
+      "烏姆武希（Umvuthi, the Sunbird）統治著熱帶莽原的【烏姆武薩那聖林（Umvuthana Grove）】。",
+      "",
+      "• 牠會召喚戴面具的族人護衛，並釋放炙熱的太陽射線與烈焰爆炸。",
+      "• 若配戴面具靠近可和平交易換取【太陽的祝福（Receive Sun's Blessing）】，但本任務挑戰的是正面擊敗這位太陽鳥領袖並奪取【日炎面具（Sol Visage）】！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "mowziesmobs:sol_visage",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/pentagons.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          -64,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

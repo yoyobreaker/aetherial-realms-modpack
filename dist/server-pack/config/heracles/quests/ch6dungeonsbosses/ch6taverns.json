@@ -1,0 +1,105 @@
+{
+  "dependencies": [
+    "ch6dungeoncrawl"
+  ],
+  "tasks": {
+    "tavern": {
+      "type": "heracles:structure",
+      "title": "造訪任意一座冒險者酒館",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:roast_chicken",
+          "count": 1
+        }
+      },
+      "structures": "#nova_structures:taverns"
+    },
+    "illager": {
+      "type": "heracles:structure",
+      "title": "探索任意一座掠奪者據點結構",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:crossbow",
+          "count": 1
+        }
+      },
+      "structures": "#nova_structures:illager_structures"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "酒館休整補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:emerald",
+            "count": 8
+          },
+          "title": "綠寶石 ×8"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:roast_chicken",
+            "count": 4
+          },
+          "title": "烤雞大餐 ×4"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:gold_ingot",
+            "count": 8
+          },
+          "title": "金錠 ×8"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "酒館與荒原秘境",
+    "subtitle": "走訪冒險者酒館，並攻陷掠奪者或荒野前哨。",
+    "description": [
+      "Dungeons & Taverns（命名空間 nova_structures）在主世界、地獄與終界增添了數十座風格獨具的結構。",
+      "",
+      "• 各地生態域會出現溫馨的「冒險者酒館（Tavern）」，內有製圖師交易線索、物資箱與休整據點。",
+      "• 主世界還隱藏著掠奪者莊園（Illager Manor）、秘密藏身處（Illager Hideout）、劇毒巢穴（Toxic Lair）、寒霜堡壘（Lone Citadel）等高難度據點。",
+      "",
+      "造訪任意一座酒館與任意一座掠奪者相關結構即可完成！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:emerald",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          -192,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

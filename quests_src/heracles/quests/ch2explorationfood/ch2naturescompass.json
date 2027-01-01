@@ -1,0 +1,95 @@
+{
+  "dependencies": [
+    "ch2carryharvest"
+  ],
+  "tasks": {
+    "natures": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "naturescompass:naturescompass",
+          "count": 1
+        }
+      },
+      "item": "naturescompass:naturescompass",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有自然羅盤 ×1"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "travel_pack": {
+      "type": "heracles:selectable",
+      "title": "長途跋涉自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_steak": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:steak_and_potatoes",
+            "count": 4
+          }
+        },
+        "opt_apple": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 2
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch2naturescompass @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "自然羅盤：搜尋生態域",
+    "subtitle": "精準定位櫻花林、沙漠或任何你想去的地形。",
+    "description": [
+      "還在盲目跑圖找特定生態域嗎？合成一個自然羅盤（Nature's Compass）吧！",
+      "",
+      "• 合成方式：4 個任意樹苗 + 4 根任意原木 + 1 個羅盤。",
+      "• 手持右鍵開啟搜尋清單，選定目標生態域（如櫻花樹林、紅樹林沼澤、雪原、蘑菇島等）後，畫面就會清楚指引方位與距離。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "naturescompass:naturescompass",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
+    "groups": {
+      "2. 探索準備與農夫料理": {
+        "position": [
+          64,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

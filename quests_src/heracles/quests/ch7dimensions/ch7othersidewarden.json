@@ -1,0 +1,124 @@
+{
+  "dependencies": [
+    "ch7resonariumgear"
+  ],
+  "tasks": {
+    "warden_armor": {
+      "type": "heracles:item",
+      "title": "鍛造伏守者胸甲 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "deeperdarker:warden_chestplate",
+          "count": 1
+        }
+      },
+      "item": "deeperdarker:warden_chestplate",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "soul_elytra": {
+      "type": "heracles:item",
+      "title": "合成靈魂鞘翅 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "deeperdarker:soul_elytra",
+          "count": 1
+        }
+      },
+      "item": "deeperdarker:soul_elytra",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 12
+    },
+    "fireworks": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:firework_rocket",
+        "count": 32
+      }
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "彼端主宰榮耀包",
+      "amount": 1,
+      "rewards": {
+        "netherite": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 2
+          }
+        },
+        "template": {
+          "type": "heracles:item",
+          "item": {
+            "id": "deeperdarker:warden_upgrade_smithing_template",
+            "count": 2
+          }
+        },
+        "gapple": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:enchanted_golden_apple",
+            "count": 1
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch7othersidewarden @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "伏守者武裝與靈魂鞘翅",
+    "subtitle": "登峰造極的幽匿神裝，馳騁於無垠天際。",
+    "description": [
+      "收集伏守者掉落的「伏守者甲殼」、強化迴聲碎片與伏守者鍛造模板，在鍛造台昇華打造「伏守者胸甲」",
+      "（推薦進一步集齊整套伏守者頭盔／胸甲／護腿／靴子，獲得絕佳的深淵探索能力！）。",
+      "",
+      "此外，將來自終界的「鞘翅」與彼端取得的「靈魂結晶」結合，即可鍛造能自帶加速衝刺的夢幻飛行翅膀「靈魂鞘翅」！",
+      "完成此任務將解鎖第 8 章「天境與彼端征服者」里程碑資格。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "deeperdarker:soul_elytra",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+    "groups": {
+      "7. 異界維度遠征": {
+        "position": [
+          128,
+          104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

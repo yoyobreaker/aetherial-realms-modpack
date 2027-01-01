@@ -1,0 +1,119 @@
+{
+  "dependencies": [
+    "ch4arsapprenticebook"
+  ],
+  "tasks": {
+    "robe": {
+      "type": "heracles:item",
+      "title": "取得任意一件魔藝法袍 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:arcanist_robes",
+          "count": 1
+        }
+      },
+      "item": "#ars_nouveau:magic_robe",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "alteration_table": {
+      "type": "heracles:item",
+      "title": "製作改造台 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:alteration_table",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:alteration_table",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "blank_thread": {
+      "type": "heracles:item",
+      "title": "製作空白紋理 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:blank_thread",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:blank_thread",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "紋理織造自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_cap": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:thread_magic_capacity",
+            "count": 1
+          }
+        },
+        "opt_pow": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:thread_spellpower",
+            "count": 1
+          }
+        },
+        "opt_fiber": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:magebloom_fiber",
+            "count": 12
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "魔藝法袍與紋理改造",
+    "subtitle": {
+      "text": "種植魔法花、穿戴魔藝防具，並在改造台鑲嵌紋理。"
+    },
+    "description": [
+      "Ars Nouveau 的法師套裝（奧術師、巫師、戰鬥法師）不僅能自動緩慢回復耐久，還擁有「紋理插槽」！",
+      "",
+      "使用魔法纖維製作空白紋理，再於附魔裝置升級成魔法容量、法術強化、滑翔、星兔／旋葉妖精等專屬紋理，最後放上「改造台」鑲嵌即可生效。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ars_nouveau:arcanist_robes",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          32,
+          104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

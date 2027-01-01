@@ -1,0 +1,103 @@
+{
+  "dependencies": [
+    "ch7aetherbronze"
+  ],
+  "tasks": {
+    "kill_valkyrie_queen": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗女武神女王 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aether:silver_dungeon_key",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "aether:valkyrie_queen"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 9
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "白銀凱旋補給包",
+      "amount": 1,
+      "rewards": {
+        "gravitite": {
+          "type": "heracles:item",
+          "item": {
+            "id": "aether:enchanted_gravitite",
+            "count": 4
+          }
+        },
+        "gapple": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 6
+          }
+        },
+        "bottles": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 20
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch7aethersilver @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "白銀地牢：女武神女王",
+    "subtitle": "征服空中神殿，通過十枚勳章的榮耀試煉。",
+    "description": [
+      "白銀地牢是漂浮於雲海中的宏偉希臘風神殿，殿內駐守著高傲的女武神戰士。",
+      "",
+      "先擊敗殿內的女武神收集 10 枚勝利勳章，再與頂層王座上的「女武神女王 (Valkyrie Queen)」對話開戰！",
+      "戰鬥時留意她的瞬移突襲與雷電球，擊敗她即可獲得白銀地牢鑰匙與珍稀女武神武裝。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aether:silver_dungeon_key",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/pentagons.png",
+    "groups": {
+      "7. 異界維度遠征": {
+        "position": [
+          128,
+          -104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

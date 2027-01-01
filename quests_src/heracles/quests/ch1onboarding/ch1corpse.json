@@ -1,0 +1,74 @@
+{
+  "dependencies": [
+    "ch1teamsync"
+  ],
+  "tasks": {
+    "check_corpse": {
+      "type": "heracles:check",
+      "title": "瞭解 Corpse 屍體保留與拾回機制",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bone",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 1
+    },
+    "bed": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:white_bed",
+        "count": 1
+      }
+    },
+    "bread": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bread",
+        "count": 6
+      }
+    }
+  },
+  "display": {
+    "title": "死亡屍體與裝備找回",
+    "subtitle": "不小心倒下了？別慌，你的戰利品都好好留著。",
+    "description": [
+      "本整合包安裝了 Corpse 模組，讓探索不再因為意外掉落而崩潰：",
+      "",
+      "• 死亡時所有物品都會安全保存在原地生成的屍體（corpse:corpse）中，不會因為五分鐘倒數消失，也不會被岩漿燒光。",
+      "• 可透過預設按鍵 U 開啟死亡紀錄查詢座標（或查看 Xaero 小地圖自動標記的死亡點）。",
+      "• 回到現場對著自己的屍體按右鍵，就能一鍵拿回原本的所有裝備與道具！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bone",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "1. 啟程與多人同樂": {
+        "position": [
+          -64,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

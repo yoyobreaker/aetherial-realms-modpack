@@ -1,0 +1,106 @@
+{
+  "dependencies": [
+    "ch3netheritearsenal",
+    "ch3artutility"
+  ],
+  "tasks": {
+    "netherite_set": {
+      "type": "heracles:advancement",
+      "title": "獲得全套獄髓護甲（成就：用殘骸遮蔽我）",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:netherite_helmet",
+          "count": 1
+        }
+      },
+      "advancements": [
+        "minecraft:nether/netherite_armor"
+      ]
+    },
+    "check_ob": {
+      "type": "heracles:check",
+      "title": "已確認 Overflowing Bars 多層血量與護甲機制",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:netherite_chestplate",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 6
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "鐵壁防護補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 4
+          },
+          "title": "金蘋果 ×4"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_scrap",
+            "count": 2
+          },
+          "title": "獄髓碎片 ×2"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond_block",
+            "count": 1
+          },
+          "title": "鑽石方塊 ×1"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "鐵壁之軀：多層生命與護甲",
+    "subtitle": "湊齊全套獄髓護甲，見證 Overflowing Bars 的視覺突破。",
+    "description": [
+      "本模組包內建 Overflowing Bars，當你的生命值超過 20 點或護甲值突破上限時，狀態列不會塞滿整個螢幕，而是自動以不同顏色疊加顯示第二層、第三層血條與護甲值！",
+      "",
+      "搭配水晶之心（Crystal Heart）、全套獄髓裝備、保護附魔與抗性增益，能讓你在 Cataclysm 史詩 Boss 的連環猛攻下依然站得住腳。",
+      "",
+      "達成原版【用殘骸遮蔽我（全套獄髓盔甲）】進度，並勾選確認了解多層狀態列機制即可完成！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:netherite_chestplate",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "3. 神兵武裝與奇珍飾品": {
+        "position": [
+          128,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "dependencies": [
+    "ch5tomsstart"
+  ],
+  "tasks": {
+    "craft_term": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "toms_storage:crafting_terminal",
+          "count": 1
+        }
+      },
+      "item": "toms_storage:crafting_terminal",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "合成終端"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "連線升級禮包",
+      "amount": 1,
+      "rewards": {
+        "opt_cconn": {
+          "type": "heracles:item",
+          "item": {
+            "id": "toms_storage:inventory_cable_connector",
+            "count": 2
+          },
+          "title": "纜線連接器 ×2"
+        },
+        "opt_diamond": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 4
+          },
+          "title": "鑽石 ×4"
+        },
+        "opt_emerald": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:emerald",
+            "count": 10
+          },
+          "title": "綠寶石 ×10"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "合成終端：一站式造物",
+    "subtitle": {
+      "text": "直接從倉庫拉取材料，配合 JEI 秒速合成。"
+    },
+    "description": [
+      "將儲存終端升級為合成終端（Crafting Terminal），從此再也不用為了做一個活塞跑遍五個箱子。",
+      "",
+      "小技巧：在終端介面點擊 JEI 配方的「+」號，系統會自動把倉庫內的材料補入合成格，大幅節省整理時間！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "toms_storage:crafting_terminal",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          224,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

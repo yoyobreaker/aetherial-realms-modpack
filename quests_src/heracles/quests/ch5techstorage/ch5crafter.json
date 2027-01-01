@@ -1,0 +1,108 @@
+{
+  "dependencies": [
+    "ch5deployer"
+  ],
+  "tasks": {
+    "crafter": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:mechanical_crafter",
+          "count": 1
+        }
+      },
+      "item": "create:mechanical_crafter",
+      "amount": 6,
+      "collection": "AUTOMATIC",
+      "title": "機械合成器 ×6"
+    },
+    "wheel": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:crushing_wheel",
+          "count": 1
+        }
+      },
+      "item": "create:crushing_wheel",
+      "amount": 2,
+      "collection": "AUTOMATIC",
+      "title": "粉碎輪 ×2"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 6
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "重工產線禮包",
+      "amount": 1,
+      "rewards": {
+        "opt_crafter": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:mechanical_crafter",
+            "count": 9
+          },
+          "title": "機械合成器 ×9"
+        },
+        "opt_cover": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:crafter_slot_cover",
+            "count": 16
+          },
+          "title": "合成器蓋板 ×16"
+        },
+        "opt_rsc": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:rotation_speed_controller",
+            "count": 1
+          },
+          "title": "轉速控制器 ×1"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "重型工業：機械合成與粉碎輪",
+    "subtitle": {
+      "text": "解鎖超大規格合成陣列與雙倍礦物粉碎。"
+    },
+    "description": [
+      "先組裝至少 6 台機械合成器熟悉箭頭指向輸出端（用扳手調整方向，空位可用蓋板封閉），接著拼出 21 格陣列打造一對粉碎輪！",
+      "",
+      "讓兩顆粉碎輪相向內轉，即可高效率粉碎原礦產出額外礦粒與副產物，也是後續製作噴射背包大型配方的關鍵設施。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:crushing_wheel",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/gears.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          224,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

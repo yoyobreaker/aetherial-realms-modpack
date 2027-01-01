@@ -1,0 +1,122 @@
+{
+  "dependencies": [
+    "ch5storagebox"
+  ],
+  "tasks": {
+    "tier": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedstorage:basic_tier_upgrade",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedstorage:basic_tier_upgrade",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "基礎階級升級"
+    },
+    "ctrl": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedstorage:controller",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedstorage:controller",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "倉儲控制器"
+    },
+    "link": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedstorage:storage_link",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedstorage:storage_link",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "倉儲連結器"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "中樞擴充禮包",
+      "amount": 1,
+      "rewards": {
+        "opt_goldtier": {
+          "type": "heracles:item",
+          "item": {
+            "id": "sophisticatedstorage:basic_to_gold_tier_upgrade",
+            "count": 1
+          },
+          "title": "基礎升黃金階級升級 ×1"
+        },
+        "opt_tool": {
+          "type": "heracles:item",
+          "item": {
+            "id": "sophisticatedstorage:storage_tool",
+            "count": 1
+          },
+          "title": "倉儲工具 ×1"
+        },
+        "opt_diamond": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 4
+          },
+          "title": "鑽石 ×4"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "倉儲中樞：階級升級與控制器",
+    "subtitle": {
+      "text": "串聯整面倉庫牆，統一進出物資。"
+    },
+    "description": [
+      "製作基礎階級升級（可直接右鍵原地升級原版箱子／木桶）、倉儲控制器（Storage Controller）與倉儲連結器（Storage Link）。",
+      "",
+      "小提示：使用倉儲工具（Storage Tool）將分散的箱子綁定至控制器後，只需連接控制器便能一次管理所有相連容器；搭配倉儲 I/O（Storage I/O）更方便接管漏斗與輸送帶。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedstorage:controller",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          96,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

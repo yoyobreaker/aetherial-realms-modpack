@@ -1,0 +1,122 @@
+{
+  "dependencies": [
+    "ch4arsgear"
+  ],
+  "tasks": {
+    "starbuncle": {
+      "type": "heracles:item",
+      "title": "製作星兔符印 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:starbuncle_charm",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:starbuncle_charm",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "drygmy": {
+      "type": "heracles:item",
+      "title": "製作德萊格米符印 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:drygmy_charm",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:drygmy_charm",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "whirlisprig": {
+      "type": "heracles:item",
+      "title": "製作旋葉妖精符印 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:whirlisprig_charm",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:whirlisprig_charm",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "魔寵工坊自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_wixie": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:wixie_charm",
+            "count": 1
+          }
+        },
+        "opt_wand": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:dominion_wand",
+            "count": 1
+          }
+        },
+        "opt_gem_block": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:source_gem_block",
+            "count": 3
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "魔寵符印與自動採集",
+    "subtitle": {
+      "text": "契約星兔、德萊格米與旋葉妖精，實現魔法自動化。"
+    },
+    "description": [
+      "Ars Nouveau 的可愛魔寵是基地自動化的得力助手：",
+      "• 星兔符印（Starbuncle）：高速搬運物品與採集果實",
+      "• 德萊格米符印（Drygmy）：在圍欄旁溫和蒐集生物戰利品",
+      "• 旋葉妖精符印（Whirlisprig）：無損採收周邊植物與農作物",
+      "",
+      "善用統御魔杖（Dominion Wand）即可綁定儲物箱、花盆與工作站！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ars_nouveau:starbuncle_charm",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          96,
+          104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

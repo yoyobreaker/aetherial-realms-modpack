@@ -769,6 +769,12 @@ chunky start
 ```
 可使用 `chunky progress` 查看進度，完成後再讓朋友進來會順暢許多！
 
+## 內建任務書（Odyssey Quests / Heracles）
+本工具包已內建 `config/heracles/` 完整 8 章繁體中文任務書：
+- 解壓縮至伺服器資料夾後即自動載入，無須額外設定。
+- 多人打王／進維度／里程碑任務內建 **「同步完成進度給 64 格內隊友」** 按鈕，點一下即可讓附近隊友同步解鎖並**各自領取一份完整獎勵**。
+- 跨距離補發或晚加入的朋友，可由管理員輸入：`/heracles complete <任務ID> <玩家名>`（按 Tab 可自動補全任務 ID）。
+
 ## 不想自己架伺服器？
 本整合包客戶端已內建 **e4mc**：房主只要直接開單人世界 → 按 `ESC` → **「對區網開放」**，聊天室就會自動跳出一組公網網址，複製給朋友貼進「多人遊戲 → 直接連線」即可一起玩！
 """
@@ -1034,11 +1040,25 @@ def main() -> int:
     )
     (OVERRIDES_DIR / "config" / "iris.properties").write_text(iris_props, encoding="utf-8")
 
+    quests_src_dir = ROOT / "quests_src" / "heracles"
+    if quests_src_dir.exists():
+        dst_client_quests = OVERRIDES_DIR / "config" / "heracles"
+        shutil.copytree(quests_src_dir, dst_client_quests, dirs_exist_ok=True)
+        q_count = len(list((dst_client_quests / "quests").rglob("*.json"))) if (dst_client_quests / "quests").exists() else 0
+        print(f"  [QUESTS] Bundled {q_count} quest JSONs into overrides/config/heracles/")
+    else:
+        print("  [QUESTS] No quests_src/heracles found yet (Wave 0 build).")
+
     quick_readme = f"""{spec['name']} v{spec['version']} — 快速安裝與遊玩指南
 ================================================
 Minecraft 版本：{mc_ver}
 NeoForge 版本：{nf_ver}
 建議分配記憶體：6 GB ~ 8 GB（Modrinth App / Prism Launcher 設定內調整）
+
+【任務書（Odyssey Quests / Heracles）】
+開局按快捷鍵（預設 O / ~，或合成／領取任務書物品）即可開啟 8 大章節繁體中文任務書！
+- 多人打王／進維度／里程碑任務內建「同步完成進度給 64 格內隊友」按鈕，點一下即可讓附近隊友同步解鎖並各自領取完整一份獎勵。
+- 跨距離補發指令（管理員）：/heracles complete <任務ID> <玩家名>
 
 【光影開關】
 已預裝 Complementary Reimagined 與 Complementary Unbound 光影（預設關閉）。
@@ -1046,12 +1066,14 @@ NeoForge 版本：{nf_ver}
 
 【多人連線】
 1. 免架服（e4mc）：房主進單人世界 → ESC → 對區網開放 → 複製聊天室出現的公網網址給朋友「直接連線」。
-2. 獨立伺服器：請使用隨附的 AetherialRealms-{spec['version']}-ServerPack-Tools.zip 一鍵下載伺服端模組。
+2. 獨立伺服器：請使用隨附的 AetherialRealms-{spec['version']}-ServerPack-Tools.zip 一鍵下載伺服端模組（已內建任務書 config/heracles/）。
 
 【常用快捷鍵】
 - B：開啟精妙背包（裝備在飾品欄後）
 - M：開啟全螢幕世界地圖
 - V：設定 Simple Voice Chat 距離語音
+- 滑鼠中鍵：Ping Wheel 3D 標記位置／敵人／寶箱
+- Z（背包有望遠鏡時）：Spyglass Improvements 快速望遠縮放
 - Shift + 右鍵（空手）：Carry On 搬運箱子/生物
 - K：快速開關光影
 """
@@ -1103,6 +1125,8 @@ NeoForge 版本：{nf_ver}
 
     server_dir = DIST_DIR / "server-pack"
     write_server_scripts(server_dir, spec, server_mods)
+    if quests_src_dir.exists():
+        shutil.copytree(quests_src_dir, server_dir / "config" / "heracles", dirs_exist_ok=True)
 
     server_zip_path = DIST_DIR / f"{spec['slug']}-{spec['version']}-ServerPack-Tools.zip"
     with zipfile.ZipFile(server_zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:

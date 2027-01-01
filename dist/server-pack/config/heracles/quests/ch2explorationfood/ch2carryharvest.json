@@ -1,0 +1,87 @@
+{
+  "dependencies": [
+    "ch2fallingtree"
+  ],
+  "tasks": {
+    "check_carry": {
+      "type": "heracles:check",
+      "title": "瞭解搬運 (Shift+右鍵) 與右鍵採收",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:iron_hoe",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 2
+    },
+    "seed_pack": {
+      "type": "heracles:selectable",
+      "title": "田園種子自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_wheat": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:wheat_seeds",
+            "count": 16
+          }
+        },
+        "opt_tomato": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:tomato_seeds",
+            "count": 8
+          }
+        },
+        "opt_cabbage": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:cabbage_seeds",
+            "count": 8
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "搬運神器與右鍵採收",
+    "subtitle": "空手 Shift+右鍵直接搬箱子與動物，種田右鍵即收。",
+    "description": [
+      "蓋基地與當農夫必學的兩項神技：",
+      "",
+      "• Carry On（搬運）：空手狀態下按住 Shift + 右鍵，即可整座抱起箱子（內容物會一起帶著走！）、熔爐、甚至牛羊與豬等動物，輕鬆搬家佈置農場。",
+      "• RightClickHarvest（右鍵採收）：對成熟的農作物直接按右鍵，就會自動收割並原地補種，維持農田整齊超療癒！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:iron_hoe",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "2. 探索準備與農夫料理": {
+        "position": [
+          0,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

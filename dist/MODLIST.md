@@ -1,10 +1,10 @@
-# Aetherial Realms v1.0.0 模組清單
+# Aetherial Realms v1.1.0 模組清單
 
 - **Minecraft**：`1.21.1`
 - **NeoForge**：`21.1.269`
-- **精選核心模組**：69 個
-- **自動解析相依前置模組**：23 個
-- **模組總數（含前置）**：**92 個**
+- **精選核心模組**：84 個
+- **自動解析相依前置模組**：25 個
+- **模組總數（含前置）**：**109 個**
 - **內建光影包**：2 組（預設關閉，遊戲內按 `K` 鍵切換）
 
 ## 效能優化與光影（15）
@@ -27,7 +27,7 @@
 | [Chunky](https://modrinth.com/mod/chunky) | `1.4.23` | 雙端 | 區塊預生成工具（開服強烈推薦） |
 | [spark](https://modrinth.com/mod/spark) | `1.10.124-neoforge` | 雙端 | FPS / TPS 效能分析診斷工具 |
 
-## 多人連線與合作（7）
+## 多人連線與合作（10）
 
 | 模組 | 版本 | 端點 | 說明 |
 | :--- | :--- | :---: | :--- |
@@ -38,6 +38,9 @@
 | [Waystones](https://modrinth.com/mod/waystones) | `21.1.48+neoforge-1.21.1` | 雙端 | 傳送石碑與傳送卷軸，方便多人會合 |
 | [Corpse](https://modrinth.com/mod/corpse) | `neoforge-1.21.1-1.1.22` | 雙端 | 死亡後產生屍體保存全部物品與座標 |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | `0.15.9` | 僅客戶端 | 聊天欄顯示玩家頭像 |
+| [Odyssey Quests](https://modrinth.com/mod/odyssey-quests) | `2.0.3` | 雙端 | Odyssey Quests (Heracles) 樹狀任務書，內建 8 章繁體中文任務與隊友 64 格同步按鈕 |
+| [Ping Wheel](https://modrinth.com/mod/ping-wheel) | `1.13.1` | 雙端 | 滑鼠中鍵 3D 標記敵人、寶箱與集合位置（多人探險神物） |
+| [NetherPortalFix](https://modrinth.com/mod/netherportalfix) | `21.1.1+neoforge-1.21.1` | 雙端 | 修正多人來回地獄傳送門出口錯亂問題 |
 
 ## 世界探索與地牢結構（10）
 
@@ -86,7 +89,7 @@
 | [Sophisticated Storage](https://modrinth.com/mod/sophisticated-storage) | `1.21.1-1.6.33.2311` | 雙端 | 精妙儲存：高容量可升級儲物箱與木桶 |
 | [Tom's Simple Storage Mod](https://modrinth.com/mod/toms-storage) | `1.21-2.4.2` | 雙端 | Tom 簡易倉儲：無須複雜電力的跨箱檢索系統 |
 
-## 美食探索與便利功能（20）
+## 美食探索與便利功能（32）
 
 | 模組 | 版本 | 端點 | 說明 |
 | :--- | :--- | :---: | :--- |
@@ -110,8 +113,20 @@
 | [FallingTree](https://modrinth.com/mod/fallingtree) | `1.21.1-1.21.1.11` | 雙端 | 蹲下或揮斧快速砍倒整棵樹 |
 | [RightClickHarvest](https://modrinth.com/mod/rightclickharvest) | `4.7.2+1.21.1` | 雙端 | 右鍵收割並自動補種作物 |
 | [Leaves Be Gone](https://modrinth.com/mod/leaves-be-gone) | `v21.1.1-1.21.1-NeoForge` | 雙端 | 樹幹砍完後樹葉加速自然掉落 |
+| [Overflowing Bars](https://modrinth.com/mod/overflowing-bars) | `v21.1.1-1.21.1-NeoForge` | 僅客戶端 | 多層彩色血量、護甲與韌性條（Boss 戰超清晰） |
+| [Easy Anvils](https://modrinth.com/mod/easy-anvils) | `v21.1.0-1.21.1-NeoForge` | 雙端 | 解除鐵砧「過於昂貴」上限並保留物品 |
+| [Easy Magic](https://modrinth.com/mod/easy-magic) | `v21.1.4-1.21.1-NeoForge` | 雙端 | 附魔台可重新洗附魔並保留物品與青金石 |
+| [Visual Workbench](https://modrinth.com/mod/visual-workbench) | `21.1.2` | 雙端 | 工作台關閉不掉物品並顯示 3D 擺放 |
+| [Trading Post](https://modrinth.com/mod/trading-post) | `v21.1.1-1.21.1-NeoForge` | 雙端 | 交易站：一個介面直接交易附近所有村民 |
+| [Shulker Box Tooltip](https://modrinth.com/mod/shulkerboxtooltip) | `5.1.9+1.21.1-neoforge` | 雙端 | 滑鼠移到界伏盒或容器上即可預覽內容 |
+| [Inventory Essentials](https://modrinth.com/mod/inventory-essentials) | `21.1.20+neoforge-1.21.1` | 雙端 | Shift 滾輪／空白鍵等快速搬運物品操作 |
+| [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | `neoforge-1.21.1-2.2.5` | 僅客戶端 | 一鍵自動整理背包與箱子、自動補齊物品 |
+| [XP Tome](https://modrinth.com/mod/xp-tome) | `v2.4` | 雙端 | 經驗存儲書：打王前把等級存起來不怕掉 |
+| [Spyglass Improvements](https://modrinth.com/mod/spyglass-improvements) | `1.5.7+mc1.21+neoforge` | 僅客戶端 | 背包有望遠鏡時按 Z 隨時望遠縮放 |
+| [Just Enough Professions (JEP)](https://modrinth.com/mod/just-enough-professions-jep) | `4.0.5` | 僅客戶端 | JEI 顯示村民職業與對應工作方塊 |
+| [BetterF3](https://modrinth.com/mod/betterf3) | `11.0.3` | 僅客戶端 | 更清爽易讀的彩色 F3 座標與效能資訊 |
 
-## 自動解析前置函式庫（23）
+## 自動解析前置函式庫（25）
 
 | 模組 | 版本 | 端點 | 來源 |
 | :--- | :--- | :---: | :--- |
@@ -127,6 +142,7 @@
 | [Iron's Lib](https://modrinth.com/mod/irons-lib) | `1.21.1-2.5.1` | 雙端 | 相依自 Iron's Spells 'n Spellbooks |
 | [JamLib](https://modrinth.com/mod/jamlib) | `1.3.6+1.21.1` | 雙端 | 相依自 RightClickHarvest |
 | [Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge) | `5.14.0` | 雙端 | 相依自 Create Jetpack |
+| [libIPN](https://modrinth.com/mod/libipn) | `neoforge-1.21.1-6.6.3` | 僅客戶端 | 相依自 Inventory Profiles Next |
 | [Lionfish-API](https://modrinth.com/mod/lionfish-api) | `3.1` | 雙端 | 相依自 L_Ender's Cataclysm |
 | [Lithostitched](https://modrinth.com/mod/lithostitched) | `1.8.1-neoforge-21.1` | 雙端 | 相依自 Terralith |
 | [MezzConfig](https://modrinth.com/mod/mezzconfig) | `0.7.6` | 雙端 | 相依自 Just Enough Items (JEI) |
@@ -134,6 +150,7 @@
 | [playerAnimator](https://modrinth.com/mod/playeranimator) | `2.0.4+1.21.1-forge` | 雙端 | 相依自 Better Combat |
 | [Prickle](https://modrinth.com/mod/prickle) | `21.1.11` | 僅客戶端 | 相依自 Enchantment Descriptions |
 | [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | `21.1.66` | 雙端 | 相依自 Mutant Monsters |
+| [Resourceful Lib](https://modrinth.com/mod/resourceful-lib) | `3.0.12` | 雙端 | 相依自 Odyssey Quests |
 | [Searchables](https://modrinth.com/mod/searchables) | `1.0.2` | 僅客戶端 | 相依自 Controlling |
 | [Simply Tooltips](https://modrinth.com/mod/simply-tooltips) | `0.1.5` | 雙端 | 相依自 Simply Swords |
 | [Sophisticated Core](https://modrinth.com/mod/sophisticated-core) | `1.21.1-1.5.56.2579` | 雙端 | 相依自 Sophisticated Backpacks |

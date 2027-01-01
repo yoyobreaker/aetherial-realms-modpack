@@ -1,0 +1,107 @@
+{
+  "dependencies": [
+    "ch6aquamirae"
+  ],
+  "tasks": {
+    "kill": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗咒翼靈骸 (Maledictus)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "cataclysm:cursed_eye",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "cataclysm:maledictus"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 11
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "咒靈凱旋補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "cataclysm:cursium_ingot",
+            "count": 1
+          },
+          "title": "咒靈錠 ×1"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 1
+          },
+          "title": "獄髓錠 ×1"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:enchanted_golden_apple",
+            "count": 1
+          },
+          "title": "附魔金蘋果 ×1"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6maledictus @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "災變：咒翼靈骸",
+    "subtitle": "闖入苦寒監牢，破除幽冥騎士的詛咒連斬。",
+    "description": [
+      "【定位方式】：使用【詛咒之眼（Eye of Curse）】尋找冰原中的【苦寒監牢（Frosted Prison）】。",
+      "",
+      "【戰鬥重點】：",
+      "• 咒翼靈骸（Maledictus）擅長長戟衝刺、弓箭連射、靈魂旋風與飛躍重擊，節奏緊湊且極具壓迫感！",
+      "• 掉落重點：【咒靈錠（Cursium Ingot）】與咒靈裝備模板，可打造【咒靈護甲】、【裂魂咒戟】與【殲滅靈鎚】。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "cataclysm:soul_render",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          128,
+          156
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

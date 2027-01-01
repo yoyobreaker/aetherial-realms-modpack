@@ -1,0 +1,103 @@
+{
+  "dependencies": [],
+  "tasks": {
+    "notebook": {
+      "type": "heracles:item",
+      "title": "取得破舊法典 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:worn_notebook",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:worn_notebook",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "sourceberry": {
+      "type": "heracles:item",
+      "title": "採集魔源莓 ×4",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:sourceberry_bush",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:sourceberry_bush",
+      "amount": 4,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "魔藝入門補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_pie": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:source_berry_pie",
+            "count": 6
+          }
+        },
+        "opt_bush": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:sourceberry_bush",
+            "count": 8
+          }
+        },
+        "opt_book": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:book",
+            "count": 4
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "魔藝啟蒙：法典與魔源莓",
+    "subtitle": {
+      "text": "取得破舊法典與魔源莓，開啟自由編織法術之旅。"
+    },
+    "description": [
+      "Ars Nouveau（魔藝）最大的魅力在於將「形態＋效果＋增益」符文自由排列組合，創造只屬於你的原創法術！",
+      "",
+      "翻閱「破舊法典」即可檢視所有儀式、魔源鏈與符文教學；在主世界採集紫色「魔源莓」種下，就能穩定量產魔法食材與魔源原料。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ars_nouveau:worn_notebook",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          -224,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

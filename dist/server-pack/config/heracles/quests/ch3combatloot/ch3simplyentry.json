@@ -1,0 +1,97 @@
+{
+  "dependencies": [
+    "ch3ironkit"
+  ],
+  "tasks": {
+    "any_iron_ss": {
+      "type": "heracles:item",
+      "item": "#simplyswords:iron_gear",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有任意一把鐵製 Simply Swords 武器",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "simplyswords:iron_longsword",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "兵器工匠補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 10
+          },
+          "title": "鐵錠 ×10"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:gold_ingot",
+            "count": 6
+          },
+          "title": "金錠 ×6"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 6
+          },
+          "title": "附魔之瓶 ×6"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "簡易神兵入門",
+    "subtitle": "鍛造第一把 Simply Swords 鐵製武器。",
+    "description": [
+      "Simply Swords 擴充了十多種風格各異的冷兵器，每種武器都與 Better Combat 深度連動。",
+      "",
+      "推薦起手武器：",
+      "• 長劍（Longsword）：平衡的攻擊距離與揮速，適合正面對決。",
+      "• 雙刃劍（Twinblade）：華麗的雙手旋轉連擊，手感極佳。",
+      "• 彎刀（Cutlass）：輕快俐落的單手武器，非常適合搭配盾牌或雙持。",
+      "",
+      "只要獲得任意一把鐵製 Simply Swords 武器即可完成任務（可使用 JEI 查詢合成表）。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simplyswords:iron_longsword",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "groups": {
+      "3. 神兵武裝與奇珍飾品": {
+        "position": [
+          -128,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

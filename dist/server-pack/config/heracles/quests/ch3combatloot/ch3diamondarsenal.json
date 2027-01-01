@@ -1,0 +1,107 @@
+{
+  "dependencies": [
+    "ch3heavyweapons",
+    "ch3agileweapons"
+  ],
+  "tasks": {
+    "d_weapon": {
+      "type": "heracles:item",
+      "item": "#simplyswords:diamond_gear",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有任意一把鑽石 Simply Swords 武器",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "simplyswords:diamond_longsword",
+          "count": 1
+        }
+      }
+    },
+    "d_chest": {
+      "type": "heracles:item",
+      "item": "minecraft:diamond_chestplate",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有鑽石胸甲",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:diamond_chestplate",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "鑽石強化補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 4
+          },
+          "title": "鑽石 ×4"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:lapis_lazuli",
+            "count": 24
+          },
+          "title": "青金石 ×24"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 10
+          },
+          "title": "附魔之瓶 ×10"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "鑽石武裝躍升",
+    "subtitle": "升級至鑽石胸甲與鑽石階級神兵。",
+    "description": [
+      "當你熟悉各種武器節奏並收集足夠鑽石後，就可以打造主力鑽石武裝。",
+      "",
+      "推薦趁此階段準備附魔台與書櫃，為武器加上鋒利／耐久，為護甲加上保護，大幅降低探索地牢的風險。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simplyswords:diamond_longsword",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "groups": {
+      "3. 神兵武裝與奇珍飾品": {
+        "position": [
+          0,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

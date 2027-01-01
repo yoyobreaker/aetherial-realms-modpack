@@ -1,0 +1,101 @@
+{
+  "dependencies": [],
+  "tasks": {
+    "bd": {
+      "type": "heracles:structure",
+      "title": "探索一座 Better Dungeons 強化地牢",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bone",
+          "count": 1
+        }
+      },
+      "structures": "#betterdungeons:better_dungeons"
+    },
+    "bm": {
+      "type": "heracles:structure",
+      "title": "探索一座 Better Mineshafts 廢棄礦坑",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:iron_axe",
+          "count": 1
+        }
+      },
+      "structures": "#bettermineshafts:better_mineshafts"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "地底探險補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:torch",
+            "count": 48
+          },
+          "title": "火把 ×48"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 10
+          },
+          "title": "鐵錠 ×10"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:beef_stew",
+            "count": 4
+          },
+          "title": "牛肉燉湯 ×4"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "地底試煉：地牢與廢礦",
+    "subtitle": "探索強化版地下地牢與廢棄礦坑。",
+    "description": [
+      "在 YUNG's Better Dungeons 與 Better Mineshafts 的翻新下，地底不再只有單調的方盒刷怪籠！",
+      "",
+      "你會遇見多層結構的骷髏地牢、殭屍地牢、蜘蛛洞穴，以及隨著生態域改變風格的巨大廢棄礦坑。",
+      "裡面不僅有豐富礦物與戰利品寶箱，也是尋找奇珍飾品與 Simply Swords 獨特武器的好去處！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:lantern",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          -256,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

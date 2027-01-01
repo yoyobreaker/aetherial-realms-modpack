@@ -1,0 +1,99 @@
+{
+  "dependencies": [
+    "ch7netherportal"
+  ],
+  "tasks": {
+    "enter_aether": {
+      "type": "heracles:changed_dimension",
+      "title": "進入天境 (aether:the_aether)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aether:aether_portal_frame",
+          "count": 1
+        }
+      },
+      "to": "aether:the_aether"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "天境初航補給包",
+      "amount": 1,
+      "rewards": {
+        "parachute": {
+          "type": "heracles:item",
+          "item": {
+            "id": "aether:cold_parachute",
+            "count": 1
+          }
+        },
+        "berries": {
+          "type": "heracles:item",
+          "item": {
+            "id": "aether:blue_berry",
+            "count": 16
+          }
+        },
+        "torches": {
+          "type": "heracles:item",
+          "item": {
+            "id": "aether:ambrosium_torch",
+            "count": 32
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch7aetherportal @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "啟程：天境之門",
+    "subtitle": "以螢光石與水桶打開通往雲端浮島的天境。",
+    "description": [
+      "使用在地獄取得的「螢光石」搭成 4×5 傳送門框（與地獄門相同尺寸），再用「水桶」倒入門框內點燃！",
+      "",
+      "踏入天境 (aether:the_aether) 時記得留意腳下邊緣，建議隨身攜帶降落傘或水桶防止墜落虛空。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aether:aether_portal_frame",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
+    "groups": {
+      "7. 異界維度遠征": {
+        "position": [
+          -128,
+          -104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

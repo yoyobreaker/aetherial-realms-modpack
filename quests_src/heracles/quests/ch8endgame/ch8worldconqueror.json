@@ -1,0 +1,149 @@
+{
+  "dependencies": [
+    "ch8reliccollector",
+    "ch8teamunity"
+  ],
+  "tasks": {
+    "claim_glory": {
+      "type": "heracles:check",
+      "title": "領取「世界征服者」終極榮耀！",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:nether_star",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 30
+    },
+    "fireworks": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:firework_rocket",
+        "count": 64
+      }
+    },
+    "gapples": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:enchanted_golden_apple",
+        "count": 3
+      }
+    },
+    "luxury_keepsakes": {
+      "type": "heracles:selectable",
+      "title": "奢華紀念寶物 (任選 2 項)",
+      "amount": 2,
+      "rewards": {
+        "netherite_block": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_block",
+            "count": 1
+          }
+        },
+        "diamond_blocks": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond_block",
+            "count": 6
+          }
+        },
+        "beacon": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:beacon",
+            "count": 1
+          }
+        },
+        "emerald_blocks": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:emerald_block",
+            "count": 12
+          }
+        }
+      }
+    },
+    "relic_keepsake": {
+      "type": "heracles:selectable",
+      "title": "傳奇鎮館之寶 (任選 1 項)",
+      "amount": 1,
+      "rewards": {
+        "dragon_head": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:dragon_head",
+            "count": 1
+          }
+        },
+        "nether_stars": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:nether_star",
+            "count": 2
+          }
+        },
+        "conduit": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:conduit",
+            "count": 1
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch8worldconqueror @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "Aetherial Realms 世界征服者",
+    "subtitle": "恭喜全破整合包！收下屬於傳奇的榮耀禮盒。",
+    "description": [
+      "你與你的團隊已經走遍了主世界、地獄、終界、天境與彼端，征服了無數地牢、魔法、機械與遠古史詩 Boss！",
+      "",
+      "這份終極榮耀禮盒獻給每一位 Aetherial Realms 的傳奇冒險者：",
+      "感謝你們一起創造的回憶——別忘了自由建築、挑戰更高難度或開啟下一場冒險！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:nether_star",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+    "groups": {
+      "8. 終局榮耀：世界征服者": {
+        "position": [
+          128,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

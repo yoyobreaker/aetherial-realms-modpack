@@ -1,0 +1,117 @@
+{
+  "dependencies": [
+    "ch4ironsanvil"
+  ],
+  "tasks": {
+    "gold_book": {
+      "type": "heracles:item",
+      "title": "製作學徒法術書 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:gold_spell_book",
+          "count": 1
+        }
+      },
+      "item": "irons_spellbooks:gold_spell_book",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "diamond_book": {
+      "type": "heracles:item",
+      "title": "製作附魔法術書 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:diamond_spell_book",
+          "count": 1
+        }
+      },
+      "item": "irons_spellbooks:diamond_spell_book",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 6
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "大魔導士進階禮",
+      "amount": 1,
+      "rewards": {
+        "opt_diamond": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 4
+          }
+        },
+        "opt_rare_ink": {
+          "type": "heracles:item",
+          "item": {
+            "id": "irons_spellbooks:rare_ink",
+            "count": 3
+          }
+        },
+        "opt_arcane_ingot": {
+          "type": "heracles:item",
+          "item": {
+            "id": "irons_spellbooks:arcane_ingot",
+            "count": 6
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch4ironsmidbook @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "學徒與附魔法典",
+    "subtitle": {
+      "text": "升級金製與鑽石法術書，大幅擴充法術容量。"
+    },
+    "description": [
+      "隨著戰鬥愈發艱難，你會需要更多的法術欄位與更高的法術容量。",
+      "",
+      "製作「學徒法術書（金製）」與「附魔法術書（鑽石製）」，準備同時攜帶控場、護盾、治療與範圍轟炸法術。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "irons_spellbooks:diamond_spell_book",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          96,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

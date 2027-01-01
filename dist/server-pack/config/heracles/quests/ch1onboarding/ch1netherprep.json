@@ -1,0 +1,119 @@
+{
+  "dependencies": [
+    "ch1tradingpost",
+    "ch1qolshaders",
+    "ch1easyanvils"
+  ],
+  "tasks": {
+    "obsidian": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:obsidian",
+          "count": 1
+        }
+      },
+      "item": "minecraft:obsidian",
+      "amount": 10,
+      "collection": "AUTOMATIC",
+      "title": "擁有黑曜石 ×10"
+    },
+    "flint_steel": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:flint_and_steel",
+          "count": 1
+        }
+      },
+      "item": "minecraft:flint_and_steel",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有打火石 ×1"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 6
+    },
+    "nether_pack": {
+      "type": "heracles:selectable",
+      "title": "地獄遠征自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_gold": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:gold_ingot",
+            "count": 12
+          }
+        },
+        "opt_apple": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 3
+          }
+        },
+        "opt_diamond": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 3
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch1netherprep @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "整備前往地獄",
+    "subtitle": "備齊黑曜石與打火石，點燃通往烈焰地獄的傳送門。",
+    "description": [
+      "第一章終極里程碑！收集至少 10 顆黑曜石與 1 把打火石，準備好進軍地獄（minecraft:the_nether）。",
+      "",
+      "• NetherPortalFix 已為多人連線修好地獄門配對問題：以後從哪座主世界傳送門進去，回來就會準確從同一座出來，不會再莫名傳送到隊友幾百格外的傳送門！",
+      "• 出發前建議準備一件金裝防豬布林敵對，並帶上足夠食物與方塊。",
+      "• 完成後領獎將自動同步 64 格內隊友進度！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:obsidian",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+    "groups": {
+      "1. 啟程與多人同樂": {
+        "position": [
+          192,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

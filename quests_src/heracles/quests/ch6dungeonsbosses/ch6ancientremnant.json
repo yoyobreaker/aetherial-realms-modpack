@@ -1,0 +1,108 @@
+{
+  "dependencies": [
+    "ch6stronghold"
+  ],
+  "tasks": {
+    "kill": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗遠古遺骸",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "cataclysm:desert_eye",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "cataclysm:ancient_remnant"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 10
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "黃沙凱旋補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "cataclysm:ancient_metal_ingot",
+            "count": 4
+          },
+          "title": "遠古金屬錠 ×4"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 1
+          },
+          "title": "獄髓錠 ×1"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:enchanted_golden_apple",
+            "count": 1
+          },
+          "title": "附魔金蘋果 ×1"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6ancientremnant @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "災變：遠古遺骸",
+    "subtitle": "深入詛咒金字塔，平息黃沙中的史前暴龍霸主。",
+    "description": [
+      "【定位方式】：使用【沙漠之眼（Eye of Desert）】尋找沙漠中的【詛咒金字塔（Cursed Pyramid）】。",
+      "【召喚方式】：使用【沙漠項鍊（Necklace of the Desert）】喚醒沉睡的遠古遺骸。",
+      "",
+      "【戰鬥重點】：",
+      "• 遺骸會召喚沙龍捲、連續啃咬並震裂地板；記得攜帶足量回復藥水並靈活閃避龍捲風！",
+      "• 掉落重點：【遺骸頭骨】、【沙龍捲瓶】與大量遠古金屬素材。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "cataclysm:remnant_skull",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          128,
+          -104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

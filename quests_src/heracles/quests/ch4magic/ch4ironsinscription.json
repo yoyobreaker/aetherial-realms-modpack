@@ -1,0 +1,91 @@
+{
+  "dependencies": [
+    "ch4ironsscrollforge"
+  ],
+  "tasks": {
+    "inscription_table": {
+      "type": "heracles:item",
+      "title": "製作法術抄寫台 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:inscription_table",
+          "count": 1
+        }
+      },
+      "item": "irons_spellbooks:inscription_table",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "裝訂書材自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_hogskin": {
+          "type": "heracles:item",
+          "item": {
+            "id": "irons_spellbooks:hogskin",
+            "count": 3
+          }
+        },
+        "opt_book": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:book",
+            "count": 6
+          }
+        },
+        "opt_leather": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:leather",
+            "count": 10
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "法術抄寫台",
+    "subtitle": {
+      "text": "將強力的法術捲軸謄錄進專屬法術書。"
+    },
+    "description": [
+      "法術捲軸單獨使用為消耗品，但只要放上「法術抄寫台」，就能把捲軸永久寫入裝備中的法術書，無限次消耗魔力施放！",
+      "",
+      "小提示：也可以在抄寫台內自由拆下或重新排序法術書中的法術，方便針對不同 Boss 調整技能組合。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "irons_spellbooks:inscription_table",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          -96,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

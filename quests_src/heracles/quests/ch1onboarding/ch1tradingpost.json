@@ -1,0 +1,96 @@
+{
+  "dependencies": [
+    "ch1lootr"
+  ],
+  "tasks": {
+    "post": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "tradingpost:trading_post",
+          "count": 1
+        }
+      },
+      "item": "tradingpost:trading_post",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有交易站 ×1"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "trade_pack": {
+      "type": "heracles:selectable",
+      "title": "村莊商貿自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_emerald": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:emerald",
+            "count": 8
+          }
+        },
+        "opt_books": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:book",
+            "count": 6
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch1tradingpost @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "集中交易站",
+    "subtitle": "不用追著村民跑，一個介面就能跟整座村莊交易。",
+    "description": [
+      "Trading Post 是後期村莊與交易所的核心神器！",
+      "",
+      "• 合成超親民：只要 1 綠寶石 + 3 木板 + 2 木棒。",
+      "• 放置後右鍵開啟，即可在單一介面瀏覽並搜尋附近 24 格內所有村民的交易清單（包含附魔書、終界珍珠、食物與裝備）。",
+      "• 再也不必把村民一個個塞進礦車和格子裡痛苦點選啦！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "tradingpost:trading_post",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "1. 啟程與多人同樂": {
+        "position": [
+          128,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

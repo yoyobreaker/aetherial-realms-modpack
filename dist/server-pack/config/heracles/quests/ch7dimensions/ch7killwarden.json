@@ -1,0 +1,117 @@
+{
+  "dependencies": [
+    "ch7netherportal"
+  ],
+  "tasks": {
+    "kill_warden": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗伏守者 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:sculk_catalyst",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "minecraft:warden"
+      },
+      "amount": 1
+    },
+    "heart": {
+      "type": "heracles:item",
+      "title": "取得深淵之心 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "deeperdarker:heart_of_the_deep",
+          "count": 1
+        }
+      },
+      "item": "deeperdarker:heart_of_the_deep",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 9
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "深淵狩獵補給包",
+      "amount": 1,
+      "rewards": {
+        "echo_shard": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:echo_shard",
+            "count": 4
+          }
+        },
+        "totem": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:totem_of_undying",
+            "count": 1
+          }
+        },
+        "gapple": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 6
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch7killwarden @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "深淵試煉：伏守者",
+    "subtitle": "深入遠古城市擊敗盲眼巨獸，奪取深淵之心。",
+    "description": [
+      "前往主世界地底深淵生態域 (minecraft:deep_dark) 尋找遠古城市 (minecraft:ancient_city)。",
+      "",
+      "「伏守者 (Warden)」擁有極高生命值與音波攻擊，建議與隊友拉開距離、利用高台或遠程／高爆發法術分工擊敗它！",
+      "拾取關鍵戰利品「深淵之心 (Heart of the Deep)」，即可打開通往基岩之下的異界大門。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "deeperdarker:heart_of_the_deep",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+    "groups": {
+      "7. 異界維度遠征": {
+        "position": [
+          -128,
+          104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

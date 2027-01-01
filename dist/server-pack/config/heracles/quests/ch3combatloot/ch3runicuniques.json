@@ -1,0 +1,121 @@
+{
+  "dependencies": [
+    "ch3netheritearsenal"
+  ],
+  "tasks": {
+    "runic": {
+      "type": "heracles:item",
+      "item": "#simplyswords:runic_weapons",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有任意一把符文武器",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "simplyswords:runic_katana",
+          "count": 1
+        }
+      }
+    },
+    "unique": {
+      "type": "heracles:item",
+      "item": "#simplyswords:uniques",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有任意一把傳說獨特武器",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "simplyswords:emberblade",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 8
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "傳奇鍛造大禮包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 1
+          },
+          "title": "獄髓錠 ×1"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 4
+          },
+          "title": "金蘋果 ×4"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond_block",
+            "count": 1
+          },
+          "title": "鑽石方塊 ×1"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch3runicuniques @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "符文與傳說神器",
+    "subtitle": "親手鍛造符文武器，並尋獲一把傳說獨特神兵。",
+    "description": [
+      "Simply Swords 的巔峰在於兩大傳奇系統：",
+      "",
+      "1. 符文武器（Runic Weapons）：在鍛造台使用【符文石板（Runic Tablet）】＋【獄髓 Simply Swords 武器】＋【鑽石】即可鍛造！也可合成「符文熔爐（Runic Forge）」進一步探索。",
+      "2. 獨特傳說武器（Uniques）：散落於各大強化地牢、廢棄礦坑、地獄與終界寶箱，部分亦由強敵掉落，如餘燼之刃（Emberblade）、霜降（Frostfall）、雷神之錘（Mjolnir）、星辰之鋒（Star's Edge）、噬魂者（Soulstealer）、守望者大劍（Watcher Claymore）與沉眠巫妖刃（Slumbering Lichblade）。",
+      "",
+      "同時獲得一把符文武器與一把傳說獨特武器，即可向隊友炫耀你的神兵收藏！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simplyswords:emberblade",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/pentagons.png",
+    "groups": {
+      "3. 神兵武裝與奇珍飾品": {
+        "position": [
+          128,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

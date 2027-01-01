@@ -1,0 +1,108 @@
+{
+  "dependencies": [
+    "ch5backpacktiers"
+  ],
+  "tasks": {
+    "diamond": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:diamond_backpack",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedbackpacks:diamond_backpack",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "取得鑽石背包"
+    },
+    "netherite": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:netherite_backpack",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedbackpacks:netherite_backpack",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "取得獄髓背包"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "頂級行囊素材包",
+      "amount": 1,
+      "rewards": {
+        "opt_diamond": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 4
+          },
+          "title": "鑽石 ×4"
+        },
+        "opt_scrap": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_scrap",
+            "count": 2
+          },
+          "title": "獄髓碎片 ×2"
+        },
+        "opt_base": {
+          "type": "heracles:item",
+          "item": {
+            "id": "sophisticatedbackpacks:upgrade_base",
+            "count": 2
+          },
+          "title": "基礎升級模組 ×2"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "終極容量：鑽石與獄髓背包",
+    "subtitle": {
+      "text": "防火耐岩漿的冒險者頂級行動倉庫。"
+    },
+    "description": [
+      "將背包升級為鑽石背包，再於鍛造台搭配獄髓升級鍛造模板與獄髓錠進化為獄髓背包。",
+      "",
+      "獄髓背包不僅提供最寬敞的容量與最多升級槽，掉進岩漿也不會燒毀，是深入地獄與異界遠征的最佳後盾。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:netherite_backpack",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          -160,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

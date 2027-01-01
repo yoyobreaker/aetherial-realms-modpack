@@ -1,0 +1,122 @@
+{
+  "dependencies": [
+    "ch5createinit"
+  ],
+  "tasks": {
+    "alloy": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:andesite_alloy",
+          "count": 1
+        }
+      },
+      "item": "create:andesite_alloy",
+      "amount": 16,
+      "collection": "AUTOMATIC",
+      "title": "安山合金 ×16"
+    },
+    "shaft": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:shaft",
+          "count": 1
+        }
+      },
+      "item": "create:shaft",
+      "amount": 8,
+      "collection": "AUTOMATIC",
+      "title": "傳動桿 ×8"
+    },
+    "cog": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:cogwheel",
+          "count": 1
+        }
+      },
+      "item": "create:cogwheel",
+      "amount": 8,
+      "collection": "AUTOMATIC",
+      "title": "齒輪 ×8"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "傳動擴充包",
+      "amount": 1,
+      "rewards": {
+        "opt_lcog": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:large_cogwheel",
+            "count": 4
+          },
+          "title": "大齒輪 ×4"
+        },
+        "opt_alloy": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:andesite_alloy",
+            "count": 16
+          },
+          "title": "安山合金 ×16"
+        },
+        "opt_zinc": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:zinc_ingot",
+            "count": 12
+          },
+          "title": "鋅錠 ×12"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "安山合金與基礎傳動",
+    "subtitle": {
+      "text": "所有齒輪與機械臂的起點。"
+    },
+    "description": [
+      "用安山岩搭配鐵粒或鋅粒合成安山合金，並製作首批傳動桿與小齒輪。",
+      "",
+      "傳動桿負責直線傳遞旋轉動能；將「大齒輪」與「小齒輪」斜角嚙合時，轉速會直接加倍（相反則減半），是最直覺的變速方式。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:andesite_alloy",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/gears.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          -352,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

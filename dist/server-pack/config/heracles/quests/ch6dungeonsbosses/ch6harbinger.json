@@ -1,0 +1,108 @@
+{
+  "dependencies": [
+    "ch6stronghold"
+  ],
+  "tasks": {
+    "kill": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗先驅者 (The Harbinger)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "cataclysm:mech_eye",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "cataclysm:the_harbinger"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 10
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "機械凱旋補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "cataclysm:witherite_ingot",
+            "count": 1
+          },
+          "title": "凋零合金錠 ×1"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 1
+          },
+          "title": "獄髓錠 ×1"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 24
+          },
+          "title": "附魔之瓶 ×24"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6harbinger @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "災變：機械先驅者",
+    "subtitle": "啟動遠古工廠的終極兵器，化解凋零雷射風暴。",
+    "description": [
+      "【定位方式】：使用【機械之眼（Eye of Mech）】尋找地底的【遠古工廠（Ancient Factory）】。",
+      "【啟動方式】：準備一顆【地獄之星（Nether Star）】右鍵喚醒沉睡中的先驅者！",
+      "",
+      "【戰鬥重點】：",
+      "• 先驅者擅長高速衝撞、追蹤飛彈與毀滅性凋零光束；利用工廠柱體掩護與團隊牽制可大幅提高勝率。",
+      "• 掉落重點：【凋零合金錠（Witherite Ingot）】，可製作凋零突擊砲、碎肉鋸刃與雷射機槍！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "cataclysm:wither_assault_shoulder_weapon",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          128,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

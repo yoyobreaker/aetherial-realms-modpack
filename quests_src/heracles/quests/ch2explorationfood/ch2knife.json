@@ -1,0 +1,103 @@
+{
+  "dependencies": [],
+  "tasks": {
+    "knife": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:flint_knife",
+          "count": 1
+        }
+      },
+      "item": "#farmersdelight:tools/knives",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有任意廚刀 ×1"
+    },
+    "straw": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:straw",
+          "count": 1
+        }
+      },
+      "item": "farmersdelight:straw",
+      "amount": 4,
+      "collection": "AUTOMATIC",
+      "title": "收集稻梗 ×4"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 1
+    },
+    "crop_pack": {
+      "type": "heracles:selectable",
+      "title": "新鮮蔬果自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_rice": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:rice",
+            "count": 8
+          }
+        },
+        "opt_onion": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:onion",
+            "count": 6
+          }
+        },
+        "opt_tomato": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:tomato",
+            "count": 6
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "農夫起步：燧石刀與稻梗",
+    "subtitle": "揮舞廚房小刀收割野草，累積製作材料與作物。",
+    "description": [
+      "歡迎踏入農夫樂事（Farmer's Delight）的美食天地！",
+      "",
+      "• 先製作一把燧石刀（1 燧石 + 1 木棒），或任何農夫樂事刀具。",
+      "• 用刀割除野草、小麥或野生水稻就能取得稻梗（farmersdelight:straw）。",
+      "• 稻梗可以編織成繩索（rope）、帆布（canvas），更能製作有機堆肥進一步轉化為加速作物生長的「沃土（rich_soil）」！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:flint_knife",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hearts.png",
+    "groups": {
+      "2. 探索準備與農夫料理": {
+        "position": [
+          -192,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

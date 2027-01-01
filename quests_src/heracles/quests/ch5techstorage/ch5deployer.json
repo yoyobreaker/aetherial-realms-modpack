@@ -1,0 +1,122 @@
+{
+  "dependencies": [
+    "ch5brass"
+  ],
+  "tasks": {
+    "casing": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:brass_casing",
+          "count": 1
+        }
+      },
+      "item": "create:brass_casing",
+      "amount": 4,
+      "collection": "AUTOMATIC",
+      "title": "黃銅機殼 ×4"
+    },
+    "deployer": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:deployer",
+          "count": 1
+        }
+      },
+      "item": "create:deployer",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "機械手"
+    },
+    "mech": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:precision_mechanism",
+          "count": 1
+        }
+      },
+      "item": "create:precision_mechanism",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "精密構件"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "精密工程禮包",
+      "amount": 1,
+      "rewards": {
+        "opt_mech": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:precision_mechanism",
+            "count": 2
+          },
+          "title": "精密構件 ×2"
+        },
+        "opt_tube": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:electron_tube",
+            "count": 4
+          },
+          "title": "真空管 ×4"
+        },
+        "opt_bfunnel": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:brass_funnel",
+            "count": 4
+          },
+          "title": "黃銅漏斗 ×4"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "精密裝配：黃銅機殼與機械手",
+    "subtitle": {
+      "text": "迎接你的第一條序列組裝生產線。"
+    },
+    "description": [
+      "用黃銅錠右鍵去皮原木取得黃銅機殼，打造機械手（Deployer），並組裝出象徵工業里程碑的精密構件！",
+      "",
+      "序列組裝做法：讓金板沿輸送帶依序經過「裝有齒輪的機械手 → 裝有大齒輪的機械手 → 裝有鐵粒的機械手」，循環 5 次即可完成精密構件（有 80% 成功率，建議一次多放幾片金板）。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:precision_mechanism",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/gears.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          160,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

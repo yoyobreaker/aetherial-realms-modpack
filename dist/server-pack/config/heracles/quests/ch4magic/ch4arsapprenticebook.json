@@ -1,0 +1,117 @@
+{
+  "dependencies": [
+    "ch4arsapparatus"
+  ],
+  "tasks": {
+    "apprentice_book": {
+      "type": "heracles:item",
+      "title": "製作學徒魔法書 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:apprentice_spell_book",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:apprentice_spell_book",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "scribes_table": {
+      "type": "heracles:item",
+      "title": "製作抄寫桌 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:scribes_table",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:scribes_table",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "魔藝學徒加值包",
+      "amount": 1,
+      "rewards": {
+        "opt_ring": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:ring_of_lesser_discount",
+            "count": 1
+          }
+        },
+        "opt_amulet": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:amulet_of_mana_boost",
+            "count": 1
+          }
+        },
+        "opt_exp_gem": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:greater_experience_gem",
+            "count": 8
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch4arsapprenticebook @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "學徒魔法書",
+    "subtitle": {
+      "text": "解鎖二階符文與抄寫桌，打造強效複合魔法。"
+    },
+    "description": [
+      "升級「學徒魔法書（Mage's Spell Book）」後，就能解鎖並使用二階符文（如「範圍 AOE」、「加速」、「強化」、「連鎖」等）！",
+      "",
+      "同步準備一張「抄寫桌」，將你珍藏的法術寫入法術羊皮紙與裝備，也能在桌上直接學習新的符文。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ars_nouveau:apprentice_spell_book",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          32,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

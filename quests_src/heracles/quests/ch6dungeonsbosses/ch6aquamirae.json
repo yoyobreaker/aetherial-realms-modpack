@@ -1,0 +1,122 @@
+{
+  "dependencies": [
+    "ch6mutantterrors"
+  ],
+  "tasks": {
+    "find_maze": {
+      "type": "heracles:advancement",
+      "title": "發現冰之迷宮",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aquamirae:echo_compass",
+          "count": 1
+        }
+      },
+      "advancements": [
+        "aquamirae:adventure/find_ice_maze"
+      ]
+    },
+    "kill_cc": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗柯妮莉雅船長幽靈",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aquamirae:tidepiercer",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "aquamirae:captain_cornelia"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 8
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "死海掠寶補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "aquamirae:pirate_pouch",
+            "count": 2
+          },
+          "title": "海盜袋 ×2"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond_block",
+            "count": 1
+          },
+          "title": "鑽石方塊 ×1"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_scrap",
+            "count": 2
+          },
+          "title": "獄髓碎片 ×2"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6aquamirae @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "冰封船塚：柯妮莉雅船長",
+    "subtitle": "勇闖死海冰迷宮，吹響貝殼號角召喚幽靈船長。",
+    "description": [
+      "在寒冷海洋的冰封深處，隱藏著 Aquamirae 的詭譎領域——【冰之迷宮 / 船隻墳場】！",
+      "",
+      "攻略步驟：",
+      "1. 在冰迷宮探索擱淺海盜船與前哨，尋找【貝殼號角（Shell Horn）】與【海盜袋】物資。",
+      "2. 在冰迷宮水域吹響貝殼號角，召喚極具壓迫感的 Boss【柯妮莉雅船長幽靈（Captain Cornelia）】！",
+      "3. 擊敗後有機會取得船隻墳場迴聲、深淵升級模板與傳奇深海兵刃。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aquamirae:shell_horn",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          -64,
+          156
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

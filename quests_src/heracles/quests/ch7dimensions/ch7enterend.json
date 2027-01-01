@@ -1,0 +1,99 @@
+{
+  "dependencies": [
+    "ch7netherfortress"
+  ],
+  "tasks": {
+    "enter_end": {
+      "type": "heracles:changed_dimension",
+      "title": "進入終界 (minecraft:the_end)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:ender_eye",
+          "count": 1
+        }
+      },
+      "to": "minecraft:the_end"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 6
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "屠龍準備補給包",
+      "amount": 1,
+      "rewards": {
+        "pearls": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:ender_pearl",
+            "count": 16
+          }
+        },
+        "gapple": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 4
+          }
+        },
+        "bottles": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 16
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch7enterend @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "跨入終界裂隙",
+    "subtitle": "追隨終界之眼找到要塞，踏入虛空浮島。",
+    "description": [
+      "用烈焰粉與終界珍珠合成終界之眼，追尋 YUNG's 強化終界要塞 (betterstrongholds:stronghold) 內的傳送門房間。",
+      "",
+      "跨入終界前務必帶齊弓箭、墊高用方塊、水桶、慢落藥水與備用床（或重生點設於傳送門旁）。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:ender_eye",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
+    "groups": {
+      "7. 異界維度遠征": {
+        "position": [
+          -64,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

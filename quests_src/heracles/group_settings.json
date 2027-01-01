@@ -1,0 +1,50 @@
+{
+  "1. 啟程與多人同樂": {
+    "icon": "heracles:quest_book",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "2. 探索準備與農夫料理": {
+    "icon": "farmersdelight:cooking_pot",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "3. 神兵武裝與奇珍飾品": {
+    "icon": "minecraft:netherite_sword",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "4. 雙軌魔法：奧術 × 魔藝": {
+    "icon": "ars_nouveau:archmage_spell_book",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "5. 輕量機械與智慧倉儲": {
+    "icon": "create:precision_mechanism",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "6. 地牢征途與史詩 Boss": {
+    "icon": "cataclysm:the_incinerator",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "7. 異界維度遠征": {
+    "icon": "aether:aether_portal_frame",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "8. 終局榮耀：世界征服者": {
+    "icon": "minecraft:nether_star",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  }
+}

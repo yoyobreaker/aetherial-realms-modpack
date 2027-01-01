@@ -1,0 +1,107 @@
+{
+  "dependencies": [
+    "ch6dungeonsarise"
+  ],
+  "tasks": {
+    "kill_fw": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗鍛鋼盔甲",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "mowziesmobs:wrought_helmet",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "mowziesmobs:ferrous_wroughtnaut"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 6
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "鍛鋼戰利補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 24
+          },
+          "title": "鐵錠 ×24"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 4
+          },
+          "title": "鑽石 ×4"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 3
+          },
+          "title": "金蘋果 ×3"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6wroughtnaut @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "鍛鋼守護者：鍛鋼盔甲",
+    "subtitle": "深入地下密室，尋找背部破綻擊敗鋼鐵騎士。",
+    "description": [
+      "鍛鋼盔甲（Ferrous Wroughtnaut）沉睡於地底深處的【鍛鋼密室（Wrought Chamber）】，全身幾乎刀槍不入。",
+      "",
+      "攻略要點：",
+      "• 正面攻擊只會被金屬鎧甲彈開，你必須引誘牠揮出垂直重劈，趁巨斧卡進地面時繞到身後猛攻背部！",
+      "• 擊敗後必掉極具特色的【千金之斧（Axe of a Thousand Metals）】與【鍛鋼頭盔（Wrought Helm）】。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "mowziesmobs:wrought_axe",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/pentagons.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          -64,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

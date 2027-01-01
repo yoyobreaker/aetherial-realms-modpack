@@ -1,0 +1,98 @@
+{
+  "dependencies": [
+    "ch3simplyentry"
+  ],
+  "tasks": {
+    "light_weapon": {
+      "type": "heracles:item",
+      "item": "#simplyswords:light_weapons",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有任意一把 Simply Swords 輕量武器",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "simplyswords:iron_rapier",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "疾風劍士補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 2
+          },
+          "title": "鑽石 ×2"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:emerald",
+            "count": 6
+          },
+          "title": "綠寶石 ×6"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_carrot",
+            "count": 8
+          },
+          "title": "金胡蘿蔔 ×8"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "輕靈之刃：疾風連斬",
+    "subtitle": "駕馭細劍、十手、戰輪與疾風太刀。",
+    "description": [
+      "偏好靈活走位與高速連段的玩家，絕不能錯過輕量與敏捷型武器！",
+      "",
+      "代表武器類型：",
+      "• 細劍（Rapier）：極快的直線突刺連擊，適合單體爆發。",
+      "• 十手（Sai）：超輕巧短兵，雙持左右連打爽度滿點。",
+      "• 戰輪（Chakram）：獨特環形雙持連斬，兼顧機動與風格。",
+      "• 太刀（Katana）：中型兵器中以瀟灑滑順的拔刀連段著稱。",
+      "",
+      "取得任意一把輕量武器（#simplyswords:light_weapons）即可完成！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simplyswords:iron_rapier",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "groups": {
+      "3. 神兵武裝與奇珍飾品": {
+        "position": [
+          -64,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

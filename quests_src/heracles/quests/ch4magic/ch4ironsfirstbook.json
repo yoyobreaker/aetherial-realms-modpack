@@ -1,0 +1,105 @@
+{
+  "dependencies": [
+    "ch4ironsinscription"
+  ],
+  "tasks": {
+    "copper_book": {
+      "type": "heracles:item",
+      "title": "製作初學者日誌 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:copper_spell_book",
+          "count": 1
+        }
+      },
+      "item": "irons_spellbooks:copper_spell_book",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "iron_book": {
+      "type": "heracles:item",
+      "title": "製作鐵箍書卷 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:iron_spell_book",
+          "count": 1
+        }
+      },
+      "item": "irons_spellbooks:iron_spell_book",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "施法者進階物資",
+      "amount": 1,
+      "rewards": {
+        "opt_arcane_ingot": {
+          "type": "heracles:item",
+          "item": {
+            "id": "irons_spellbooks:arcane_ingot",
+            "count": 4
+          }
+        },
+        "opt_emerald": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:emerald",
+            "count": 8
+          }
+        },
+        "opt_xp_bottle": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 8
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "初探魔導書",
+    "subtitle": {
+      "text": "打造初學者日誌與鐵箍書卷，解放常駐法術欄位。"
+    },
+    "description": [
+      "將法術書裝備到飾品欄（Curios）的法術書欄位後，就能隨時按快速鍵施法！",
+      "",
+      "「初學者日誌（銅製法術書）」適合剛入門的新手，「鐵箍書卷（鐵製法術書）」則提供更多法術欄位。記得配合法術抄寫台填入攻擊、防禦與位移法術。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "irons_spellbooks:iron_spell_book",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          -32,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

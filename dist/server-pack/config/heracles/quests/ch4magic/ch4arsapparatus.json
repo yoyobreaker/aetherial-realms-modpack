@@ -1,0 +1,120 @@
+{
+  "dependencies": [
+    "ch4arsimbuement",
+    "ch4arssourcelink"
+  ],
+  "tasks": {
+    "apparatus": {
+      "type": "heracles:item",
+      "title": "製作附魔裝置 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:enchanting_apparatus",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:enchanting_apparatus",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "core": {
+      "type": "heracles:item",
+      "title": "製作奧術核心 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:arcane_core",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:arcane_core",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "pedestal": {
+      "type": "heracles:item",
+      "title": "製作奧術基座 ×4",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:arcane_pedestal",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:arcane_pedestal",
+      "amount": 4,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "祭壇擴張自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_pedestals": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:arcane_pedestal",
+            "count": 4
+          }
+        },
+        "opt_magebloom": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:magebloom_crop",
+            "count": 4
+          }
+        },
+        "opt_diamond": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 3
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "附魔裝置與奧術基座",
+    "subtitle": {
+      "text": "架設多方塊合成祭壇，鍛造魔法裝備與魔寵符印。"
+    },
+    "description": [
+      "將「奧術核心」放在地上，「附魔裝置」疊在其正上方，並在周圍 3 格內擺放「奧術基座」，就能組成魔藝最重要的祭壇！",
+      "",
+      "大部分高階裝備、魔法飾品、魔寵符印、附魔與傳送卷軸都在此處合成，記得在附近放置裝滿魔源的魔源罐供應能量。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ars_nouveau:enchanting_apparatus",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          -32,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

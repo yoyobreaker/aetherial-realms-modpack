@@ -1,0 +1,106 @@
+{
+  "dependencies": [
+    "ch4ironsfirstbook",
+    "ch4ironsinkhigh"
+  ],
+  "tasks": {
+    "arcane_anvil": {
+      "type": "heracles:item",
+      "title": "製作奧術鐵砧 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:arcane_anvil",
+          "count": 1
+        }
+      },
+      "item": "irons_spellbooks:arcane_anvil",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "upgrade_orb": {
+      "type": "heracles:item",
+      "title": "製作空白升級法球 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:upgrade_orb",
+          "count": 1
+        }
+      },
+      "item": "irons_spellbooks:upgrade_orb",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "法球鍛造自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_mana_orb": {
+          "type": "heracles:item",
+          "item": {
+            "id": "irons_spellbooks:mana_upgrade_orb",
+            "count": 1
+          }
+        },
+        "opt_cinder": {
+          "type": "heracles:item",
+          "item": {
+            "id": "irons_spellbooks:cinder_essence",
+            "count": 4
+          }
+        },
+        "opt_diamond": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 3
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "奧術鐵砧與強化",
+    "subtitle": {
+      "text": "合併相同法術捲軸、替裝備嵌入升級法球。"
+    },
+    "description": [
+      "奧術鐵砧是後期法師質變的關鍵設備：將兩張同等級、同法術的捲軸合而為一，就能提升法術等級！",
+      "",
+      "搭配「空白升級法球」與各學派符文合成專屬升級法球（如法力上限、冷卻縮減或單一學派法強），就能直接強化法師裝備與武器。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "irons_spellbooks:arcane_anvil",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          32,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

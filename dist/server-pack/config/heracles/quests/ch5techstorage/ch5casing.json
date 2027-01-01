@@ -1,0 +1,108 @@
+{
+  "dependencies": [
+    "ch5waterwheel"
+  ],
+  "tasks": {
+    "casing": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:andesite_casing",
+          "count": 1
+        }
+      },
+      "item": "create:andesite_casing",
+      "amount": 4,
+      "collection": "AUTOMATIC",
+      "title": "安山機殼 ×4"
+    },
+    "gearbox": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:gearbox",
+          "count": 1
+        }
+      },
+      "item": "create:gearbox",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "十字齒輪箱"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 3
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "軸線整理包",
+      "amount": 1,
+      "rewards": {
+        "opt_vgear": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:vertical_gearbox",
+            "count": 2
+          },
+          "title": "豎直十字齒輪箱 ×2"
+        },
+        "opt_casing": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:andesite_casing",
+            "count": 8
+          },
+          "title": "安山機殼 ×8"
+        },
+        "opt_clutch": {
+          "type": "heracles:item",
+          "item": {
+            "id": "create:clutch",
+            "count": 2
+          },
+          "title": "離合器 ×2"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "機殼結構與轉向齒輪箱",
+    "subtitle": {
+      "text": "整潔佈線，讓軸線隨心轉向 90 度。"
+    },
+    "description": [
+      "手持安山合金右鍵去皮原木即可取得安山機殼，這是前期大多數機器的核心材料。",
+      "",
+      "利用十字齒輪箱（Gearbox）與豎直十字齒輪箱，可以把原本僵硬的旋轉軸線整齊拐彎，工坊再也不會變成義大利麵！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:andesite_casing",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/gears.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          -224,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

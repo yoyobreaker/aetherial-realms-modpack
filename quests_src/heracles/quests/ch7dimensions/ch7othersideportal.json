@@ -1,0 +1,100 @@
+{
+  "dependencies": [
+    "ch7killwarden"
+  ],
+  "tasks": {
+    "enter_otherside": {
+      "type": "heracles:changed_dimension",
+      "title": "進入彼端 (deeperdarker:otherside)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:reinforced_deepslate",
+          "count": 1
+        }
+      },
+      "to": "deeperdarker:otherside"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 6
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "彼端照明補給包",
+      "amount": 1,
+      "rewards": {
+        "torches": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:torch",
+            "count": 64
+          }
+        },
+        "berries": {
+          "type": "heracles:item",
+          "item": {
+            "id": "deeperdarker:bloom_berries",
+            "count": 12
+          }
+        },
+        "bottles": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 16
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch7othersideportal @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "開啟彼端裂隙",
+    "subtitle": "點燃遠古城市中央的強化深板岩傳送門。",
+    "description": [
+      "回到遠古城市中央龐大的「強化深板岩」門框前。",
+      "",
+      "先將門框內部與邊緣沾染的伏聆方塊清理乾淨，接著手持「深淵之心」對門框右鍵點燃傳送門，",
+      "正式踏入基岩之下的神秘維度「彼端 (deeperdarker:otherside)」！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:reinforced_deepslate",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
+    "groups": {
+      "7. 異界維度遠征": {
+        "position": [
+          -64,
+          104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

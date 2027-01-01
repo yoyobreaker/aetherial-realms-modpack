@@ -1,0 +1,83 @@
+{
+  "dependencies": [
+    "ch2xaeromap"
+  ],
+  "tasks": {
+    "spyglass": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:spyglass",
+          "count": 1
+        }
+      },
+      "item": "minecraft:spyglass",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "擁有望遠鏡 ×1"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 2
+    },
+    "spyglass_pack": {
+      "type": "heracles:selectable",
+      "title": "觀測素材自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_amethyst": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:amethyst_shard",
+            "count": 6
+          }
+        },
+        "opt_copper": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:copper_ingot",
+            "count": 10
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "千里眼望遠鏡",
+    "subtitle": "做一支望遠鏡，隨時按 Z 鍵一鍵放大偵察地形。",
+    "description": [
+      "使用 2 個銅錠與 1 個紫水晶碎片合成望遠鏡吧！",
+      "",
+      "• 安裝了 Spyglass Improvements 之後，望遠鏡不必一直佔著快捷欄，只要放在背包或飾品欄裡，隨時按下 Z 鍵就能立刻啟動縮放偵察！",
+      "• 縮放時滾動滑鼠滾輪還能自由調整倍率，提前觀察遠方村莊、塔樓或 Boss 場地。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:spyglass",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
+    "groups": {
+      "2. 探索準備與農夫料理": {
+        "position": [
+          -128,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

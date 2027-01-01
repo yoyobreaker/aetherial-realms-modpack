@@ -1,0 +1,140 @@
+{
+  "dependencies": [
+    "ch5backpackend"
+  ],
+  "tasks": {
+    "pickup": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:pickup_upgrade",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedbackpacks:pickup_upgrade",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "拾取升級"
+    },
+    "magnet": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:magnet_upgrade",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedbackpacks:magnet_upgrade",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "磁鐵升級"
+    },
+    "feeding": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:feeding_upgrade",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedbackpacks:feeding_upgrade",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "餵食升級"
+    },
+    "compacting": {
+      "type": "heracles:item",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:compacting_upgrade",
+          "count": 1
+        }
+      },
+      "item": "sophisticatedbackpacks:compacting_upgrade",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "壓縮升級"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 4
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "升級模組補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_food": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:steak_and_potatoes",
+            "count": 6
+          },
+          "title": "馬鈴薯牛排 ×6"
+        },
+        "opt_base": {
+          "type": "heracles:item",
+          "item": {
+            "id": "sophisticatedbackpacks:upgrade_base",
+            "count": 3
+          },
+          "title": "基礎升級模組 ×3"
+        },
+        "opt_iron": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 16
+          },
+          "title": "鐵錠 ×16"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "智慧拾取與自動補給",
+    "subtitle": {
+      "text": "讓背包幫你撿戰利品、吃飯與壓縮礦物。"
+    },
+    "description": [
+      "製作以下四款最實用的探索升級模組：",
+      "• 拾取升級（Pickup）：拾取物品直接收進背包。",
+      "• 磁鐵升級（Magnet）：自動吸附周遭掉落物。",
+      "• 餵食升級（Feeding）：飢餓時自動享用背包料理。",
+      "• 壓縮升級（Compacting）：自動將錠類壓縮為方塊。",
+      "",
+      "搭配過濾設定使用，下礦與刷怪從此清爽俐落！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:magnet_upgrade",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
+    "groups": {
+      "5. 輕量機械與智慧倉儲": {
+        "position": [
+          -96,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

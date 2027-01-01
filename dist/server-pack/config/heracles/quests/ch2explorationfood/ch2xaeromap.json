@@ -1,0 +1,72 @@
+{
+  "dependencies": [],
+  "tasks": {
+    "check_map": {
+      "type": "heracles:check",
+      "title": "熟悉 Xaero 地圖 (M) 與路徑點操作",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:filled_map",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 2
+    },
+    "compass": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:compass",
+        "count": 1
+      }
+    },
+    "paper": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:paper",
+        "count": 8
+      }
+    }
+  },
+  "display": {
+    "title": "世界地圖與路標系統",
+    "subtitle": "善用 Xaero 地圖與路徑點，再大的世界都不迷路。",
+    "description": [
+      "探索廣闊世界前，先熟悉 Xaero's World Map 與 Xaero's Minimap：",
+      "",
+      "• 按 M 鍵開啟全螢幕世界地圖，拖曳即可瀏覽所有已探索區域。",
+      "• 在地圖上按右鍵可快速建立路徑點（Waypoint）標記村莊、地牢入口與礦脈，還能看到隊友位置與死亡座標！",
+      "• 透過路徑點清單管理顏色與開關，多人遠征集合超輕鬆（預設也可按 Y／N 開啟小地圖相關設定與路徑點選單）。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:filled_map",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
+    "groups": {
+      "2. 探索準備與農夫料理": {
+        "position": [
+          -192,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

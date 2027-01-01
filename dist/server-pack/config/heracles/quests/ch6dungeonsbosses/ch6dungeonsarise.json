@@ -1,0 +1,104 @@
+{
+  "dependencies": [
+    "ch6taverns"
+  ],
+  "tasks": {
+    "bt": {
+      "type": "heracles:structure",
+      "title": "發現並攻略荒原劫匪塔",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:compass",
+          "count": 1
+        }
+      },
+      "structures": "dungeons_arise:bandit_towers"
+    }
+  },
+  "rewards": {
+    "xp1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 6
+    },
+    "pack1": {
+      "type": "heracles:selectable",
+      "title": "遺蹟遠征補給包",
+      "amount": 1,
+      "rewards": {
+        "opt_a": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 5
+          },
+          "title": "鑽石 ×5"
+        },
+        "opt_b": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 3
+          },
+          "title": "金蘋果 ×3"
+        },
+        "opt_c": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 12
+          },
+          "title": "附魔之瓶 ×12"
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch6dungeonsarise @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "雄偉遺蹟：荒原劫匪塔",
+    "subtitle": "挑戰 When Dungeons Arise 的壯闊巨型建築。",
+    "description": [
+      "When Dungeons Arise 在世界各地生成令人屏息的史詩級巨型遺蹟，例如天空飛艇、劫匪高塔、鍛造熔爐、修道院與設拉子宮殿。",
+      "",
+      "本任務目標為攻克【劫匪高塔（Bandit Towers）】！",
+      "• 尋找秘訣：可在村莊與製圖師村民購買對應的探險家地圖（支援 Bandit Towers、Illager Fort、Foundry、Keep Kayra、Shiraz Palace 等）。",
+      "• 塔內敵人數量極多、火力密集，建議與隊友攜帶盾牌與恢復料理並肩攻略！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:compass",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/pentagons.png",
+    "groups": {
+      "6. 地牢征途與史詩 Boss": {
+        "position": [
+          -128,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

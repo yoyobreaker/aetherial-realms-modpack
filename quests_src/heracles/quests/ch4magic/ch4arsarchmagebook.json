@@ -1,0 +1,117 @@
+{
+  "dependencies": [
+    "ch4arsritual"
+  ],
+  "tasks": {
+    "tribute": {
+      "type": "heracles:item",
+      "title": "取得荒靈貢品 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:wilden_tribute",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:wilden_tribute",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "archmage_book": {
+      "type": "heracles:item",
+      "title": "製作大法師魔法書 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ars_nouveau:archmage_spell_book",
+          "count": 1
+        }
+      },
+      "item": "ars_nouveau:archmage_spell_book",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 8
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "大法師晉升禮包",
+      "amount": 1,
+      "rewards": {
+        "opt_netherite_scrap": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_scrap",
+            "count": 2
+          }
+        },
+        "opt_diamond": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 4
+          }
+        },
+        "opt_gem_block": {
+          "type": "heracles:item",
+          "item": {
+            "id": "ars_nouveau:source_gem_block",
+            "count": 6
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch4arsarchmagebook @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "大法師魔法書",
+    "subtitle": {
+      "text": "融合荒靈貢品，解鎖魔藝最高階的三階符文。"
+    },
+    "description": [
+      "用荒靈奇美拉掉落的「荒靈貢品」將魔法書升級為「大法師魔法書（進階魔法書 / Archmage Spell Book）」！",
+      "",
+      "解鎖三階符文（如「分裂」、「閃現」、「雷擊」等）後，無論是清場、機動或是輔助團隊都能隨心編織出史詩級連鎖法術。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ars_nouveau:archmage_spell_book",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          160,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

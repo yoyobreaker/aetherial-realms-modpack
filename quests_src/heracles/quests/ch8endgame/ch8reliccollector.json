@@ -1,0 +1,139 @@
+{
+  "dependencies": [
+    "ch8cataclysmbane"
+  ],
+  "tasks": {
+    "nether_star": {
+      "type": "heracles:item",
+      "title": "持有地獄之星 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:nether_star",
+          "count": 1
+        }
+      },
+      "item": "minecraft:nether_star",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "beacon": {
+      "type": "heracles:item",
+      "title": "持有烽火台 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:beacon",
+          "count": 1
+        }
+      },
+      "item": "minecraft:beacon",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "totem": {
+      "type": "heracles:item",
+      "title": "持有不死圖騰 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:totem_of_undying",
+          "count": 1
+        }
+      },
+      "item": "minecraft:totem_of_undying",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 18
+    },
+    "frames": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:glow_item_frame",
+        "count": 8
+      }
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "收藏家紀念獎賞",
+      "amount": 1,
+      "rewards": {
+        "emerald": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:emerald_block",
+            "count": 8
+          }
+        },
+        "gold": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:gold_block",
+            "count": 8
+          }
+        },
+        "disc": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:music_disc_pigstep",
+            "count": 1
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch8reliccollector @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "奇珍神兵收藏家",
+    "subtitle": "親手握有地獄之星、烽火台與不死圖騰。",
+    "description": [
+      "收藏三件象徵勝利與奇蹟的傳奇信物（皆為自動偵測，不會消耗你的物品！）：",
+      "• 地獄之星 ×1",
+      "• 烽火台 ×1",
+      "• 不死圖騰 ×1",
+      "",
+      "推薦在隊伍基地中央立起一座璀璨的全滿烽火台，作為你們征服世界的永恆地標！"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:beacon",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+    "groups": {
+      "8. 終局榮耀：世界征服者": {
+        "position": [
+          0,
+          52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

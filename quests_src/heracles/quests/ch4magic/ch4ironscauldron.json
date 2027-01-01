@@ -1,0 +1,119 @@
+{
+  "dependencies": [
+    "ch4ironsgear"
+  ],
+  "tasks": {
+    "cauldron": {
+      "type": "heracles:item",
+      "title": "製作煉金鍋 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:alchemist_cauldron",
+          "count": 1
+        }
+      },
+      "item": "irons_spellbooks:alchemist_cauldron",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "casters_tea": {
+      "type": "heracles:item",
+      "title": "取得施法者茶飲 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:casters_tea",
+          "count": 1
+        }
+      },
+      "item": "irons_spellbooks:casters_tea",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "healing_potion": {
+      "type": "heracles:item",
+      "title": "取得強效治療藥水 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:greater_healing_potion",
+          "count": 1
+        }
+      },
+      "item": "irons_spellbooks:greater_healing_potion",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "戰鬥藥劑自選包",
+      "amount": 1,
+      "rewards": {
+        "opt_oakskin": {
+          "type": "heracles:item",
+          "item": {
+            "id": "irons_spellbooks:oakskin_elixir",
+            "count": 2
+          }
+        },
+        "opt_evasion": {
+          "type": "heracles:item",
+          "item": {
+            "id": "irons_spellbooks:evasion_elixir",
+            "count": 2
+          }
+        },
+        "opt_cake": {
+          "type": "heracles:item",
+          "item": {
+            "id": "farmersdelight:sweet_berry_cheesecake",
+            "count": 4
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": "煉金鍋與法師藥劑",
+    "subtitle": {
+      "text": "用煉金鍋煮出施法者茶飲、治療藥水與各類強化藥劑。"
+    },
+    "description": [
+      "「煉金鍋」需架設於營火或熱源上方使用，能煉製高階墨水、施法者茶飲、強效治療藥水，以及橡膚／閃避／隱身等戰鬥藥劑！",
+      "",
+      "準備好充足藥劑再深入地下墓穴挑戰死者之王，生存能力將大幅提升。"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "irons_spellbooks:alchemist_cauldron",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
+    "groups": {
+      "4. 雙軌魔法：奧術 × 魔藝": {
+        "position": [
+          160,
+          -104
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}

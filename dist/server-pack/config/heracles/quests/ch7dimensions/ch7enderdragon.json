@@ -1,0 +1,124 @@
+{
+  "dependencies": [
+    "ch7enterend"
+  ],
+  "tasks": {
+    "kill_dragon": {
+      "type": "heracles:kill_entity",
+      "title": "擊敗終界龍 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:dragon_head",
+          "count": 1
+        }
+      },
+      "entity": {
+        "type": "minecraft:ender_dragon"
+      },
+      "amount": 1
+    },
+    "elytra": {
+      "type": "heracles:item",
+      "title": "取得鞘翅 ×1",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:elytra",
+          "count": 1
+        }
+      },
+      "item": "minecraft:elytra",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 12
+    },
+    "fireworks": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:firework_rocket",
+        "count": 32
+      }
+    },
+    "pack": {
+      "type": "heracles:selectable",
+      "title": "解放終界榮耀包",
+      "amount": 1,
+      "rewards": {
+        "netherite": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 2
+          }
+        },
+        "shulker": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:shulker_shell",
+            "count": 4
+          }
+        },
+        "gapple": {
+          "type": "heracles:item",
+          "item": {
+            "id": "minecraft:enchanted_golden_apple",
+            "count": 1
+          }
+        }
+      }
+    },
+    "sync_nearby": {
+      "type": "heracles:command",
+      "title": "同步附近隊友進度 (64格)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bell",
+          "count": 1
+        }
+      },
+      "command": "heracles complete ch7enderdragon @a[distance=..64]"
+    }
+  },
+  "display": {
+    "title": "屠龍者與鞘翅遠征",
+    "subtitle": "解放終界，征服 Nullscape 異星外島並奪取鞘翅。",
+    "description": [
+      "破壞黑曜石柱上的終界水晶，與隊友合力擊敗「終界龍」，解放終界主島！",
+      "",
+      "接著穿過折躍門探索由 Nullscape 強化重塑的外島群系（Crystal Peaks、Shadowlands、Void Barrens），",
+      "尋找終界城或 nova_structures 的終界城堡／終界船，取得夢寐以求的飛行神器「鞘翅」！（鞘翅也能用於升級第 7 章下方的「靈魂鞘翅」！）"
+    ],
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:dragon_head",
+        "count": 1
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+    "groups": {
+      "7. 異界維度遠征": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": true,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  }
+}
