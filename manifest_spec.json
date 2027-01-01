@@ -1,0 +1,160 @@
+{
+  "name": "Aetherial Realms",
+  "slug": "AetherialRealms",
+  "version": "1.0.0",
+  "summary": "MC 1.21.1 NeoForge 多人冒險 RPG × 魔法 × 輕量機械整合包（無建築雜物、內建語音與光影）",
+  "minecraft_version": "1.21.1",
+  "neoforge_version": "21.1.269",
+  "java_version": "21",
+  "categories": [
+    {
+      "id": "performance",
+      "name": "效能優化與光影",
+      "mods": [
+        { "slug": "sodium", "version_id": "Pb3OXVqC", "version_number": "mc1.21.1-0.6.13-neoforge", "client_only": true, "note": "核心渲染優化（鎖定 0.6.13 以搭配穩定版 Iris 1.8.12）" },
+        { "slug": "iris", "version_number": "1.8.12+1.21.1-neoforge", "client_only": true, "note": "光影載入引擎（預設關閉，遊戲內按 K 開關）" },
+        { "slug": "sodium-extra", "version_number": "mc1.21.1-0.6.0+neoforge", "client_only": true, "note": "Sodium 進階畫質與 FPS 顯示選項" },
+        { "slug": "colorwheel", "release_only": true, "client_only": true, "note": "Create Flywheel 與 Iris 光影相容層" },
+        { "slug": "lithium", "release_only": true, "note": "遊戲邏輯與伺服端效能優化" },
+        { "slug": "ferrite-core", "release_only": true, "note": "大幅降低記憶體使用量" },
+        { "slug": "modernfix", "release_only": true, "note": "加速啟動、減少記憶體與修正大量原版問題" },
+        { "slug": "immediatelyfast", "release_only": true, "client_only": true, "note": "UI、文字與實體渲染加速" },
+        { "slug": "entityculling", "release_only": true, "client_only": true, "note": "跳過視線外實體與方塊實體渲染" },
+        { "slug": "badoptimizations", "release_only": true, "client_only": true, "note": "細部渲染微優化" },
+        { "slug": "scalablelux", "release_only": true, "note": "多執行緒光照引擎優化（鎖定穩定發行版）" },
+        { "slug": "clumps", "release_only": true, "note": "合併經驗球減少多人與打王卡頓" },
+        { "slug": "krypton-fnp", "release_only": true, "note": "多人連線網路封包壓縮優化" },
+        { "slug": "chunky", "release_only": true, "note": "區塊預生成工具（開服強烈推薦）" },
+        { "slug": "spark", "release_only": true, "note": "FPS / TPS 效能分析診斷工具" }
+      ]
+    },
+    {
+      "id": "multiplayer",
+      "name": "多人連線與合作",
+      "mods": [
+        { "slug": "e4mc", "release_only": true, "client_only": true, "note": "房主開單人世界（區網）即可產生公網網址給朋友連線" },
+        { "slug": "simple-voice-chat", "release_only": true, "note": "遊戲內距離語音聊天（按 V 設定，獨立伺服器需開 UDP 24454）" },
+        { "slug": "lootr", "release_only": true, "note": "戰利品箱每人獨立一份，多人探險不搶寶" },
+        { "slug": "open-parties-and-claims", "note": "組隊、隊友位置顯示與領地保護" },
+        { "slug": "waystones", "release_only": true, "note": "傳送石碑與傳送卷軸，方便多人會合" },
+        { "slug": "corpse", "release_only": true, "note": "死亡後產生屍體保存全部物品與座標" },
+        { "slug": "chat-heads", "release_only": true, "client_only": true, "note": "聊天欄顯示玩家頭像" }
+      ]
+    },
+    {
+      "id": "worldgen",
+      "name": "世界探索與地牢結構",
+      "mods": [
+        { "slug": "terralith", "release_only": true, "note": "使用原版方塊打造壯闊生態域（不塞雜物方塊）" },
+        { "slug": "nullscape", "release_only": true, "note": "終界地形全面重製（原版方塊）" },
+        { "slug": "dungeons-and-taverns", "release_only": true, "note": "大量新地牢、酒館與冒險結構" },
+        { "slug": "when-dungeons-arise", "release_only": true, "note": "史詩級大型地牢與空中要塞" },
+        { "slug": "yungs-better-dungeons", "release_only": true, "note": "YUNG 地牢重製" },
+        { "slug": "yungs-better-strongholds", "release_only": true, "note": "YUNG 要塞重製" },
+        { "slug": "yungs-better-mineshafts", "release_only": true, "note": "YUNG 廢棄礦坑重製" },
+        { "slug": "yungs-better-nether-fortresses", "release_only": true, "note": "YUNG 地獄要塞重製" },
+        { "slug": "yungs-better-end-island", "release_only": true, "note": "YUNG 終界主島與終界龍戰場重製" },
+        { "slug": "explorify", "release_only": true, "note": "自然融入原版的探索小屋與遺跡" }
+      ]
+    },
+    {
+      "id": "adventure_rpg",
+      "name": "維度、史詩 Boss 與 RPG 戰鬥",
+      "mods": [
+        { "slug": "aether", "release_only": true, "note": "經典「天境」維度與地牢 Boss" },
+        { "slug": "deeperdarker", "release_only": true, "note": "深入幽匿「彼端」維度與強力裝備" },
+        { "slug": "l_enders-cataclysm", "release_only": true, "note": "災變：多場史詩級 Boss 戰與神話武器" },
+        { "slug": "mowzies-mobs", "release_only": true, "note": "特色鮮明的原創 Boss 與奇幻生物" },
+        { "slug": "aquamirae", "release_only": true, "note": "冰海深淵探險、幽靈船與深海 Boss" },
+        { "slug": "mutant-monsters", "release_only": true, "note": "變異怪物強化版" },
+        { "slug": "better-combat", "release_only": true, "note": "流暢的揮砍連擊與雙持戰鬥動作" },
+        { "slug": "simply-swords", "release_only": true, "note": "多樣武器類型與傳說獨特神兵" },
+        { "slug": "artifacts", "release_only": true, "note": "地下寶箱限定飾品與特殊能力（搭配 Curios）" }
+      ]
+    },
+    {
+      "id": "magic",
+      "name": "魔法系統",
+      "mods": [
+        { "slug": "irons-spells-n-spellbooks", "version_number": "1.21.1-3.16.5", "note": "鐵之法術與魔法書：多系法術、Boss 與法師塔（鎖定 3.16.5 以避開 4.x 缺漏相依）" },
+        { "slug": "ars-nouveau", "release_only": true, "note": "新生魔藝：自訂組合法術、魔力自動化與使魔" }
+      ]
+    },
+    {
+      "id": "light_tech",
+      "name": "輕量機械與便利倉儲",
+      "mods": [
+        { "slug": "create", "release_only": true, "note": "機械動力：低壓直覺的齒輪與傳送帶系統" },
+        { "slug": "create-enchantment-industry", "release_only": true, "note": "Create 經驗池與附魔延伸" },
+        { "slug": "create-jetpack", "release_only": true, "note": "Create 蒸氣噴射背包" },
+        { "slug": "sophisticated-backpacks", "release_only": true, "note": "精妙背包：可升級、自動撿取與熔煉（按 B 開啟）" },
+        { "slug": "sophisticated-storage", "release_only": true, "note": "精妙儲存：高容量可升級儲物箱與木桶" },
+        { "slug": "toms-storage", "release_only": true, "note": "Tom 簡易倉儲：無須複雜電力的跨箱檢索系統" }
+      ]
+    },
+    {
+      "id": "qol",
+      "name": "美食探索與便利功能",
+      "mods": [
+        { "slug": "farmers-delight", "release_only": true, "note": "農夫樂事：豐富料理與實用 Buff" },
+        { "slug": "jei", "release_only": true, "note": "合成表與用途查詢" },
+        { "slug": "jade", "release_only": true, "note": "準星顯示方塊與生物資訊" },
+        { "slug": "jade-addons-forge", "release_only": true, "note": "Jade 對 Create / 模組方塊的資訊擴充" },
+        { "slug": "appleskin", "release_only": true, "note": "顯示食物飽食度與飽和度數值" },
+        { "slug": "xaeros-minimap", "release_only": true, "note": "小地圖與座標點標記" },
+        { "slug": "xaeros-world-map", "release_only": true, "note": "全螢幕世界地圖（按 M 開啟）" },
+        { "slug": "natures-compass", "release_only": true, "note": "生態域羅盤" },
+        { "slug": "explorers-compass", "release_only": true, "note": "結構與地牢羅盤" },
+        { "slug": "polymorph", "release_only": true, "note": "解決配方衝突，可自由切換合成結果" },
+        { "slug": "mouse-tweaks", "release_only": true, "client_only": true, "note": "滑鼠拖曳與滾輪整理物品增強" },
+        { "slug": "carry-on", "release_only": true, "note": "Shift+右鍵徒手搬運箱子與生物" },
+        { "slug": "controlling", "release_only": true, "client_only": true, "note": "按鍵設定搜尋與衝突篩選" },
+        { "slug": "better-advancements", "client_only": true, "note": "更清晰的成就進度介面" },
+        { "slug": "enchantment-descriptions", "release_only": true, "client_only": true, "note": "附魔效果中文／英文說明" },
+        { "slug": "trashslot", "release_only": true, "note": "背包內建垃圾桶欄位" },
+        { "slug": "crafting-tweaks", "release_only": true, "note": "工作台一鍵平衡、清空與旋轉" },
+        { "slug": "fallingtree", "release_only": true, "note": "蹲下或揮斧快速砍倒整棵樹" },
+        { "slug": "rightclickharvest", "release_only": true, "note": "右鍵收割並自動補種作物" },
+        { "slug": "leaves-be-gone", "release_only": true, "note": "樹幹砍完後樹葉加速自然掉落" }
+      ]
+    }
+  ],
+  "shaders": [
+    { "slug": "complementary-reimagined", "default_selected": true, "note": "最平衡經典的保留原版風格光影（預設選定但關閉）" },
+    { "slug": "complementary-unbound", "default_selected": false, "note": "寫實風格雲層與水面光影（可自由切換）" }
+  ],
+  "modid_to_slug": {
+    "apothic_attributes": "apothic-attributes",
+    "apothic_enchanting": "apothic-enchanting",
+    "apothic_spawners": "apothic-spawners",
+    "architectury": "architectury-api",
+    "balm": "balm",
+    "bookshelf": "bookshelf-lib",
+    "cloth_config": "cloth-config",
+    "create": "create",
+    "create_dragons_plus": "create-dragons-plus",
+    "curios": "curios",
+    "farmersdelight": "farmers-delight",
+    "fragmentum": "fragmentum",
+    "fzzy_config": "fzzy-config",
+    "geckolib": "geckolib",
+    "irons_lib": "irons-lib",
+    "jamlib": "jamlib",
+    "kotlinforforge": "kotlin-for-forge",
+    "lionfishapi": "lionfish-api",
+    "lithostitched": "lithostitched",
+    "mezzconfig": "mezzconfig",
+    "owo": "owo-lib",
+    "patchouli": "patchouli",
+    "placebo": "placebo",
+    "playeranimator": "playeranimator",
+    "prickle": "prickle",
+    "puzzleslib": "puzzles-lib",
+    "searchables": "searchables",
+    "simplytooltips": "simply-tooltips",
+    "sodium": "sodium",
+    "sophisticatedcore": "sophisticated-core",
+    "yungsapi": "yungs-api",
+    "jade": "jade"
+  }
+}

@@ -1,0 +1,79 @@
+# Aetherial Realms v1.0.0 - Dedicated Server Mods (1.21.1 / NeoForge 21.1.269)
+# Total server-side mods: 76
+
+[MOD] lithium-neoforge-0.15.4+mc1.21.1.jar | Lithium (mc1.21.1-0.15.4-neoforge) | https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar
+[MOD] ferritecore-7.0.3-neoforge.jar | FerriteCore (7.0.3-neoforge) | https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar
+[MOD] modernfix-neoforge-5.29.2+mc1.21.1.jar | ModernFix (5.29.2+mc1.21.1) | https://cdn.modrinth.com/data/nmDcB62a/versions/sKWZJdbL/modernfix-neoforge-5.29.2%2Bmc1.21.1.jar
+[MOD] ScalableLux-0.1.0.1+neoforge.1cb1e91-all.jar | ScalableLux (0.1.0.1+neoforge.1cb1e91) | https://cdn.modrinth.com/data/Ps1zyz6x/versions/j10HNoNf/ScalableLux-0.1.0.1%2Bneoforge.1cb1e91-all.jar
+[MOD] Clumps-neoforge-1.21.1-19.0.0.1.jar | Clumps (19.0.0.1) | https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar
+[MOD] krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar | Krypton Reno (0.2.28.1-1.21.1) | https://cdn.modrinth.com/data/JkxWVYwU/versions/SUeOFygw/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar
+[MOD] Chunky-NeoForge-1.4.23.jar | Chunky (1.4.23) | https://cdn.modrinth.com/data/fALzjamp/versions/LuFhm4eU/Chunky-NeoForge-1.4.23.jar
+[MOD] spark-1.10.124-neoforge.jar | spark (1.10.124-neoforge) | https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar
+[MOD] voicechat-neoforge-1.21.1-2.6.22.jar | Simple Voice Chat (neoforge-1.21.1-2.6.22) | https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar
+[MOD] lootr-neoforge-1.21.1-1.11.38.128.jar | Lootr (1.21.1-1.11.38.128) | https://cdn.modrinth.com/data/EltpO5cN/versions/ptToQiRD/lootr-neoforge-1.21.1-1.11.38.128.jar
+[MOD] open-parties-and-claims-neoforge-1.21.1-0.34.1.jar | Open Parties and Claims (neoforge-1.21.1-0.34.1) | https://cdn.modrinth.com/data/gF3BGWvG/versions/ZekDWLzZ/open-parties-and-claims-neoforge-1.21.1-0.34.1.jar
+[MOD] waystones-neoforge-1.21.1-21.1.48.jar | Waystones (21.1.48+neoforge-1.21.1) | https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar
+[MOD] corpse-neoforge-1.21.1-1.1.22.jar | Corpse (neoforge-1.21.1-1.1.22) | https://cdn.modrinth.com/data/WrpuIfhw/versions/SElnDbg1/corpse-neoforge-1.21.1-1.1.22.jar
+[MOD] Terralith_1.21.1_v2.6.2_Neoforge.jar | Terralith (2.6.2) | https://cdn.modrinth.com/data/8oi3bsk5/versions/IY93YaEe/Terralith_1.21.1_v2.6.2_Neoforge.jar
+[MOD] Nullscape_1.21.x_v1.2.14.jar | Nullscape (1.2.14) | https://cdn.modrinth.com/data/LPjGiSO4/versions/3fv8O3xX/Nullscape_1.21.x_v1.2.14.jar
+[MOD] dungeons-and-taverns-v4.4.4.jar | Dungeons and Taverns (v4.4.4+mod) | https://cdn.modrinth.com/data/tpehi7ww/versions/BYUUUeZA/dungeons-and-taverns-v4.4.4.jar
+[MOD] DungeonsArise-1.21.1-2.1.68-release.jar | When Dungeons Arise (2.1.68) | https://cdn.modrinth.com/data/8DfbfASn/versions/XIRJSFQ0/DungeonsArise-1.21.1-2.1.68-release.jar
+[MOD] YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar | YUNG's Better Dungeons (1.21.1-NeoForge-5.1.4) | https://cdn.modrinth.com/data/o1C1Dkj5/versions/D6aZn0Em/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar
+[MOD] YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar | YUNG's Better Strongholds (1.21.1-NeoForge-5.1.3) | https://cdn.modrinth.com/data/kidLKymU/versions/8U0dIfSM/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar
+[MOD] YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar | YUNG's Better Mineshafts (1.21.1-NeoForge-5.1.1) | https://cdn.modrinth.com/data/HjmxVlSr/versions/Go3nbneL/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar
+[MOD] YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar | YUNG's Better Nether Fortresses (1.21.1-NeoForge-3.1.5) | https://cdn.modrinth.com/data/Z2mXHnxP/versions/iopJiJQp/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar
+[MOD] YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar | YUNG's Better End Island (1.21.1-NeoForge-3.1.2) | https://cdn.modrinth.com/data/2BwBOmBQ/versions/I52NZ1qK/YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar
+[MOD] Explorify v1.6.6.mod.jar | Explorify (v1.6.6) | https://cdn.modrinth.com/data/HSfsxuTo/versions/oyrAnNG8/Explorify%20v1.6.6.mod.jar
+[MOD] aether-1.21.1-1.5.10-neoforge.jar | The Aether (1.21.1-1.5.10-neoforge) | https://cdn.modrinth.com/data/YhmgMVyu/versions/K5X5qMwG/aether-1.21.1-1.5.10-neoforge.jar
+[MOD] deeperdarker-neoforge-1.21.1-1.4.1.jar | Deeper and Darker (1.4.1-neoforge-1.21.1) | https://cdn.modrinth.com/data/fnAffV0n/versions/TuD0Zvi3/deeperdarker-neoforge-1.21.1-1.4.1.jar
+[MOD] L_Ender's Cataclysm 1.21.1-3.33.jar | L_Ender's Cataclysm (3.33) | https://cdn.modrinth.com/data/46KJle7n/versions/PsPYpoCC/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar
+[MOD] mowziesmobs-1.21.1-1.8.2.jar | Mowzie's Mobs (1.8.2) | https://cdn.modrinth.com/data/BFbX9xcm/versions/xgAXTl17/mowziesmobs-1.21.1-1.8.2.jar
+[MOD] aquamirae-neoforge-1.21.1-7.2.13.jar | Aquamirae (7.2.13) | https://cdn.modrinth.com/data/k23mNPhZ/versions/lKu7coya/aquamirae-neoforge-1.21.1-7.2.13.jar
+[MOD] MutantMonsters-v21.1.1-1.21.1-NeoForge.jar | Mutant Monsters (v21.1.1-1.21.1-NeoForge) | https://cdn.modrinth.com/data/derP0ten/versions/dauEcrnZ/MutantMonsters-v21.1.1-1.21.1-NeoForge.jar
+[MOD] bettercombat-neoforge-2.4.0+1.21.1.jar | Better Combat (2.4.0+1.21.1-neoforge) | https://cdn.modrinth.com/data/5sy6g3kz/versions/VhIOvcXP/bettercombat-neoforge-2.4.0%2B1.21.1.jar
+[MOD] simplyswords-neoforge-1.70.2-1.21.1.jar | Simply Swords (1.70.2-1.21.1) | https://cdn.modrinth.com/data/bK3Ubu9p/versions/nS0Yahr5/simplyswords-neoforge-1.70.2-1.21.1.jar
+[MOD] artifacts-neoforge-13.2.5.jar | Artifacts (13.2.5) | https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar
+[MOD] irons_spellbooks-1.21.1-3.16.5.jar | Iron's Spells 'n Spellbooks (1.21.1-3.16.5) | https://cdn.modrinth.com/data/s4OWxYQQ/versions/ZRR0xe46/irons_spellbooks-1.21.1-3.16.5.jar
+[MOD] ars_nouveau-1.21.1-5.14.0.jar | Ars Nouveau (5.14.0) | https://cdn.modrinth.com/data/TKB6INcv/versions/QdnXYimH/ars_nouveau-1.21.1-5.14.0.jar
+[MOD] create-1.21.1-6.0.10.jar | Create (6.0.10+mc1.21.1) | https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar
+[MOD] create-enchantment-industry-2.4.2.jar | Create: Enchantment Industry (2.4.2) | https://cdn.modrinth.com/data/JWGBpFUP/versions/qUpvzZ83/create-enchantment-industry-2.4.2.jar
+[MOD] create_jetpack-forge-5.2.1.jar | Create Jetpack (5.2.1) | https://cdn.modrinth.com/data/UbFnAd4l/versions/sCwiqLqq/create_jetpack-forge-5.2.1.jar
+[MOD] sophisticatedbackpacks-1.21.1-3.26.30.2330.jar | Sophisticated Backpacks (1.21.1-3.26.30.2330) | https://cdn.modrinth.com/data/TyCTlI4b/versions/kjwyZxEq/sophisticatedbackpacks-1.21.1-3.26.30.2330.jar
+[MOD] sophisticatedstorage-1.21.1-1.6.33.2311.jar | Sophisticated Storage (1.21.1-1.6.33.2311) | https://cdn.modrinth.com/data/hMlaZH8f/versions/IKReDVIF/sophisticatedstorage-1.21.1-1.6.33.2311.jar
+[MOD] toms_storage-1.21-2.4.2.jar | Tom's Simple Storage Mod (1.21-2.4.2) | https://cdn.modrinth.com/data/XZNI4Cpy/versions/WQAMoIMC/toms_storage-1.21-2.4.2.jar
+[MOD] FarmersDelight-1.21.1-1.3.5.jar | Farmer's Delight (1.21.1-1.3.5) | https://cdn.modrinth.com/data/R2OftAxM/versions/xd71usVs/FarmersDelight-1.21.1-1.3.5.jar
+[MOD] jei-1.21.1-neoforge-19.76.1.484.jar | Just Enough Items (JEI) (19.76.1.484) | https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar
+[MOD] Jade-1.21.1-NeoForge-15.10.6.jar | Jade 🔍 (15.10.6+neoforge) | https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar
+[MOD] JadeAddons-1.21.1-NeoForge-6.1.2.jar | Jade Addons (Neo/Forge) (6.1.2+neoforge) | https://cdn.modrinth.com/data/xuDOzCLy/versions/O3F6Dkle/JadeAddons-1.21.1-NeoForge-6.1.2.jar
+[MOD] appleskin-neoforge-mc1.21-3.0.9.jar | AppleSkin (3.0.9+mc1.21) | https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar
+[MOD] xaerominimap-neoforge-1.21.1-26.6.0.jar | Xaero's Minimap (neoforge-1.21.1-26.6.0) | https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar
+[MOD] xaeroworldmap-neoforge-1.21.1-1.47.0.jar | Xaero's World Map (neoforge-1.21.1-1.47.0) | https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar
+[MOD] NaturesCompass-1.21.1-3.4.0-neoforge.jar | Nature's Compass (1.21.1-3.4.0-neoforge) | https://cdn.modrinth.com/data/fPetb5Kh/versions/nFniEtJV/NaturesCompass-1.21.1-3.4.0-neoforge.jar
+[MOD] ExplorersCompass-1.21.1-3.4.0-neoforge.jar | Explorer's Compass (1.21.1-3.4.0-neoforge) | https://cdn.modrinth.com/data/RV1qfVQ8/versions/hIJ2Ev1Q/ExplorersCompass-1.21.1-3.4.0-neoforge.jar
+[MOD] polymorph-neoforge-1.1.0+1.21.1.jar | Polymorph (1.1.0+1.21.1) | https://cdn.modrinth.com/data/tagwiZkJ/versions/VEburL70/polymorph-neoforge-1.1.0%2B1.21.1.jar
+[MOD] carryon-neoforge-1.21.1-2.2.8.jar | Carry On (2.2.8) | https://cdn.modrinth.com/data/joEfVgkn/versions/2Zp8DMwR/carryon-neoforge-1.21.1-2.2.8.jar
+[MOD] trashslot-neoforge-1.21.1-21.1.11.jar | TrashSlot (21.1.11+neoforge-1.21.1) | https://cdn.modrinth.com/data/vRYk0bv7/versions/HY8Ybozd/trashslot-neoforge-1.21.1-21.1.11.jar
+[MOD] craftingtweaks-neoforge-1.21.1-21.1.11.jar | Crafting Tweaks (21.1.11+neoforge-1.21.1) | https://cdn.modrinth.com/data/DMu0oBKf/versions/IhkQpEve/craftingtweaks-neoforge-1.21.1-21.1.11.jar
+[MOD] FallingTree-1.21.1-1.21.1.11.jar | FallingTree (1.21.1-1.21.1.11) | https://cdn.modrinth.com/data/Fb4jn8m6/versions/wxGXaJMA/FallingTree-1.21.1-1.21.1.11.jar
+[MOD] rightclickharvest-neoforge-4.7.2-1.21.1.jar | RightClickHarvest (4.7.2+1.21.1) | https://cdn.modrinth.com/data/Cnejf5xM/versions/HyE2GtVg/rightclickharvest-neoforge-4.7.2-1.21.1.jar
+[MOD] LeavesBeGone-v21.1.1-1.21.1-NeoForge.jar | Leaves Be Gone (v21.1.1-1.21.1-NeoForge) | https://cdn.modrinth.com/data/AVq17PqV/versions/kAbmpvF3/LeavesBeGone-v21.1.1-1.21.1-NeoForge.jar
+[LIB] architectury-13.0.12-neoforge.jar | Architectury API (13.0.12+neoforge) | https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar
+[LIB] balm-neoforge-1.21.1-21.0.68.jar | Balm (21.0.68+neoforge-1.21.1) | https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar
+[LIB] cloth-config-15.0.166-neoforge.jar | Cloth Config API (15.0.166+neoforge) | https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar
+[LIB] CreateDragonsPlus-1.11.10.jar | Create: Dragons Plus (1.11.10) | https://cdn.modrinth.com/data/dzb1a5WV/versions/U3tvQkHl/CreateDragonsPlus-1.11.10.jar
+[LIB] curios-neoforge-9.6.1+1.21.1.jar | Curios API (9.6.1+1.21.1) | https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar
+[LIB] fragmentum-5.6.0+1.21.1-neoforge.jar | Fragmentum (5.6.0) | https://cdn.modrinth.com/data/49C5QgTK/versions/7eF6sqOL/fragmentum-5.6.0%2B1.21.1-neoforge.jar
+[LIB] fzzy_config-0.7.7+fix1+1.21+neoforge.jar | Fzzy Config (0.7.7+fix1+1.21+neoforge) | https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar
+[LIB] geckolib-neoforge-1.21.1-4.9.6.jar | Geckolib (4.9.6) | https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar
+[LIB] irons_lib-1.21.1-2.5.1.jar | Iron's Lib (1.21.1-2.5.1) | https://cdn.modrinth.com/data/9nfaJPtX/versions/pocbypzL/irons_lib-1.21.1-2.5.1.jar
+[LIB] jamlib-neoforge-1.3.6+1.21.1.jar | JamLib (1.3.6+1.21.1) | https://cdn.modrinth.com/data/IYY9Siz8/versions/n6UM6TcS/jamlib-neoforge-1.3.6%2B1.21.1.jar
+[LIB] kotlinforforge-5.14.0-all.jar | Kotlin for Forge (5.14.0) | https://cdn.modrinth.com/data/ordsPcFz/versions/v0NdfFtE/kotlinforforge-5.14.0-all.jar
+[LIB] lionfishapi-3.1.jar | Lionfish-API (3.1) | https://cdn.modrinth.com/data/FoVacERa/versions/fTRMVgyZ/lionfishapi-3.1.jar
+[LIB] lithostitched-1.8.1-neoforge-21.1.jar | Lithostitched (1.8.1-neoforge-21.1) | https://cdn.modrinth.com/data/XaDC71GB/versions/cZu4cHY3/lithostitched-1.8.1-neoforge-21.1.jar
+[LIB] mezz_config-1.21.1-neoforge-0.7.6-standalone.jar | MezzConfig (0.7.6) | https://cdn.modrinth.com/data/7tEfOcA7/versions/SRjy4ICI/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar
+[LIB] owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar | oωo (owo-lib) (0.12.15.6-beta.1+1.21) | https://cdn.modrinth.com/data/ccKDOlHs/versions/wbdHEItB/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar
+[LIB] player-animation-lib-forge-2.0.4+1.21.1.jar | playerAnimator (2.0.4+1.21.1-forge) | https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar
+[LIB] puzzleslib-v21.1.66-mc1.21.1+neoforge.jar | Puzzles Lib (21.1.66) | https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar
+[LIB] SimplyTooltips-neoforge-0.1.5.jar | Simply Tooltips (0.1.5) | https://cdn.modrinth.com/data/6avVoBVB/versions/Zb6dytvm/SimplyTooltips-neoforge-0.1.5.jar
+[LIB] sophisticatedcore-1.21.1-1.5.56.2579.jar | Sophisticated Core (1.21.1-1.5.56.2579) | https://cdn.modrinth.com/data/nmoqTijg/versions/K13jerwk/sophisticatedcore-1.21.1-1.5.56.2579.jar
+[LIB] YungsApi-1.21.1-NeoForge-5.1.9.jar | YUNG's API (1.21.1-NeoForge-5.1.9) | https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar
