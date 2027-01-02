@@ -24,9 +24,9 @@ git clone https://github.com/yoyobreaker/aetherial-realms-modpack.git && cd aeth
 
 腳本會自動完成：
 - 自動偵測你的 `region`、`tenancy_ocid` 與 Cloud Shell 內建認證模式（不需手動建 API Key）
-- 自動建立專用 SSH 金鑰 `~/.ssh/aetherial_mc_ed25519`（存放於 Cloud Shell 內建 5 GB 加密家目錄）
+- 自動建立專用 SSH 金鑰 `~/.ssh/aetherial_mc_rsa`（RSA 4096，相容 Cloud Shell FIPS 模式，存放於內建 5 GB 加密家目錄）
 - 自動執行 `terraform init` 與 `apply_with_retry.sh`，遇到 `Out of host capacity` 會自動等待重試
-- 建機成功後會直接印出含 `-i ~/.ssh/aetherial_mc_ed25519` 的安裝進度查詢、`mc-console` 與 SSH 登入指令
+- 建機成功後會直接印出含 `-i ~/.ssh/aetherial_mc_rsa` 的安裝進度查詢、`mc-console` 與 SSH 登入指令
 
 > [!NOTE]
 > - Cloud Shell 視窗若**閒置超過 20 分鐘**會自動斷線（但你的檔案、Terraform state 與 SSH 金鑰都保留在 5 GB 家目錄不會不見）；如果還沒搶到機器就斷線，重新點開 `[>_]` 執行 `cd ~/aetherial-realms-modpack/deploy/oracle-terraform && ./apply_with_retry.sh` 就會接著重試！

@@ -48,13 +48,13 @@ if [ ! -e "${HOME}/.oci/config" ] && [ -f "/etc/oci/config" ]; then
   echo ">>> 已連結 /etc/oci/config -> ~/.oci/config"
 fi
 
-# 自動產生 Cloud Shell 專用 SSH 金鑰（已有則重用）
-SSH_KEY_PATH="${HOME}/.ssh/aetherial_mc_ed25519"
+# 自動產生 Cloud Shell 專用 SSH 金鑰（已有則重用；改用 RSA 4096 以相容 Cloud Shell FIPS 模式）
+SSH_KEY_PATH="${HOME}/.ssh/aetherial_mc_rsa"
 if [ ! -f "${SSH_KEY_PATH}" ]; then
   mkdir -p "${HOME}/.ssh"
   chmod 700 "${HOME}/.ssh"
-  ssh-keygen -t ed25519 -N "" -f "${SSH_KEY_PATH}" -C "aetherial-mc-cloud-shell" >/dev/null
-  echo ">>> 已建立專用 SSH 金鑰：${SSH_KEY_PATH}（請妥善保留 Cloud Shell 家目錄）"
+  ssh-keygen -t rsa -b 4096 -N "" -f "${SSH_KEY_PATH}" -C "aetherial-mc-cloud-shell" >/dev/null
+  echo ">>> 已建立專用 SSH 金鑰（RSA 4096）：${SSH_KEY_PATH}（請妥善保留 Cloud Shell 家目錄）"
 else
   echo ">>> 重用既有 SSH 金鑰：${SSH_KEY_PATH}"
 fi
@@ -72,7 +72,7 @@ write_tfvars() {
     if [ -n "${profile_val}" ]; then
       echo "config_file_profile = \"${profile_val}\""
     fi
-    echo "ssh_public_key_path = \"~/.ssh/aetherial_mc_ed25519.pub\""
+    echo "ssh_public_key_path = \"~/.ssh/aetherial_mc_rsa.pub\""
     echo ""
     echo "# Always Free 配額（2026/06 起最新上限：2 OCPU / 12 GB / 200 GB）"
     echo "enforce_always_free_limits = true"
