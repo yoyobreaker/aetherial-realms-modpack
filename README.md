@@ -72,10 +72,12 @@
    cd deploy && cp .env.example .env   # 將 EULA=FALSE 改為 TRUE
    docker compose up -d --build        # 外網隧道加上 --profile playit
    ```
-3. **Oracle Cloud Always Free（永久免費 24H・4核/24G ARM64）**：開好 Ubuntu 24.04 VM 並放行 `TCP 25565` / `UDP 24454` 後一行指令架完：
-   ```bash
-   curl -fsSL https://raw.githubusercontent.com/yoyobreaker/aetherial-realms-modpack/main/deploy/install_ubuntu_server.sh | sudo bash
-   ```
+3. **Oracle Cloud Always Free（永久免費 24H・2核/12G ARM64）**：
+   - **推薦**：使用 **[deploy/oracle-terraform/README.md](deploy/oracle-terraform/README.md)**（Terraform + `cloud-init` 自動建網路／防火牆／VM＋缺貨自動重試＋Always Free 防呆）
+   - **手動 VM**：開好 Ubuntu 24.04 ARM64 VM 並放行 `TCP 25565` / `UDP 24454` 後一行指令架完：
+     ```bash
+     curl -fsSL https://raw.githubusercontent.com/yoyobreaker/aetherial-realms-modpack/main/deploy/install_ubuntu_server.sh | sudo bash
+     ```
 4. **Exaroton（免指令按時數計費）**：選 NeoForge `1.21.1 (21.1.269)`，上傳 `mods/` 與 `config/heracles/`。
 
 ## 內建任務書（8 大章節・134 個任務）

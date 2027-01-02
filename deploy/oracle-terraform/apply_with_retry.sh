@@ -1,0 +1,71 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Aetherial Realms — OCI Ampere A1 Always Free 自動重試搶機腳本（Linux / macOS / WSL）
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "${SCRIPT_DIR}"
+
+RETRY_INTERVAL="${RETRY_INTERVAL:-60}"
+AD_COUNT="${AD_COUNT:-1}"
+MAX_RETRIES="${MAX_RETRIES:-0}" # 0 表示無限重試直到成功或手動 Ctrl+C
+
+if command -v terraform >/dev/null 2>&1; then
+  TF_BIN="terraform"
+elif command -v tofu >/dev/null 2>&1; then
+  TF_BIN="tofu"
+else
+  echo "錯誤：找不到 terraform 或 tofu 指令，請先安裝 Terraform 或 OpenTofu！" >&2
+  exit 1
+fi
+
+if [ ! -f "terraform.tfvars" ]; then
+  echo "錯誤：找不到 terraform.tfvars！請先執行：" >&2
+  echo "  cp terraform.tfvars.example terraform.tfvars" >&2
+  echo "並填入你的 OCI API Key 與 SSH 公鑰資訊。" >&2
+  exit 1
+fi
+
+if [ ! -d ".terraform" ]; then
+  echo ">>> 尚未初始化，執行 ${TF_BIN} init..."
+  "${TF_BIN}" init
+fi
+
+echo ">>> 開始嘗試建立 OCI 主機（工具=${TF_BIN}、AD 輪詢數=${AD_COUNT}、重試間隔=${RETRY_INTERVAL}s）..."
+echo ">>> 若遇到「Out of host capacity」缺貨將自動等待重試；遇到驗證或防呆錯誤會立刻停止。"
+
+ATTEMPT=0
+while true; do
+  AD_INDEX=$((ATTEMPT % AD_COUNT))
+  ATTEMPT=$((ATTEMPT + 1))
+
+  echo ""
+  echo "[$(date '+%F %T')] 第 ${ATTEMPT} 次嘗試（availability_domain_index=${AD_INDEX}）..."
+
+  set +e
+  "${TF_BIN}" apply -auto-approve -var="availability_domain_index=${AD_INDEX}" 2>&1 | tee tfapply.log
+  RC=${PIPESTATUS[0]}
+  set -e
+
+  if [ "${RC}" -eq 0 ]; then
+    echo ""
+    echo "================================================================"
+    echo " 成功建立 Oracle Cloud Always Free Minecraft 伺服器！"
+    echo "================================================================"
+    "${TF_BIN}" output
+    rm -f tfapply.log
+    exit 0
+  fi
+
+  if grep -Eqi 'Out of host capacity|OutOfHostCapacity|TooManyRequests|HTTP 429|status code: 429|InternalError|status code: 500|status code: 502|status code: 503' tfapply.log; then
+    if [ "${MAX_RETRIES}" -gt 0 ] && [ "${ATTEMPT}" -ge "${MAX_RETRIES}" ]; then
+      echo "已達最大重試次數 (${MAX_RETRIES})，停止重試。" >&2
+      exit 1
+    fi
+    echo ">>> 目前該區缺貨或遭遇暫時性限制，等待 ${RETRY_INTERVAL} 秒後重試（Ctrl+C 可中止）..."
+    sleep "${RETRY_INTERVAL}"
+  else
+    echo "" >&2
+    echo ">>> 偵測到非缺貨錯誤（例如認證錯誤、Always Free 防呆攔截或語法問題），已停止重試！請檢查上方訊息與 tfapply.log。" >&2
+    exit "${RC}"
+  fi
+done

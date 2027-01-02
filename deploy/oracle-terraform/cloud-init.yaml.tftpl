@@ -1,0 +1,56 @@
+#cloud-config
+timezone: Asia/Taipei
+
+write_files:
+  - path: /usr/local/sbin/aetherial-bootstrap.sh
+    permissions: "0755"
+    owner: root:root
+    content: |
+      #!/usr/bin/env bash
+      set -euo pipefail
+
+      LOG_FILE="/var/log/aetherial-cloud-init.log"
+      exec > >(tee -a "$${LOG_FILE}") 2>&1
+
+      echo "================================================================"
+      echo "[$(date '+%F %T')] 開始自動部署 Aetherial Realms v${pack_version}"
+      echo "================================================================"
+
+      export PACK_VERSION="${pack_version}"
+      export ONLINE_MODE="${online_mode}"
+      export MAX_PLAYERS="${max_players}"
+      export VIEW_DISTANCE="${view_distance}"
+      export SIMULATION_DISTANCE="${simulation_distance}"
+      export MOTD="${motd}"
+
+      curl -fsSL --retry 5 --retry-delay 5 "${install_script_url}" | bash
+
+      echo "[$(date '+%F %T')] 等待伺服器首次啟動完成以套用預設遊戲規則..."
+      MC_LOG="/opt/aetherial-realms/logs/latest.log"
+      READY=0
+      for i in $(seq 1 150); do
+        if [ -f "$${MC_LOG}" ] && grep -q 'For help, type "help"' "$${MC_LOG}"; then
+          READY=1
+          break
+        fi
+        sleep 2
+      done
+
+      if [ "$${READY}" -eq 1 ]; then
+        echo "[$(date '+%F %T')] 伺服器已就緒，自動套用建議規則..."
+        sudo -u minecraft tmux send-keys -t aetherial-realms "gamerule playersSleepingPercentage ${players_sleeping_percentage}" Enter || true
+        sleep 1
+        sudo -u minecraft tmux send-keys -t aetherial-realms "swthbconfig teleportDelay ${swthb_teleport_delay}" Enter || true
+        sleep 1
+        sudo -u minecraft tmux send-keys -t aetherial-realms "save-all" Enter || true
+        echo "[$(date '+%F %T')] 已套用 playersSleepingPercentage=${players_sleeping_percentage}、swthbconfig teleportDelay=${swthb_teleport_delay}！"
+      else
+        echo "[$(date '+%F %T')] 等待逾時（超過 300 秒），伺服器可能仍在下載模組或生成地形；可稍後進 mc-console 手動套用："
+        echo "  gamerule playersSleepingPercentage ${players_sleeping_percentage}"
+        echo "  swthbconfig teleportDelay ${swthb_teleport_delay}"
+      fi
+
+      echo "[$(date '+%F %T')] cloud-init 自動部署流程結束！"
+
+runcmd:
+  - ["/usr/local/sbin/aetherial-bootstrap.sh"]

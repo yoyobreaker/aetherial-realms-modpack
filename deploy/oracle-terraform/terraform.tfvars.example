@@ -1,0 +1,46 @@
+# ==============================================================================
+# Aetherial Realms — Oracle Cloud Always Free Terraform 設定範本
+# 複製為 terraform.tfvars 後填入你的資訊（請勿將 terraform.tfvars 上傳至 GitHub！）
+# ==============================================================================
+
+# ── 1. OCI API 認證資訊（本機執行必填；使用 OCI Resource Manager 可忽略）──
+# 取得方式：OCI 網頁右上角頭像 → User settings → API keys → Add API key
+tenancy_ocid     = "ocid1.tenancy.oc1..xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+user_ocid        = "ocid1.user.oc1..xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+fingerprint      = "xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx"
+private_key_path = "~/.oci/oci_api_key.pem"
+
+# 必須填寫你註冊帳號時的 Home Region（例如：ap-tokyo-1、ap-osaka-1、ap-singapore-1）
+region = "ap-tokyo-1"
+
+# 可選：若要建立在子 Compartment 內請解除註解並填入 OCID
+# compartment_ocid = "ocid1.compartment.oc1..xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+# ── 2. SSH 登入金鑰（以下兩種方式擇一填寫）──
+# 方式 A：指定本機 SSH 公鑰路徑（推薦）
+ssh_public_key_path = "~/.ssh/id_ed25519.pub"
+
+# 方式 B：直接貼上公鑰內容
+# ssh_public_key = "ssh-ed25519 AAAA... your-name@pc"
+
+# 建議改為你的家用公開 IP/32（例如 "123.123.123.123/32"），預設允許任何來源以利首次操作
+ssh_allowed_cidr = "0.0.0.0/0"
+
+# ── 3. Always Free 主機規格（2026/06 起最新免費上限：2 OCPU / 12 GB / 200 GB）──
+enforce_always_free_limits = true
+shape                      = "VM.Standard.A1.Flex"
+ocpus                      = 2
+memory_in_gbs              = 12
+boot_volume_size_in_gbs    = 100
+availability_domain_index  = 0
+instance_display_name      = "aetherial-realms-mc"
+
+# ── 4. Minecraft 伺服器預設參數（可依需求調整）──
+pack_version                = "1.2.1"
+online_mode                 = true
+max_players                 = 10
+view_distance               = 10
+simulation_distance         = 8
+players_sleeping_percentage = 50
+swthb_teleport_delay        = 3
+# motd                      = "Aetherial Realms v1.2.1 | 朋友專屬冒險服"

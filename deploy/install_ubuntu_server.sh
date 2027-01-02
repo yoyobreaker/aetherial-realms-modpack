@@ -2,22 +2,28 @@
 set -euo pipefail
 
 # Aetherial Realms v1.2.1 — Ubuntu 22.04 / 24.04 一鍵部署腳本
-# 支援 x86_64 與 Oracle Cloud Always Free Ampere ARM64 (4 OCPU / 24GB RAM)
+# 支援 x86_64 與 Oracle Cloud Always Free Ampere ARM64 (2 OCPU / 12GB RAM Always Free)
 
 PACK_VERSION="${PACK_VERSION:-1.2.1}"
 INSTALL_DIR="${INSTALL_DIR:-/opt/aetherial-realms}"
 SERVICE_NAME="aetherial-realms"
 SERVER_USER="${SERVER_USER:-minecraft}"
 SERVER_PACK_URL="https://github.com/yoyobreaker/aetherial-realms-modpack/raw/refs/tags/v${PACK_VERSION}/dist/AetherialRealms-${PACK_VERSION}-ServerPack-Tools.zip"
+ONLINE_MODE="${ONLINE_MODE:-true}"
+VIEW_DISTANCE="${VIEW_DISTANCE:-10}"
+SIMULATION_DISTANCE="${SIMULATION_DISTANCE:-8}"
+MAX_PLAYERS="${MAX_PLAYERS:-10}"
+MOTD="${MOTD:-Aetherial Realms v${PACK_VERSION} | MC 1.21.1 NeoForge}"
 
 if [ "$(id -u)" -ne 0 ]; then
   echo "請使用 root 或 sudo 執行此腳本：sudo bash $0" >&2
   exit 1
 fi
 
+export DEBIAN_FRONTEND=noninteractive
 echo ">>> [1/6] 安裝必要套件（Java 21、curl、unzip、tmux、cron）..."
-apt-get update -y
-apt-get install -y --no-install-recommends openjdk-21-jre-headless curl unzip tmux cron ca-certificates
+apt-get -o DPkg::Lock::Timeout=120 update -y
+apt-get -o DPkg::Lock::Timeout=120 install -y --no-install-recommends openjdk-21-jre-headless curl unzip tmux cron ca-certificates
 
 if ! id -u "${SERVER_USER}" >/dev/null 2>&1; then
   useradd -r -m -d "${INSTALL_DIR}" -s /bin/bash "${SERVER_USER}"
@@ -79,11 +85,11 @@ EOF
 
 if [ ! -f "${INSTALL_DIR}/server.properties" ]; then
   cat > "${INSTALL_DIR}/server.properties" << EOF
-online-mode=true
-view-distance=10
-simulation-distance=8
-max-players=10
-motd=Aetherial Realms v${PACK_VERSION} | MC 1.21.1 NeoForge
+online-mode=${ONLINE_MODE}
+view-distance=${VIEW_DISTANCE}
+simulation-distance=${SIMULATION_DISTANCE}
+max-players=${MAX_PLAYERS}
+motd=${MOTD}
 difficulty=normal
 spawn-protection=0
 allow-flight=true

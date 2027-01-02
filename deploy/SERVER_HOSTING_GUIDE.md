@@ -9,7 +9,7 @@
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | **1. Essential Mod（已內建！）** | 免費 | 否（房主開才在） | ★☆☆ 最簡單 | 視網路狀況（多數可用） | 2～6 位朋友約好同時玩 |
 | **2. 自家電腦 Docker + `playit.gg`** | 免費 | 電腦開著就在 | ★★☆ 簡單 | 支援（設 UDP 隧道） | 有多餘電腦／筆電想省錢免開埠 |
-| **3. Oracle Cloud Always Free** | **永久免費** | **是（24H）** | ★★★ 需註冊雲端 | **完整支援** | 想免費擁有 4核/24G RAM 24H 伺服器 |
+| **3. Oracle Cloud Always Free** | **永久免費** | **是（24H）** | ★★☆（支援 Terraform） | **完整支援** | 想免費擁有 2核/12G RAM 24H 伺服器 |
 | **4. Exaroton 按時數付費** | 用多少付多少 | 有人上線自動開 | ★☆☆ 免指令 | 支援（限預設埠） | 不想碰終端機、每週玩幾小時 |
 
 ---
@@ -58,30 +58,38 @@ docker compose logs -f minecraft
 
 ---
 
-## 方案 3：Oracle Cloud Always Free（永久免費 24 小時雲端神機）
+## 方案 3：Oracle Cloud Always Free（永久免費 24 小時雲端伺服器）
 
-Oracle Cloud 免費方案提供 **Ampere ARM64（VM.Standard.A1.Flex，最高 4 OCPU + 24 GB RAM）**，台灣玩家建議選擇 **東京（ap-tokyo-1）**、**大阪（ap-osaka-1）** 或 **新加坡（ap-singapore-1）** 機房，延遲低且跑 87 個伺服端模組綽綽有餘！
+Oracle Cloud 永久免費方案自 **2026 年 6 月起**已調整為 **Ampere ARM64（`VM.Standard.A1.Flex`，總計 `2 OCPU + 12 GB RAM`、200 GB 儲存空間）**；台灣玩家建議註冊時將 Home Region 選在 **東京（`ap-tokyo-1`）**、**大阪（`ap-osaka-1`）** 或 **新加坡（`ap-singapore-1`）**，延遲低且跑 **88 個伺服端模組**（`4G ~ 8G` JVM）2～6 人遊玩很順！
 
-### 步驟 A：建立免費 VM
+> **重要避坑**：新帳號會附 30 天 US$300 試用金，**千萬不要在試用期開超過 `2 OCPU / 12 GB RAM`**（舊教學寫的 `4 OCPU / 24 GB` 會在試用到期後被停機並於 30 天後刪除）。若遇到熱門區域缺貨（`Out of host capacity`），除了用下方自動重試腳本外，也可評估升級 Pay As You Go（維持在免費額度內依然為 $0，但記得設定 US$1 預算警報）。
+
+### 方式 A（推薦）：Terraform + `cloud-init` 全自動部署（自動建網路、防火牆、VM 與搶機）
+免去手動點 VCN 與防火牆規則，直接前往 **[deploy/oracle-terraform/README.md](oracle-terraform/README.md)**：
+- 內建 **Always Free 防呆攔截**（超過 `2 OCPU / 12 GB / 200 GB` 直接阻擋）
+- 內建 **缺貨自動重試腳本**（`apply_with_retry.sh` / `apply_with_retry.ps1`）
+- 同時支援本機 Terraform／OpenTofu 與免裝程式的 **OCI Resource Manager**
+- 開機自動安裝 Java 21、NeoForge `21.1.269`、88 個模組、134 個任務、每日備份與建議遊戲規則（`playersSleepingPercentage=50`、`/swthbconfig teleportDelay 3`）
+
+### 方式 B：手動開空 VM＋一行指令安裝
 1. 註冊 Oracle Cloud 帳號（需要信用卡驗證身分，只要選有 `Always Free-eligible` 標籤的規格就不會扣款）。
-2. 建立 Compute Instance：
-   - Image：**Ubuntu 24.04**（非 Minimal）
-   - Shape：**Ampere → `VM.Standard.A1.Flex`** → **`4 OCPU` / `24 GB RAM`**（若該區域暫時缺貨，可先開 `2 OCPU` / `12 GB RAM`）
+2. 建立 Compute Instance（必須在 Home Region）：
+   - Image：**Canonical Ubuntu 24.04**（ARM64 / `aarch64` 標準版）
+   - Shape：**Ampere → `VM.Standard.A1.Flex`** → **`2 OCPU` / `12 GB RAM`**
    - 下載並保存 SSH 私鑰。
 3. 在該 VM 的 **VCN → Security Lists → Ingress Rules** 新增兩條放行規則（Source CIDR `0.0.0.0/0`）：
    - `TCP` 目標埠 `25565`（Minecraft Java）
    - `UDP` 目標埠 `24454`（Simple Voice Chat）
-
-### 步驟 B：SSH 連進去一行指令架完
-```bash
-curl -fsSL https://raw.githubusercontent.com/yoyobreaker/aetherial-realms-modpack/main/deploy/install_ubuntu_server.sh | sudo bash
-```
-腳本會自動完成：
-- 安裝 Java 21、tmux、cron
-- 下載 `ServerPack-Tools.zip`、安裝 NeoForge `21.1.269` 與全部 **88 個伺服端模組＋134 個任務書**
-- 依據主機記憶體自動調整 JVM（24GB RAM 會自動設 `-Xms6G -Xmx12G`）
-- 自動放行 Ubuntu 本機 `ufw` 與 Oracle Cloud 預設阻擋的 `iptables` 規則
-- 設定 `systemd` 開機自動啟動、重啟保護與**每天凌晨 05:00 自動備份世界（保留 7 份）**
+4. SSH 連進去一行指令架完：
+   ```bash
+   curl -fsSL https://raw.githubusercontent.com/yoyobreaker/aetherial-realms-modpack/main/deploy/install_ubuntu_server.sh | sudo bash
+   ```
+   腳本會自動完成：
+   - 安裝 Java 21、tmux、cron
+   - 下載 `ServerPack-Tools.zip`、安裝 NeoForge `21.1.269` 與全部 **88 個伺服端模組＋134 個任務書**
+   - 依據主機記憶體自動調整 JVM（12GB RAM 會自動設 `-Xms4G -Xmx8G`）
+   - 自動放行 Ubuntu 本機 `ufw` 與 Oracle Cloud 預設阻擋的 `iptables` 規則
+   - 設定 `systemd` 開機自動啟動、重啟保護與**每天凌晨 05:00 自動備份世界（保留 7 份）**
 
 常用管理指令：
 - `mc-console`（進入伺服器指令列，按 `Ctrl+B` 放開後按 `D` 離開）
@@ -94,7 +102,7 @@ curl -fsSL https://raw.githubusercontent.com/yoyobreaker/aetherial-realms-modpac
 
 1. 到 https://exaroton.com 建立新伺服器，選擇 **Software → NeoForge `1.21.1`（`21.1.269`）**。
 2. 透過電腦先解壓縮 `AetherialRealms-1.2.1-ServerPack-Tools.zip` 並執行一次下載腳本取得完整 `mods/` 資料夾。
-3. 將 `mods/` 內的 **87 個伺服端 `.jar`** 與 `config/heracles/` **134 個任務檔**上傳至 Exaroton 的 Files 頁面即可啟動（建議配置 6～8 GB RAM，沒人上線會自動關機停止扣點）。
+3. 將 `mods/` 內的 **88 個伺服端 `.jar`** 與 `config/heracles/` **134 個任務檔**上傳至 Exaroton 的 Files 頁面即可啟動（建議配置 6～8 GB RAM，沒人上線會自動關機停止扣點）。
 
 ---
 
