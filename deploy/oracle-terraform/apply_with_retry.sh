@@ -25,6 +25,37 @@ if [ ! -f "terraform.tfvars" ]; then
   exit 1
 fi
 
+# 讀取選填的 Discord Webhook 網址（優先使用環境變數，其次讀取 terraform.tfvars）
+WEBHOOK_URL="${DISCORD_WEBHOOK_URL:-}"
+if [ -z "${WEBHOOK_URL}" ]; then
+  WEBHOOK_URL="$(sed -nE 's/^[[:space:]]*discord_webhook_url[[:space:]]*=[[:space:]]*"([^"]*)".*/\1/p' terraform.tfvars | head -n 1 || true)"
+fi
+
+send_discord() {
+  local msg="$1"
+  if [ -z "${WEBHOOK_URL}" ]; then
+    return 0
+  fi
+  local payload
+  if command -v python3 >/dev/null 2>&1; then
+    payload="$(python3 -c 'import json,sys; print(json.dumps({"content": sys.argv[1]}))' "${msg}")"
+  else
+    local esc="${msg//\\/\\\\}"
+    esc="${esc//\"/\\\"}"
+    esc="${esc//$'\n'/\\n}"
+    payload="{\"content\":\"${esc}\"}"
+  fi
+  curl -fsS --max-time 10 -H "Content-Type: application/json" \
+    -d "${payload}" "${WEBHOOK_URL}" >/dev/null 2>&1 || true
+}
+
+if [ -n "${WEBHOOK_URL}" ]; then
+  export TF_VAR_discord_webhook_url="${WEBHOOK_URL}"
+  echo ">>> 已啟用 Discord Webhook 通知，正在發送測試訊息..."
+  send_discord "🔔 **已開始監控 Oracle Cloud 搶機！** 搶到主機與 Minecraft 架設完成時都會通知你。"
+  echo ">>> 已送出測試通知（請確認你的 Discord 頻道是否有收到）。"
+fi
+
 if [ ! -d ".terraform" ]; then
   echo ">>> 尚未初始化，執行 ${TF_BIN} init..."
   "${TF_BIN}" init
@@ -52,24 +83,25 @@ while true; do
     echo " 成功建立 Oracle Cloud Always Free Minecraft 伺服器！"
     echo "================================================================"
     "${TF_BIN}" output
+    PUB_IP="$("${TF_BIN}" output -raw public_ip 2>/dev/null || true)"
+    send_discord "🎉 **成功搶到 Oracle Cloud 主機！**
+- 伺服器 IP：\`${PUB_IP:-請查看 OCI 主控台}\`
+- 正在背景自動安裝 Minecraft（約 3～5 分鐘），架好開服會再通知你！"
     CS_KEY=""
     if [ -f "${HOME}/.ssh/aetherial_mc_rsa" ]; then
       CS_KEY="~/.ssh/aetherial_mc_rsa"
     elif [ -f "${HOME}/.ssh/aetherial_mc_ed25519" ]; then
       CS_KEY="~/.ssh/aetherial_mc_ed25519"
     fi
-    if [ -n "${CS_KEY}" ]; then
-      PUB_IP="$("${TF_BIN}" output -raw public_ip 2>/dev/null || true)"
-      if [ -n "${PUB_IP}" ]; then
-        echo ""
-        echo ">>> 偵測到 Cloud Shell 專用 SSH 金鑰（${CS_KEY}），後續管理指令如下："
-        echo "  1. 查看首次自動安裝進度："
-        echo "     ssh -i ${CS_KEY} ubuntu@${PUB_IP} 'sudo tail -f /var/log/aetherial-cloud-init.log'"
-        echo "  2. 進入 Minecraft 伺服器主控台（離開按 Ctrl+B 放開再按 D）："
-        echo "     ssh -t -i ${CS_KEY} ubuntu@${PUB_IP} 'mc-console'"
-        echo "  3. 一般 SSH 登入："
-        echo "     ssh -i ${CS_KEY} ubuntu@${PUB_IP}"
-      fi
+    if [ -n "${CS_KEY}" ] && [ -n "${PUB_IP}" ]; then
+      echo ""
+      echo ">>> 偵測到 Cloud Shell 專用 SSH 金鑰（${CS_KEY}），後續管理指令如下："
+      echo "  1. 查看首次自動安裝進度："
+      echo "     ssh -i ${CS_KEY} ubuntu@${PUB_IP} 'sudo tail -f /var/log/aetherial-cloud-init.log'"
+      echo "  2. 進入 Minecraft 伺服器主控台（離開按 Ctrl+B 放開再按 D）："
+      echo "     ssh -t -i ${CS_KEY} ubuntu@${PUB_IP} 'mc-console'"
+      echo "  3. 一般 SSH 登入："
+      echo "     ssh -i ${CS_KEY} ubuntu@${PUB_IP}"
     fi
     rm -f tfapply.log
     exit 0

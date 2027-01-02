@@ -1,11 +1,23 @@
 param(
     [int]$RetryInterval = 60,
     [int]$AdCount = 1,
-    [int]$MaxRetries = 0 # 0 表示無限重試直到成功或手動 Ctrl+C
+    [int]$MaxRetries = 0, # 0 表示無限重試直到成功或手動 Ctrl+C
+    [string]$DiscordWebhookUrl = ""
 )
 
 $ErrorActionPreference = "Continue"
 Set-Location -Path $PSScriptRoot
+
+function Send-DiscordNotification {
+    param([string]$Message)
+    if ([string]::IsNullOrWhiteSpace($script:WebhookUrl)) { return }
+    try {
+        $Body = @{ content = $Message } | ConvertTo-Json -Compress
+        Invoke-RestMethod -Uri $script:WebhookUrl -Method Post -ContentType "application/json; charset=utf-8" -Body $Body -TimeoutSec 10 | Out-Null
+    } catch {
+        Write-Host ">>> （提醒）Discord 通知發送失敗，略過不影響搶機。" -ForegroundColor DarkYellow
+    }
+}
 
 $TfBin = $null
 if (Get-Command terraform -ErrorAction SilentlyContinue) {
@@ -20,6 +32,22 @@ if (Get-Command terraform -ErrorAction SilentlyContinue) {
 if (-not (Test-Path "terraform.tfvars")) {
     Write-Error "找不到 terraform.tfvars！請先執行：Copy-Item terraform.tfvars.example terraform.tfvars 並填入你的 OCI 與 SSH 資訊。"
     exit 1
+}
+
+$script:WebhookUrl = $DiscordWebhookUrl
+if ([string]::IsNullOrWhiteSpace($script:WebhookUrl)) {
+    $script:WebhookUrl = $env:DISCORD_WEBHOOK_URL
+}
+if ([string]::IsNullOrWhiteSpace($script:WebhookUrl)) {
+    $TfvarsLine = Get-Content "terraform.tfvars" | Where-Object { $_ -match '^\s*discord_webhook_url\s*=\s*"([^"]*)"' } | Select-Object -First 1
+    if ($TfvarsLine -and $TfvarsLine -match '^\s*discord_webhook_url\s*=\s*"([^"]*)"') {
+        $script:WebhookUrl = $Matches[1]
+    }
+}
+if (-not [string]::IsNullOrWhiteSpace($script:WebhookUrl)) {
+    $env:TF_VAR_discord_webhook_url = $script:WebhookUrl
+    Write-Host ">>> 已啟用 Discord Webhook 通知，正在發送測試訊息..." -ForegroundColor Cyan
+    Send-DiscordNotification "🔔 **已開始監控 Oracle Cloud 搶機！** 搶到主機與 Minecraft 架設完成時都會通知你。"
 }
 
 if (-not (Test-Path ".terraform")) {
@@ -52,6 +80,9 @@ while ($true) {
         Write-Host " 成功建立 Oracle Cloud Always Free Minecraft 伺服器！" -ForegroundColor Green
         Write-Host "================================================================" -ForegroundColor Green
         & $TfBin output
+        $PubIp = (& $TfBin output -raw public_ip 2>$null | Out-String).Trim()
+        if ([string]::IsNullOrWhiteSpace($PubIp)) { $PubIp = "請查看 OCI 主控台" }
+        Send-DiscordNotification "🎉 **成功搶到 Oracle Cloud 主機！**`n- 伺服器 IP：``$PubIp```n- 正在背景自動安裝 Minecraft（約 3～5 分鐘），架好開服會再通知你！"
         Remove-Item "tfapply.log" -ErrorAction SilentlyContinue
         exit 0
     }

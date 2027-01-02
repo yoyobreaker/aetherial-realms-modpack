@@ -44,3 +44,6 @@ simulation_distance         = 8
 players_sleeping_percentage = 50
 swthb_teleport_delay        = 3
 # motd                      = "Aetherial Realms v1.2.1 | 朋友專屬冒險服"
+
+# ── 5. 選填：Discord Webhook 自動通知（請勿將填妥的 Webhook 網址上傳至 GitHub！）──
+# discord_webhook_url = "https://discord.com/api/webhooks/你的ID/你的TOKEN"

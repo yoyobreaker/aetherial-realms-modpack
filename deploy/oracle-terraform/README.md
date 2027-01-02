@@ -31,6 +31,12 @@ git clone https://github.com/yoyobreaker/aetherial-realms-modpack.git && cd aeth
 > [!NOTE]
 > - Cloud Shell 視窗若**閒置超過 20 分鐘**會自動斷線（但你的檔案、Terraform state 與 SSH 金鑰都保留在 5 GB 家目錄不會不見）；如果還沒搶到機器就斷線，重新點開 `[>_]` 執行 `cd ~/aetherial-realms-modpack/deploy/oracle-terraform && ./apply_with_retry.sh` 就會接著重試！
 > - 多 AD 區域可改成 `AD_COUNT=3 ./run_in_cloud_shell.sh`。
+> - **想收到 Discord 通知？（3 階段：啟動測試 → 搶到主機 → 開服就緒）**：
+>   在執行時加上 `DISCORD_WEBHOOK_URL` 環境變數即可（**請勿將 Webhook 網址公開貼給別人或提交到 GitHub**）：
+>   ```bash
+>   DISCORD_WEBHOOK_URL='貼上你的Webhook網址' ./apply_with_retry.sh
+>   ```
+>   *(首次執行請改用 `DISCORD_WEBHOOK_URL='貼上你的Webhook網址' ./run_in_cloud_shell.sh`；本機 `terraform.tfvars` 也可直接填入 `discord_webhook_url`。)*
 
 ---
 

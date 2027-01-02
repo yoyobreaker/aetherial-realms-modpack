@@ -217,3 +217,10 @@ variable "install_script_url" {
   type        = string
   default     = "https://raw.githubusercontent.com/yoyobreaker/aetherial-realms-modpack/main/deploy/install_ubuntu_server.sh"
 }
+
+variable "discord_webhook_url" {
+  description = "選填：Discord Webhook 網址。填寫後，主機建立完成與伺服器首次開服就緒時會自動發送 Discord 通知（請勿提交至 GitHub）。"
+  type        = string
+  default     = ""
+  sensitive   = true
+}

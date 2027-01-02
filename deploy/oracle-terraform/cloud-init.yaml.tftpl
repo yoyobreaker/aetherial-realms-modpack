@@ -3,7 +3,7 @@ timezone: Asia/Taipei
 
 write_files:
   - path: /usr/local/sbin/aetherial-bootstrap.sh
-    permissions: "0755"
+    permissions: "0700"
     owner: root:root
     content: |
       #!/usr/bin/env bash
@@ -11,6 +11,26 @@ write_files:
 
       LOG_FILE="/var/log/aetherial-cloud-init.log"
       exec > >(tee -a "$${LOG_FILE}") 2>&1
+
+      DISCORD_WEBHOOK_URL="${discord_webhook_url}"
+
+      send_discord() {
+        local msg="$1"
+        if [ -z "$${DISCORD_WEBHOOK_URL}" ]; then
+          return 0
+        fi
+        local payload
+        if command -v python3 >/dev/null 2>&1; then
+          payload="$(python3 -c 'import json,sys; print(json.dumps({"content": sys.argv[1]}))' "$${msg}")"
+        else
+          local esc="$${msg//\\/\\\\}"
+          esc="$${esc//\"/\\\"}"
+          esc="$${esc//$'\n'/\\n}"
+          payload="{\"content\":\"$${esc}\"}"
+        fi
+        curl -fsS --max-time 10 -H "Content-Type: application/json" \
+          -d "$${payload}" "$${DISCORD_WEBHOOK_URL}" >/dev/null 2>&1 || true
+      }
 
       echo "================================================================"
       echo "[$(date '+%F %T')] 開始自動部署 Aetherial Realms v${pack_version}"
@@ -36,6 +56,13 @@ write_files:
         sleep 2
       done
 
+      PUB_IP="$(curl -fsS --max-time 5 https://api.ipify.org || curl -fsS --max-time 5 https://ifconfig.me || echo "請查看 OCI 主控台")"
+      if [ "${minecraft_port}" = "25565" ]; then
+        MC_ADDR="$${PUB_IP}"
+      else
+        MC_ADDR="$${PUB_IP}:${minecraft_port}"
+      fi
+
       if [ "$${READY}" -eq 1 ]; then
         echo "[$(date '+%F %T')] 伺服器已就緒，自動套用建議規則..."
         sudo -u minecraft tmux send-keys -t aetherial-realms "gamerule playersSleepingPercentage ${players_sleeping_percentage}" Enter || true
@@ -44,10 +71,18 @@ write_files:
         sleep 1
         sudo -u minecraft tmux send-keys -t aetherial-realms "save-all" Enter || true
         echo "[$(date '+%F %T')] 已套用 playersSleepingPercentage=${players_sleeping_percentage}、swthbconfig teleportDelay=${swthb_teleport_delay}！"
+        send_discord "✅ **Aetherial Realms v${pack_version} 架設完成並已開服！**
+      - 遊戲連線位址：\`$${MC_ADDR}\`
+      - 距離語音埠：UDP \`${voicechat_port}\`
+      - 已自動套用規則：\`playersSleepingPercentage=${players_sleeping_percentage}\`、\`swthbconfig teleportDelay ${swthb_teleport_delay}\`
+      - 提醒：記得進 \`mc-console\` 開啟 \`whitelist on\`、加入隊友 ID，並執行 \`chunky radius 2500\` 與 \`chunky start\` 預生成地形！"
       else
         echo "[$(date '+%F %T')] 等待逾時（超過 300 秒），伺服器可能仍在下載模組或生成地形；可稍後進 mc-console 手動套用："
         echo "  gamerule playersSleepingPercentage ${players_sleeping_percentage}"
         echo "  swthbconfig teleportDelay ${swthb_teleport_delay}"
+        send_discord "⚠️ **Aetherial Realms v${pack_version} 自動安裝已結束，但伺服器仍在生成初始地形（超過 300 秒尚未完全就緒）**
+      - 伺服器 IP：\`$${MC_ADDR}\`
+      - 可稍後進 \`mc-console\` 確認開服，並手動執行 \`gamerule playersSleepingPercentage ${players_sleeping_percentage}\` 與 \`swthbconfig teleportDelay ${swthb_teleport_delay}\`。"
       fi
 
       echo "[$(date '+%F %T')] cloud-init 自動部署流程結束！"

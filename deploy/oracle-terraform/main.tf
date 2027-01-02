@@ -1,5 +1,5 @@
 locals {
-  compartment_id = var.compartment_ocid != null && trimspace(var.compartment_ocid) != "" ? trimspace(var.compartment_ocid) : var.tenancy_ocid
+  compartment_id = var.compartment_ocid == null ? var.tenancy_ocid : (trimspace(var.compartment_ocid) != "" ? trimspace(var.compartment_ocid) : var.tenancy_ocid)
 
   resolved_ssh_public_key = trimspace(var.ssh_public_key) != "" ? trimspace(var.ssh_public_key) : (
     trimspace(var.ssh_public_key_path) != "" ? trimspace(file(pathexpand(var.ssh_public_key_path))) : ""
@@ -166,6 +166,9 @@ resource "oci_core_instance" "mc_server" {
       install_script_url          = var.install_script_url
       players_sleeping_percentage = var.players_sleeping_percentage
       swthb_teleport_delay        = var.swthb_teleport_delay
+      discord_webhook_url         = var.discord_webhook_url
+      minecraft_port              = var.minecraft_port
+      voicechat_port              = var.voicechat_port
     }))
   }
 
