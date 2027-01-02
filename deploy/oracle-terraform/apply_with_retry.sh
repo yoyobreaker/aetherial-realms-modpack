@@ -52,6 +52,19 @@ while true; do
     echo " 成功建立 Oracle Cloud Always Free Minecraft 伺服器！"
     echo "================================================================"
     "${TF_BIN}" output
+    if [ -f "${HOME}/.ssh/aetherial_mc_ed25519" ]; then
+      PUB_IP="$("${TF_BIN}" output -raw public_ip 2>/dev/null || true)"
+      if [ -n "${PUB_IP}" ]; then
+        echo ""
+        echo ">>> 偵測到 Cloud Shell 專用 SSH 金鑰，後續管理指令如下："
+        echo "  1. 查看首次自動安裝進度："
+        echo "     ssh -i ~/.ssh/aetherial_mc_ed25519 ubuntu@${PUB_IP} 'sudo tail -f /var/log/aetherial-cloud-init.log'"
+        echo "  2. 進入 Minecraft 伺服器主控台（離開按 Ctrl+B 放開再按 D）："
+        echo "     ssh -t -i ~/.ssh/aetherial_mc_ed25519 ubuntu@${PUB_IP} 'mc-console'"
+        echo "  3. 一般 SSH 登入："
+        echo "     ssh -i ~/.ssh/aetherial_mc_ed25519 ubuntu@${PUB_IP}"
+      fi
+    fi
     rm -f tfapply.log
     exit 0
   fi

@@ -14,6 +14,26 @@
 
 ---
 
+## 方案 0（最推薦・不佔本機空間・免裝工具）：OCI Cloud Shell 一行完成
+
+如果你的電腦容量吃緊、不想裝 Xcode Command Line Tools / Homebrew / Terraform，**也不用建立 API Key**，直接打開 Oracle Cloud 網頁右上角（區域旁邊）的 **`[>_]`（Cloud Shell）** 圖示，貼上這一行指令即可：
+
+```bash
+git clone https://github.com/yoyobreaker/aetherial-realms-modpack.git && cd aetherial-realms-modpack/deploy/oracle-terraform && ./run_in_cloud_shell.sh
+```
+
+腳本會自動完成：
+- 自動偵測你的 `region`、`tenancy_ocid` 與 Cloud Shell 內建認證模式（不需手動建 API Key）
+- 自動建立專用 SSH 金鑰 `~/.ssh/aetherial_mc_ed25519`（存放於 Cloud Shell 內建 5 GB 加密家目錄）
+- 自動執行 `terraform init` 與 `apply_with_retry.sh`，遇到 `Out of host capacity` 會自動等待重試
+- 建機成功後會直接印出含 `-i ~/.ssh/aetherial_mc_ed25519` 的安裝進度查詢、`mc-console` 與 SSH 登入指令
+
+> [!NOTE]
+> - Cloud Shell 視窗若**閒置超過 20 分鐘**會自動斷線（但你的檔案、Terraform state 與 SSH 金鑰都保留在 5 GB 家目錄不會不見）；如果還沒搶到機器就斷線，重新點開 `[>_]` 執行 `cd ~/aetherial-realms-modpack/deploy/oracle-terraform && ./apply_with_retry.sh` 就會接著重試！
+> - 多 AD 區域可改成 `AD_COUNT=3 ./run_in_cloud_shell.sh`。
+
+---
+
 ## 方案一：本機執行 Terraform（推薦，支援缺貨自動重試搶機）
 
 ### 1. 安裝工具（Terraform 或 OpenTofu）
@@ -68,18 +88,21 @@ cp terraform.tfvars.example terraform.tfvars
 
 ---
 
-## 方案二：免安裝程式 — 直接用 OCI Resource Manager（免 API Key）
+## 方案二：免裝程式・免 Cloud Shell — OCI Resource Manager（免 API Key）
 
-如果你不想在電腦裝 Terraform，也不需要設 API Key：
-1. 在 OCI 主控台左上角選單 → **Developer Services** → **Resource Manager** → **Stacks** → **Create stack**。
-2. 選擇 **My configuration** → 把 `deploy/oracle-terraform/` 整個資料夾打包成 `.zip` 上傳（或選擇 Source code control 連接 GitHub 公開倉庫，Working directory 設為 `deploy/oracle-terraform`）。
-3. **Configure variables** 頁面中：
-   - `user_ocid`、`fingerprint`、`private_key_path` **全部留空**（Resource Manager 會自動帶入雲端身分）。
-   - `ssh_public_key` 貼上你的 `~/.ssh/id_ed25519.pub` 內容。
-   - 確認 `ocpus = 2`、`memory_in_gbs = 12`、`region` 為你的 Home Region。
-4. 按 **Next** → **Create** → 先按 **Plan** 檢查無誤，再按 **Apply**。
+如果你的電腦不想裝任何開發工具，而且 Cloud Shell 剛好暫時無法使用，這是最快的瀏覽器方案：
 
-> 小提醒：Resource Manager 遇到沒庫存不會自動循環重試；若常缺貨，建議用方案一搭配 `apply_with_retry` 腳本（或升級 Pay As You Go 後依然維持在免費額度內，詳見主攻略）。
+1. 直接下載已打包好的精簡堆疊檔（僅約 6 KB）：
+   **[AetherialRealms-OCI-Terraform-Stack.zip](https://github.com/yoyobreaker/aetherial-realms-modpack/raw/refs/heads/main/deploy/AetherialRealms-OCI-Terraform-Stack.zip)**
+2. 在 OCI 主控台左上角選單 → **Developer Services** → **Resource Manager** → **Stacks** → **Create stack**。
+3. 選擇 **My configuration** → **`.Zip file`** → 上傳剛下載的 `AetherialRealms-OCI-Terraform-Stack.zip` → **Terraform version** 選擇 **`1.5.x`** → 按 **Next**。
+4. **Configure variables** 頁面中：
+   - `auth`、`config_file_profile`、`user_ocid`、`fingerprint`、`private_key_path` **全部留空**（Resource Manager 會自動帶入雲端身分）。
+   - `ssh_public_key` 貼上你的 SSH 公鑰內容（macOS 內建 `ssh-keygen -t ed25519` 產生，不需裝 Xcode 工具；再用 `cat ~/.ssh/id_ed25519.pub` 複製）。
+   - 確認 `region` 為你的 Home Region（例如 `ap-tokyo-1`），並維持 `ocpus = 2`、`memory_in_gbs = 12`、`boot_volume_size_in_gbs = 100`。
+5. 按 **Next** → 勾選 **Run apply** → 按 **Create**，就能直接在網頁上看到建立進度！
+
+> 小提醒：Resource Manager 遇到 `Out of host capacity` 沒庫存時不會自動循環重試（可以直接點 **Apply** 再試一次）；如果 Cloud Shell 恢復正常，可改用方案 0 自動重試搶機（或評估升級 Pay As You Go 後依然維持在免費額度內，詳見主攻略）。
 
 ---
 

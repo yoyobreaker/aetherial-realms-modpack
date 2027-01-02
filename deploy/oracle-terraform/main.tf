@@ -1,5 +1,5 @@
 locals {
-  compartment_id = coalesce(var.compartment_ocid, var.tenancy_ocid)
+  compartment_id = var.compartment_ocid != null && trimspace(var.compartment_ocid) != "" ? trimspace(var.compartment_ocid) : var.tenancy_ocid
 
   resolved_ssh_public_key = trimspace(var.ssh_public_key) != "" ? trimspace(var.ssh_public_key) : (
     trimspace(var.ssh_public_key_path) != "" ? trimspace(file(pathexpand(var.ssh_public_key_path))) : ""

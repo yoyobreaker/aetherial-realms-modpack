@@ -1,3 +1,15 @@
+variable "auth" {
+  description = "OCI 認證方式（選填：APIKey、InstancePrincipal、SecurityToken、ResourcePrincipal；留空由環境自動判斷）。"
+  type        = string
+  default     = null
+}
+
+variable "config_file_profile" {
+  description = "OCI CLI 設定檔 profile 名稱（供 OCI Cloud Shell 或 ~/.oci/config 使用，例如 ap-tokyo-1）。"
+  type        = string
+  default     = null
+}
+
 variable "tenancy_ocid" {
   description = "OCI 租用戶 OCID（Tenancy OCID，可在 OCI 主控台右上角個人資料 → Tenancy 取得）。"
   type        = string
